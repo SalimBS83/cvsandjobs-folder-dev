@@ -1,0 +1,27 @@
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.pcw{display:flex;align-items:stretch;gap:8px;direction:ltr}
+.pcc{position:relative;flex:none}
+.pcb{display:inline-flex;align-items:center;gap:8px;height:100%;min-height:46px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.pcb:hover,.pcb[aria-expanded="true"]{border-color:var(--mut)}
+.pcb img,.pcl img{display:block;width:26px;height:18px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px var(--line);flex:none}
+.pcb i{font-style:normal;font-size:11px;color:var(--mut)}
+.pcl{position:absolute;z-index:40;top:calc(100% + 6px);left:0;min-width:270px;max-width:calc(100vw - 48px);max-height:300px;overflow:auto;margin:0;padding:6px;list-style:none;background:var(--surf);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.pcl[hidden]{display:none}
+.pcl:focus{outline:none}
+.pcl li{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 10px;border-radius:8px;cursor:pointer}
+.pcl li .n{flex:1;min-width:0}
+.pcl li b{color:var(--mut);font-weight:600}
+.pcl li.pca{background:var(--cand)}
+.pcl li[aria-selected="true"] .n{font-weight:700}
+.pcl li[aria-selected="true"]::after{content:"✓";font-weight:700;color:var(--ink)}
+.pcw input{flex:1;min-width:0}
+.pcw input:focus{outline:2px solid var(--y);outline-offset:1px}
+#axtl .pcw input,.v2tl .pcw input{min-height:46px}
+.rgp .pcw{position:relative}
+.v2vb{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:99px;background:var(--b3bg);color:var(--b3);font-size:12px;font-weight:700;pointer-events:none}
+.v2vb svg{width:13px;height:13px}
+.rgp .pcw.v2tok input{background:var(--cand,#ececec);color:var(--mut);cursor:not-allowed;padding-inline-end:96px}
+.rgp .pcw.v2tok .pcb{opacity:.7;cursor:not-allowed}
+
+/* ===== extrait de 03-sources/css/06-v2-langues.css ===== */
+html[dir="rtl"] .pcw,html[dir="rtl"] input[type="email"],html[dir="rtl"] input[type="tel"],html[dir="rtl"] .otpb,html[dir="rtl"] .maplibregl-map,html[dir="rtl"] .mapc{direction:ltr}

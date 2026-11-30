@@ -1,0 +1,18 @@
+/* ===== extrait de 03-sources/css/01-v1-site.css ===== */
+.rgp .meter{height:8px;background:var(--cand);border-radius:99px;overflow:hidden;margin:6px 0 4px}
+.rgp .meter i{display:block;height:100%;background:var(--y);transition:width .4s}
+
+/* ===== extrait de 03-sources/css/02-v2-artisans.css ===== */
+.v2-pw{position:relative;display:block}
+.v2-pw input{padding-inline-end:92px!important}
+.v2-pwb{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:var(--cand);border:0;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;color:var(--ink)}
+.v2-sg .lgc .meter{margin:8px 0 0}
+.v2-sg .lgc .v2-pw{display:block;position:relative}
+.v2-sg .lgc .v2-pw input{padding-inline-end:92px}
+#reg .lgc .meter{margin:8px 0 0}
+#reg .lgc .v2-pw{display:block;position:relative}
+#reg .lgc .v2-pw input{padding-inline-end:92px}
+.v2-pwb.v2-eye{display:grid;place-items:center;width:36px;height:36px;padding:0;background:none;color:var(--mut);cursor:pointer}
+.v2-pwb.v2-eye:hover{color:var(--ink);background:var(--cand)}
+.v2-pwb.v2-eye:focus-visible{outline:2px solid var(--y);outline-offset:1px}
+#reg .lgc .v2-pw input,.v2-sg .lgc .v2-pw input{padding-inline-end:48px}

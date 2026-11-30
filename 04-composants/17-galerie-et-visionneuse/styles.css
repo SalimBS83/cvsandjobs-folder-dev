@@ -1,0 +1,38 @@
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.axv{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0d0d0f;color:#fff;overflow:hidden}
+.axv[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.axv::backdrop{background:#000}
+.axvt{display:flex;align-items:center;gap:12px;padding:max(10px,env(safe-area-inset-top)) 14px 10px}
+.axvc{flex:none;min-width:52px;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.12);font-size:13px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.axvn{flex:1;min-width:0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.axvx,.axva{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.axvx:hover,.axva:hover{background:var(--y);color:#111}
+.axvx:focus-visible,.axva:focus-visible,.axvb button:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.axvs{position:relative;display:grid;place-items:center;min-height:0;padding:4px 76px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.axvf{position:absolute;inset:4px 76px;display:flex;align-items:center;justify-content:center;min-height:0;transition:transform .25s ease}
+.axvf img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5);-webkit-user-drag:none}
+.axvp{width:min(100%,720px);height:auto;max-height:100%;aspect-ratio:4/3;border-radius:8px;font-size:22px}
+.axvf.in-r{animation:axvr .28s ease}
+.axvf.in-l{animation:axvl .28s ease}
+@keyframes axvr{from{opacity:.2;transform:translateX(40px)}}
+@keyframes axvl{from{opacity:.2;transform:translateX(-40px)}}
+.axva{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;z-index:1}
+.axva.prev{left:16px}
+.axva.next{right:16px}
+.axvb{display:flex;gap:8px;justify-content:safe center;overflow-x:auto;padding:10px 14px max(12px,env(safe-area-inset-bottom));scrollbar-width:none}
+.axvb::-webkit-scrollbar{display:none}
+.axvb button{flex:none;width:64px;height:48px;padding:0;border:0;border-radius:8px;overflow:hidden;background:#222;opacity:.5;cursor:pointer;outline:2px solid transparent;outline-offset:2px;transition:opacity .15s,outline-color .15s}
+.axvb button:hover{opacity:.85}
+.axvb button[aria-current]{opacity:1;outline-color:var(--y)}
+.axvb img{display:block;width:100%;height:100%;object-fit:cover}
+.axvb .axt{font-size:9px;padding:2px}
+.axv.one .axva,.axv.one .axvb{display:none}
+@media (max-width:640px){ .axvs{padding:0 6px} }
+@media (max-width:640px){ .axvf{inset:0 6px} }
+@media (max-width:640px){ .axva{width:40px;height:40px;margin-top:-20px;background:rgba(0,0,0,.45);backdrop-filter:blur(4px)} }
+@media (max-width:640px){ .axva.prev{left:8px} }
+@media (max-width:640px){ .axva.next{right:8px} }
+@media (max-width:640px){ .axvf img{border-radius:0;box-shadow:none} }
+@media (max-width:640px){ .axvb button{width:52px;height:40px} }
+@media (hover:none) and (max-width:640px){ .axva{opacity:.85} }
+@media (prefers-reduced-motion:reduce){ .axvf,.axvf.in-r,.axvf.in-l,#axfd .axph img{animation:none;transition:none} }

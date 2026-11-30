@@ -1,0 +1,260 @@
+{
+ "Le Caire": [
+  "Nasr City",
+  "Héliopolis",
+  "Maadi",
+  "Zamalek",
+  "Garden City",
+  "Choubra",
+  "Mokattam",
+  "Nouveau Caire"
+ ],
+ "Alexandrie": [
+  "Montaza",
+  "Sidi Gaber",
+  "Smouha",
+  "Miami",
+  "Agami",
+  "El Raml",
+  "Borg El Arab"
+ ],
+ "Gizeh": [
+  "Dokki",
+  "Mohandessin",
+  "Haram",
+  "Agouza",
+  "Imbaba",
+  "6-Octobre",
+  "Cheikh Zayed"
+ ],
+ "Louxor": [
+  "Rive Est",
+  "Rive Ouest",
+  "Karnak",
+  "El Awamia"
+ ],
+ "Assouan": [
+  "Centre-ville",
+  "Éléphantine",
+  "Sahary",
+  "Kom Ombo"
+ ],
+ "Port-Saïd": [
+  "El Sharq",
+  "El Arab",
+  "El Manakh",
+  "Port-Fouad",
+  "El Zohour"
+ ],
+ "Mansourah": [
+  "Centre-ville",
+  "Toriel",
+  "El Gamaa",
+  "Talkha"
+ ],
+ "Tanta": [
+  "Centre-ville",
+  "Sigar",
+  "El Bahr",
+  "Kafr Essam"
+ ],
+ "Charm el-Cheikh": [
+  "Naama Bay",
+  "Hadaba",
+  "Nabq",
+  "Sharks Bay",
+  "Old Market"
+ ],
+ "Hurghada": [
+  "El Dahar",
+  "Sakkala",
+  "El Kawther",
+  "El Mamsha",
+  "Sahl Hasheesh"
+ ],
+ "Riyad": [
+  "Olaya",
+  "Al Malaz",
+  "Al Sulimaniyah",
+  "Al Nakheel",
+  "Al Yasmin",
+  "Al Muruj",
+  "Al Aziziyah",
+  "Diriyah"
+ ],
+ "Djeddah": [
+  "Al Balad",
+  "Al Rawdah",
+  "Al Hamra",
+  "Al Safa",
+  "Al Shati",
+  "Obhur",
+  "Al Salamah"
+ ],
+ "La Mecque": [
+  "Al Aziziyah",
+  "Al Awali",
+  "Al Shawqiyah",
+  "Al Zahir",
+  "Al Naseem"
+ ],
+ "Médine": [
+  "Quba",
+  "Al Aziziyah",
+  "Al Khalidiyah",
+  "Al Uyun",
+  "Sultanah"
+ ],
+ "Dammam": [
+  "Al Faisaliyah",
+  "Al Shati",
+  "Al Fursan",
+  "Al Nuzha",
+  "Al Jalawiyah"
+ ],
+ "Khobar": [
+  "Al Aqrabiyah",
+  "Al Thuqbah",
+  "Al Rakah",
+  "Al Ulaya",
+  "Corniche"
+ ],
+ "Tabouk": [
+  "Al Muruj",
+  "Al Faisaliyah",
+  "Al Rawdah",
+  "Al Sulaimaniyah"
+ ],
+ "Abha": [
+  "Al Manhal",
+  "Al Khalidiyah",
+  "Al Mansak",
+  "Al Muwazafin"
+ ],
+ "Dubaï": [
+  "Deira",
+  "Bur Dubaï",
+  "Jumeirah",
+  "Al Barsha",
+  "Dubai Marina",
+  "Business Bay",
+  "Al Quoz",
+  "Mirdif"
+ ],
+ "Abou Dabi": [
+  "Al Khalidiyah",
+  "Al Mushrif",
+  "Khalifa City",
+  "Al Reem",
+  "Musaffah",
+  "Al Bateen"
+ ],
+ "Charjah": [
+  "Al Majaz",
+  "Al Nahda",
+  "Al Qasimia",
+  "Muwaileh",
+  "Al Khan"
+ ],
+ "Ajman": [
+  "Al Nuaimiya",
+  "Al Rashidiya",
+  "Al Jurf",
+  "Al Rawda"
+ ],
+ "Ras el-Khaïmah": [
+  "Al Nakheel",
+  "Al Dhait",
+  "Al Hamra",
+  "Khuzam"
+ ],
+ "Fujairah": [
+  "Centre-ville",
+  "Dibba",
+  "Al Faseel",
+  "Mirbah"
+ ],
+ "Al Ain": [
+  "Al Jimi",
+  "Al Muwaiji",
+  "Al Hili",
+  "Al Towayya",
+  "Zakher"
+ ],
+ "Doha": [
+  "West Bay",
+  "Al Sadd",
+  "Msheireb",
+  "Al Dafna",
+  "The Pearl",
+  "Al Waab",
+  "Bin Mahmoud",
+  "Najma"
+ ],
+ "Al Rayyan": [
+  "Muaither",
+  "Al Gharafa",
+  "Education City",
+  "Abu Hamour",
+  "Ain Khaled"
+ ],
+ "Al Wakrah": [
+  "Centre-ville",
+  "Al Wukair",
+  "Mesaieed",
+  "Barwa City"
+ ],
+ "Al Khor": [
+  "Centre-ville",
+  "Al Thakhira",
+  "Simaisma"
+ ],
+ "Umm Salal": [
+  "Umm Salal Mohammed",
+  "Umm Salal Ali",
+  "Al Kharaitiyat"
+ ],
+ "Damas": [
+  "Mezzeh",
+  "Abou Roummaneh",
+  "Al Malki",
+  "Bab Touma",
+  "Kafr Sousseh",
+  "Al Midan",
+  "Rukn al-Din",
+  "Jaramana"
+ ],
+ "Alep": [
+  "Al Aziziyah",
+  "Al Jamiliyah",
+  "Al Furqan",
+  "Al Shahba",
+  "Al Hamdaniyah",
+  "Bab al-Faraj"
+ ],
+ "Homs": [
+  "Al Hamidiyah",
+  "Al Inshaat",
+  "Al Waer",
+  "Bab Amr",
+  "Al Khalidiyah"
+ ],
+ "Lattaquié": [
+  "Al Ziraa",
+  "Al Tabiyat",
+  "Cheikh Daher",
+  "Raml al-Janoubi"
+ ],
+ "Hama": [
+  "Al Hader",
+  "Al Murabit",
+  "Al Sabouniyah",
+  "Bab Qibli"
+ ],
+ "Tartous": [
+  "Centre-ville",
+  "Corniche",
+  "Al Hamra",
+  "Banias"
+ ]
+}

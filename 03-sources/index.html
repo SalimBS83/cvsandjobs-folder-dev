@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--
+  CVs and Jobs : MAQUETTE V2 (front-end uniquement, prête à intégrer)
+  ------------------------------------------------------------------
+  Base : maquette V1 en production + module V2 ajouté en fin de <style> et de <body>.
+  Tout le code V2 est repérable par « V2 » / la classe « v2- » :
+    - CSS  : bloc « CVs and Jobs V2 : module Artisans » (fin du <style>)
+    - HTML : #v2sign (inscription générale), #reg (inscription artisan)
+    - JS   : js/02-v2-artisans.js (inscriptions, connexion, page Artisans, carte, espace artisan)
+             js/03-v2-langues.js (français, anglais, arabe)
+  Données : comptes, villes et numéros FICTIFS. Les appels serveur à créer sont signalés par « API: ».
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CVs and Jobs – V2 comptes et artisans (sources séparées)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/01-v1-site.css">
+<link rel="stylesheet" href="css/02-v2-artisans.css">
+<link rel="stylesheet" href="css/05-v2-artisans-suite.css">
+<!--v2-langues-css--><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/06-v2-langues.css"><!--/v2-langues-css--></head>
+<body>
+<div class="tool" role="toolbar" aria-label="Options de l’aperçu">
+<span><b>Profil</b><span class="seg" id="sType"><button aria-pressed="true" data-v="c">Candidats</button><button aria-pressed="false" data-v="f">Freelancers</button><button aria-pressed="false" data-v="j">Jobs</button><button aria-pressed="false" data-v="a">Artisans</button></span></span>
+<span><b>Écran</b><span class="seg" id="sSize"><button aria-pressed="true" data-v="d">Web</button><button aria-pressed="false" data-v="t">Tablette</button><button aria-pressed="false" data-v="m">Mobile</button></span></span>
+<span><b>Visiteur</b><span class="seg" id="sUser"><button aria-pressed="true" data-v="0">Non connecté</button><button aria-pressed="false" data-v="1">Connecté</button><button aria-pressed="false" data-v="3">Freelance</button><button aria-pressed="false" data-v="2">Entreprise</button><button aria-pressed="false" data-v="4">Artisan</button></span></span>
+<span><b>Thème</b><span class="seg" id="sTheme"><button aria-pressed="true" data-v="light">Clair</button><button aria-pressed="false" data-v="dark">Sombre</button></span></span>
+</div>
+<div class="frame d" id="frame"><div class="site"><div class="bk" id="bk" hidden></div>
+<div class="nav"><div class="logo"><i>CVj</i>CVs and Jobs</div>
+<label class="nsearch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="gs" placeholder="Rechercher un talent, une compétence, une expérience…" aria-label="Rechercher"></label>
+<div class="nlinks"><button class="nbtn" id="nsb" aria-label="Rechercher" aria-expanded="false" aria-controls="nsp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="nl hm" data-nv="c">Candidats</button><button class="nl hm" data-nv="j">Offres d’emploi</button><button class="nl hm" data-nv="f">Freelancers</button><button class="nl hm" data-nv="a">Artisans<em>Nouveau</em></button><button class="nbt art hm" id="npart" data-reg="1"><span class="ful">Je suis artisan, je m’inscris</span><span class="sht">Je suis artisan</span></button><button class="nbt y hm" id="npub" data-pub="1" hidden>Publier une offre</button><button type="button" class="cty-badge hm" id="cbadge" aria-label="Changer de pays" title="Cliquez pour changer de pays"><span>🇹🇳</span> <b>Tunisie</b> <small>▾</small></button><div class="lang hm" id="lang"><button class="lbtn" id="langb" aria-expanded="false" aria-haspopup="true"><span id="langt">FR</span></button><div class="menu lmenu" id="langm" hidden><button class="on" data-lc="FR">Français</button><button data-lc="AR">العربية</button><button data-lc="EN">English</button></div></div><div class="nauth" id="nauth"><button class="nbt" data-m="login" aria-label="Se connecter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="at">Se connecter</span></button><button class="nbt y" data-m="reg">S’inscrire</button><button class="nbt" id="nauthb" type="button" aria-expanded="false" aria-haspopup="true" aria-label="Connexion"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button><div class="menu" id="nauthm" hidden><button data-m="login">Se connecter</button><button data-m="reg">Créer un compte</button></div></div><div class="acc" id="accw" hidden><button class="nl cv" id="accb" aria-expanded="false" aria-label="Mon compte"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="at">Mon compte</span></button><div class="menu" id="accm" hidden></div></div><button class="nbtn" id="nmb" aria-label="Menu" aria-expanded="false" aria-controls="nmp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div><div class="npanel nsp" id="nsp" hidden><label class="nsearch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="nsi" type="search" enterkeyhint="search" placeholder="Rechercher un talent, une compétence…" aria-label="Rechercher"></label></div><div class="npanel nmp" id="nmp" hidden><small>Explorer</small><button class="npi" data-nv="c">Candidats</button><button class="npi" data-nv="j">Offres d’emploi</button><button class="npi" data-nv="f">Freelancers</button><button class="npi" data-nv="a">Artisans <span>Nouveau</span></button><button class="npi pub" id="npubm" data-pub="1" hidden>Publier une offre</button><button class="npi pub" id="npartm" data-reg="1">Je suis artisan, je m’inscris</button><hr><small>Langue</small><div class="lgrow"><button class="lchip on" data-lc="FR">Français</button><button class="lchip" data-lc="AR">العربية</button><button class="lchip" data-lc="EN">English</button></div><hr><small>Mon compte</small><div id="npa"></div></div></div>
+<div class="hdad"><div class="hbw"><small>Publicité</small><div class="ad hb"><b>Votre publicité ici</b><small class="d1">1400 × 250 px</small><small class="d2">728 × 90 px</small><small class="d3">320 × 100 px</small></div></div></div>
+<div id="prof" hidden></div>
+<div id="job" hidden></div>
+<div id="reg" hidden></div>
+<input type="file" id="galf" accept="image/*" hidden>
+<div id="lgp" hidden><div class="lgp lgx">
+<button class="pfb" data-lgback="1">← Retour</button>
+<header class="lgxh"><span class="lgxi" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h3a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3h-3"/><path d="m10 17 5-5-5-5"/><path d="M15 12H3"/></svg></span><div><h1>Connexion</h1><p class="lgxp">Connectez-vous pour accéder à votre compte.</p></div></header>
+<div class="lgc lgxc">
+<button type="button" class="sso-btn sso-google" data-lgg="1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.14-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98Z"/></svg><span>Continuer avec Google</span></button>
+<button type="button" class="sso-btn sso-tel" data-v2="smslogin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Continuer avec le téléphone</span></button>
+<div class="lgxor"><span>ou avec votre e-mail</span></div>
+<label for="lge">E-mail</label><input id="lge" type="email" placeholder="vous@exemple.tn" autocomplete="email"><label for="lgpw">Mot de passe</label><input id="lgpw" type="password" placeholder="Votre mot de passe" autocomplete="current-password">
+<div class="lgxr"><label class="v2-check"><input type="checkbox" id="lgkeep">Garder la session ouverte</label><button type="button" class="v2-link" data-v2="forgot">Mot de passe oublié ?</button></div>
+<button class="cta lgxb" data-lgok="1">Se connecter</button>
+</div>
+<div class="lgxs"><span class="lgxsi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><span>Vous n’avez pas encore de compte ?</span><a href="#" data-noop="1">Créer un compte</a></div>
+</div></div>
+<div class="wrap">
+<aside class="side"><div class="sbody">
+<div class="me" id="me" hidden></div>
+<div class="filt ftop"><div class="fh"><h3>Filtres</h3><button class="rst" id="rst" disabled>Réinitialiser</button></div><div class="chips" id="chips"></div></div>
+<div id="fdd"></div>
+</div><div class="apl"><button class="ghost" id="cancel">Annuler</button><button class="cta" id="apply">Appliquer</button></div></aside>
+<section class="main">
+<div class="mh"><div><h1 id="h1"></h1><p class="cnt" id="cnt"></p></div><label class="srt" id="srt" hidden>Trier par <select id="sorts"><option value="rec">Plus récentes</option><option value="old">Plus anciennes</option><option value="sal">Salaire décroissant</option></select></label><button class="fb" id="fbtn">Filtres<em id="fbn"></em></button></div>
+<div class="aq" id="aq" hidden><div class="aqr"><label class="sq"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="aqi" type="search" placeholder="Que savez-vous faire ? ex. fuite d’eau, carrelage, gâteau…" aria-label="Rechercher un savoir-faire"></label><button type="button" class="near" data-near="1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>À proximité de moi</span></button></div><div class="qch" id="aqc"></div></div>
+<div class="list" id="list"></div>
+</section>
+<aside class="rail" id="rail"></aside>
+</div>
+<!-- ===== V2 : conteneurs des nouvelles pages (contenu généré par le script V2) ===== -->
+<div id="v2sign" class="v2-wiz" hidden></div>
+<footer class="foot"><div class="fin">
+<div class="fb"><div class="logo"><i>CVj</i>CVs and Jobs</div><p>Là où les talents rencontrent les opportunités, et où les entreprises trouvent leurs équipes.</p></div>
+<nav class="fc"><h4>À propos</h4><a href="#">Qui sommes-nous ?</a><a href="#">Comment ça marche ?</a><a href="#">Nous contacter</a></nav>
+<nav class="fc"><h4>Pour les candidats</h4><a href="#">Trouver un job</a><a href="#">Créer un profil</a></nav>
+<nav class="fc"><h4>Pour les entreprises</h4><a href="#">Rechercher un talent</a></nav>
+<nav class="fc"><h4>Pour les artisans</h4><a href="#" data-nv="a">Trouver un artisan</a><a href="#" data-reg="1">Je suis artisan, je m’inscris</a></nav>
+<nav class="fc"><h4>Pour les freelancers</h4><a href="#">Trouver des missions</a><a href="#">Créer un profil freelance</a></nav>
+<div class="fc"><h4>Suivez-nous</h4><div class="soc"><a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"  aria-hidden="true"><path d="M14 8V6.5c0-.7.3-1 1-1h2V2h-2.8C11.5 2 10 3.7 10 6.2V8H8v3.5h2V22h4V11.5h2.6L17 8z"/></svg></a><a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"  aria-hidden="true"><path d="M4.5 9h3.6v11H4.5zM6.3 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM10 9h3.4v1.5c.5-.9 1.7-1.8 3.5-1.8 3.6 0 4.1 2.4 4.1 5.4V20h-3.6v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H10z"/></svg></a></div></div>
+</div>
+<div class="fbot"><span>© 2026 CVs and Jobs. Tous droits réservés.</span><span class="fflags" id="fflags" role="img" aria-label="Tunisia, Syria, Egypt, Saudi Arabia, United Arab Emirates, Qatar"></span><span class="fl2"><a href="#">Conditions d’utilisation</a><a href="#">Politique de confidentialité</a><a href="#">Mentions légales</a></span></div></footer>
+</div></div>
+<p class="note">Maquette : les noms et photos sont fictifs. Les zones grisées « Publicité » montrent les tailles standard : 300 × 250 dans la colonne de droite (écran large), 728 × 90 dans la liste, 320 × 100 sur mobile. Clique sur « Voir plus » pour ouvrir un profil. <b>V2</b> : « S’inscrire → Je suis artisan » (Google, téléphone ou e-mail ; code SMS de démo : 1234), « Visiteur → Admin » pour l’espace d’administration.</p>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="pjh"><div class="rmb pjb"><div class="rmh"><h4 id="pjh">Ajouter un projet</h4><button class="rmx" id="pjx" aria-label="Fermer">×</button></div><div class="rmc"><div class="pgf">
+<div class="fld"><label for="pjt">Titre <i>*</i></label><input id="pjt" maxlength="100" placeholder="Un titre court et descriptif"></div>
+<div class="fld" dir="rtl"><label for="pjta">Titre (AR) <i>*</i></label><input id="pjta" maxlength="100" placeholder="عنوان مختصر و واضح"></div>
+<div class="fld"><label for="pjr">Rôle</label><input id="pjr" maxlength="80" placeholder="ex. ingénieur front-end"></div>
+<div class="fld" dir="rtl"><label for="pjra">Rôle (AR)</label><input id="pjra" maxlength="80" placeholder="مثال : مطور واجهة أمامية"></div>
+<div class="fld"><label for="pjd">Description <i>*</i></label><textarea id="pjd" maxlength="300" rows="4" placeholder="Décrivez les objectifs du projet et votre impact"></textarea><div class="cn2" id="pjdc">(0/300)</div></div>
+<div class="fld" dir="rtl"><label for="pjda">الوصف <i>*</i></label><textarea id="pjda" maxlength="300" rows="4" placeholder="صف أهداف المشروع و تأثيرك فيه"></textarea><div class="cn2" id="pjdac">(0/300)</div></div>
+<div class="fld full"><label for="pjl">Lien <i>*</i></label><input id="pjl" type="url" maxlength="300" placeholder="Entrez l’URL du projet (https://…)"><div class="cn2 er" id="pjer" hidden>Lien invalide : l’adresse doit commencer par https://</div></div>
+</div></div><div class="rmf"><button class="gh gr" id="pjno">Annuler</button><button class="cta" id="pjok" disabled>✓ <span id="pjbt">Ajouter un projet</span></button></div></div></div>
+<div class="modal" id="rmodal" role="dialog" aria-modal="true" aria-labelledby="rt"><div class="rmb"><div class="rmh"><h4 id="rt">Ajouter une recommandation</h4><button class="rmx" id="rx" aria-label="Fermer">×</button></div><div class="rmc"><div class="rmw"><div class="fic" id="rmic"></div><div><small>Recommandation pour :</small><b id="rfor"></b></div></div><label class="rml" for="rtx">Ajouter votre recommandation <i>*</i></label><textarea id="rtx" maxlength="200" rows="4"></textarea><div class="rcn"><span id="rct">0 / 200 caractères</span></div></div><div class="rmf"><button class="gh" id="rno">Annuler</button><button class="cta" id="rok" disabled>✓ Soumettre</button></div></div></div>
+<div class="cty" id="cty" role="dialog" aria-modal="true" aria-label="Select your country"><div class="ctyc"><button class="ctyo" type="button" data-country="Tunisia"><img src="assets/drapeaux/tunisie.svg" alt="Flag of Tunisia" width="120" height="80"><span>Tunisia</span></button><button class="ctyo" type="button" data-country="Syria"><img src="assets/drapeaux/syrie.svg" alt="Flag of Syria" width="120" height="80"><span>Syria</span></button><button class="ctyo" type="button" data-country="Egypt"><img src="assets/drapeaux/egypte.svg" alt="Flag of Egypt" width="120" height="80"><span>Egypt</span></button><button class="ctyo" type="button" data-country="Saudi Arabia"><img src="assets/drapeaux/arabie-saoudite.svg" alt="Flag of Saudi Arabia" width="120" height="80"><span>Saudi Arabia</span></button><button class="ctyo" type="button" data-country="United Arab Emirates"><img src="assets/drapeaux/emirats-arabes-unis.svg" alt="Flag of United Arab Emirates" width="120" height="80"><span>United Arab Emirates</span></button><button class="ctyo" type="button" data-country="Qatar"><img src="assets/drapeaux/qatar.svg" alt="Flag of Qatar" width="120" height="80"><span>Qatar</span></button></div></div>
+<script src="js/01-v1-site.js"></script>
+<script src="js/02-v2-artisans.js"></script>
+<!--v2-langues-js--><script src="js/03-v2-langues.js"></script><!--/v2-langues-js-->
+</body>
+</html>

@@ -1,0 +1,34 @@
+/* ===== extrait de 03-sources/css/01-v1-site.css ===== */
+.stars{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--b1bg);border-radius:8px;padding:7px 10px}
+.stars b{font-size:24px;font-weight:700;line-height:1;color:var(--ink)}
+.stars .col{display:flex;flex-direction:column;gap:2px;font-size:12px;font-weight:500;color:var(--b1)}
+.stars.no{background:var(--cand)}
+.stars.no span{color:var(--mut)}
+.stars{background:none;padding:0;border:0;justify-content:center;gap:8px;align-items:center}
+.stars .l{display:flex;align-items:center;gap:6px}
+.stars .st{font-size:19px;letter-spacing:0}
+.stars .nt{font-size:12px;font-weight:500;color:var(--mut)}
+.stars .nb{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.stars.no{background:none}
+.stars.no .nb{color:var(--mut);font-weight:500;font-size:13px}
+.stars i{font-style:normal;color:var(--yd);letter-spacing:1px}
+@container (max-width:640px){ .act .stars{grid-area:rc;text-align:end;justify-self:end} }
+.nbt.art{border:1.5px solid var(--ink);font-weight:700;padding:9px 14px}
+.nbt.art:hover{background:var(--ink);color:var(--surf)}
+.nbt.art .sht{display:none}
+@container (min-width:1001px) and (max-width:1250px){ .nbt.art .ful{display:none} }
+@container (min-width:1001px) and (max-width:1250px){ .nbt.art .sht{display:inline} }
+.promo.art{border:2px solid var(--y);background:linear-gradient(135deg,var(--surf),var(--b1bg))}
+.promo.art h3{font-size:17px;font-weight:800}
+
+/* ===== extrait de 03-sources/css/02-v2-artisans.css ===== */
+@container (min-width:1001px){ .nbt.art .ful{display:none} }
+@container (min-width:1001px){ .nbt.art .sht{display:inline} }
+.stars .st i{letter-spacing:inherit}
+@container (max-width:640px){ .act .stars{grid-area:st;justify-self:start;text-align:start;display:flex;align-items:center;gap:8px;margin-top:2px} }
+@container (max-width:640px){ .act .stars .l{display:inline-flex;align-items:center;gap:6px} }
+@container (max-width:640px){ .bdw{grid-area:bd;display:flex;flex-direction:column;gap:5px;min-width:0;margin-top:5px} }
+@container (max-width:640px){ .bdw .bad{grid-area:auto} }
+
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.bdw{display:flex;flex-direction:column;gap:4px;min-width:0}

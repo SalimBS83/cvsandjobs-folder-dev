@@ -1,0 +1,6304 @@
+{
+ "ui": [
+  {
+   "fr": "Candidats",
+   "en": "Candidates",
+   "ar": "المرشحون"
+  },
+  {
+   "fr": "Offres d’emploi",
+   "en": "Jobs",
+   "ar": "عروض الشغل"
+  },
+  {
+   "fr": "Freelancers",
+   "en": "Freelancers",
+   "ar": "المستقلون"
+  },
+  {
+   "fr": "Artisans",
+   "en": "Tradespeople",
+   "ar": "الحرفيون"
+  },
+  {
+   "fr": "Artisans (nouveau)",
+   "en": "Tradespeople (new)",
+   "ar": "الحرفيون (جديد)"
+  },
+  {
+   "fr": "Nouveau",
+   "en": "New",
+   "ar": "جديد"
+  },
+  {
+   "fr": "NEW",
+   "en": "NEW",
+   "ar": "جديد"
+  },
+  {
+   "fr": "Se connecter",
+   "en": "Log in",
+   "ar": "تسجيل الدخول"
+  },
+  {
+   "fr": "S’inscrire",
+   "en": "Sign up",
+   "ar": "إنشاء حساب"
+  },
+  {
+   "fr": "Connexion",
+   "en": "Log in",
+   "ar": "الدخول"
+  },
+  {
+   "fr": "Mon compte",
+   "en": "My account",
+   "ar": "حسابي"
+  },
+  {
+   "fr": "Menu",
+   "en": "Menu",
+   "ar": "القائمة"
+  },
+  {
+   "fr": "Rechercher",
+   "en": "Search",
+   "ar": "بحث"
+  },
+  {
+   "fr": "Plombier, électricien, peintre…",
+   "en": "Plumber, electrician, painter…",
+   "ar": "سبّاك، كهربائي، نقّاش…"
+  },
+  {
+   "fr": "Rechercher un artisan",
+   "en": "Search for a tradesperson",
+   "ar": "ابحث عن حرفي"
+  },
+  {
+   "fr": "Rechercher un artisan : plombier, électricien, peintre…",
+   "en": "Search for a tradesperson: plumber, electrician, painter…",
+   "ar": "ابحث عن حرفي: سبّاك، كهربائي، نقّاش…"
+  },
+  {
+   "fr": "Rechercher un talent, une compétence…",
+   "en": "Search for a talent or skill…",
+   "ar": "ابحث عن كفاءة أو مهارة…"
+  },
+  {
+   "fr": "Talent, compétence…",
+   "en": "Talent, skill…",
+   "ar": "كفاءة، مهارة…"
+  },
+  {
+   "fr": "Que savez-vous faire ? ex. fuite d’eau, carrelage, gâteau…",
+   "en": "What can you do? e.g. water leak, tiling, cake…",
+   "ar": "ماذا تتقن؟ مثال: تسرّب مياه، تبليط، حلويات…"
+  },
+  {
+   "fr": "Rechercher un savoir-faire",
+   "en": "Search for a skill",
+   "ar": "ابحث عن مهارة"
+  },
+  {
+   "fr": "Changer de pays",
+   "en": "Change country",
+   "ar": "تغيير البلد"
+  },
+  {
+   "fr": "Cliquez pour changer de pays",
+   "en": "Click to change country",
+   "ar": "اضغط لتغيير البلد"
+  },
+  {
+   "fr": "Publicité",
+   "en": "Advertisement",
+   "ar": "إعلان"
+  },
+  {
+   "fr": "Filtres",
+   "en": "Filters",
+   "ar": "الفلاتر"
+  },
+  {
+   "fr": "Réinitialiser",
+   "en": "Reset",
+   "ar": "إعادة الضبط"
+  },
+  {
+   "fr": "Réinitialiser les filtres",
+   "en": "Reset filters",
+   "ar": "إعادة ضبط التصفية"
+  },
+  {
+   "fr": "Ville",
+   "en": "City",
+   "ar": "المدينة"
+  },
+  {
+   "fr": "Métier",
+   "en": "Trade",
+   "ar": "المهنة"
+  },
+  {
+   "fr": "Gouvernorat",
+   "en": "Governorate",
+   "ar": "المدينة"
+  },
+  {
+   "fr": "Délégation",
+   "en": "Delegation",
+   "ar": "المنطقة"
+  },
+  {
+   "fr": "Quartier",
+   "en": "District",
+   "ar": "الحي"
+  },
+  {
+   "fr": "Secteur",
+   "en": "Sector",
+   "ar": "القطاع"
+  },
+  {
+   "fr": "Pays",
+   "en": "Country",
+   "ar": "البلد"
+  },
+  {
+   "fr": "Années d’expérience",
+   "en": "Years of experience",
+   "ar": "سنوات الخبرة"
+  },
+  {
+   "fr": "Type de contrat",
+   "en": "Contract type",
+   "ar": "نوع العقد"
+  },
+  {
+   "fr": "Mode de travail",
+   "en": "Work mode",
+   "ar": "نمط العمل"
+  },
+  {
+   "fr": "Badges",
+   "en": "Badges",
+   "ar": "الشارات"
+  },
+  {
+   "fr": "Compétences",
+   "en": "Skills",
+   "ar": "المهارات"
+  },
+  {
+   "fr": "Tous les métiers",
+   "en": "All trades",
+   "ar": "كل المهن"
+  },
+  {
+   "fr": "Filtrer par métier",
+   "en": "Filter by trade",
+   "ar": "التصفية حسب المهنة"
+  },
+  {
+   "fr": "Métier :",
+   "en": "Trade:",
+   "ar": "المهنة:"
+  },
+  {
+   "fr": "Choisir",
+   "en": "Select",
+   "ar": "اختر"
+  },
+  {
+   "fr": "Choisir dans la liste",
+   "en": "Select from the list",
+   "ar": "اختر من القائمة"
+  },
+  {
+   "fr": "Là où les talents rencontrent les opportunités, et où les entreprises trouvent leurs équipes.",
+   "en": "Where talent meets opportunity, and companies find their teams.",
+   "ar": "حيث تلتقي الكفاءات بالفرص، وتجد الشركات فرقها."
+  },
+  {
+   "fr": "À propos",
+   "en": "About",
+   "ar": "عن المنصة"
+  },
+  {
+   "fr": "Qui sommes-nous ?",
+   "en": "Who we are",
+   "ar": "من نحن؟"
+  },
+  {
+   "fr": "Comment ça marche ?",
+   "en": "How it works",
+   "ar": "كيف تعمل المنصة؟"
+  },
+  {
+   "fr": "Nous contacter",
+   "en": "Contact us",
+   "ar": "اتصل بنا"
+  },
+  {
+   "fr": "Pour les candidats",
+   "en": "For candidates",
+   "ar": "للمرشحين"
+  },
+  {
+   "fr": "Trouver un job",
+   "en": "Find a job",
+   "ar": "ابحث عن عمل"
+  },
+  {
+   "fr": "Créer un profil",
+   "en": "Create a profile",
+   "ar": "أنشئ ملفك"
+  },
+  {
+   "fr": "Pour les entreprises",
+   "en": "For companies",
+   "ar": "للشركات"
+  },
+  {
+   "fr": "Rechercher un talent",
+   "en": "Find talent",
+   "ar": "ابحث عن كفاءة"
+  },
+  {
+   "fr": "Pour les artisans",
+   "en": "For tradespeople",
+   "ar": "للحرفيين"
+  },
+  {
+   "fr": "Trouver un artisan",
+   "en": "Find a tradesperson",
+   "ar": "ابحث عن حرفي"
+  },
+  {
+   "fr": "Je suis artisan, je m’inscris",
+   "en": "I’m a tradesperson, sign me up",
+   "ar": "أنا حرفي، أريد التسجيل"
+  },
+  {
+   "fr": "Pour les freelancers",
+   "en": "For freelancers",
+   "ar": "للمستقلين"
+  },
+  {
+   "fr": "Trouver des missions",
+   "en": "Find projects",
+   "ar": "ابحث عن مهام"
+  },
+  {
+   "fr": "Créer un profil freelance",
+   "en": "Create a freelancer profile",
+   "ar": "أنشئ ملفك كمستقل"
+  },
+  {
+   "fr": "Suivez-nous",
+   "en": "Follow us",
+   "ar": "تابعنا"
+  },
+  {
+   "fr": "© 2026 CVs and Jobs. Tous droits réservés.",
+   "en": "© 2026 CVs and Jobs. All rights reserved.",
+   "ar": "© 2026 CVs and Jobs. جميع الحقوق محفوظة."
+  },
+  {
+   "fr": "Conditions d’utilisation",
+   "en": "Terms of use",
+   "ar": "شروط الاستخدام"
+  },
+  {
+   "fr": "Politique de confidentialité",
+   "en": "Privacy policy",
+   "ar": "سياسة الخصوصية"
+  },
+  {
+   "fr": "Mentions légales",
+   "en": "Legal notice",
+   "ar": "الإشعارات القانونية"
+  },
+  {
+   "fr": "Vous cherchez un emploi ?",
+   "en": "Looking for a job?",
+   "ar": "هل تبحث عن عمل؟"
+  },
+  {
+   "fr": "Créez votre profil et laissez les recruteurs vous trouver.",
+   "en": "Create your profile and let recruiters find you.",
+   "ar": "أنشئ ملفك ودع المشغّلين يجدونك."
+  },
+  {
+   "fr": "Vous êtes artisan ?",
+   "en": "Are you a tradesperson?",
+   "ar": "هل أنت حرفي؟"
+  },
+  {
+   "fr": "Créez votre profil gratuit en 2 minutes. Les clients de votre ville vous trouvent et vous appellent.",
+   "en": "Create your free profile in 2 minutes. Customers in your area find you and call you.",
+   "ar": "أنشئ ملفك المجاني في دقيقتين. حرفاء منطقتك يجدونك ويتصلون بك."
+  },
+  {
+   "fr": "Voir mon profil",
+   "en": "View my profile",
+   "ar": "عرض ملفي"
+  },
+  {
+   "fr": "Complétez-le pour recevoir plus d’appels.",
+   "en": "Complete it to get more calls.",
+   "ar": "أكمله لتحصل على مكالمات أكثر."
+  },
+  {
+   "fr": "Voir plus",
+   "en": "Show more",
+   "ar": "عرض المزيد"
+  },
+  {
+   "fr": "Réduire",
+   "en": "Show less",
+   "ar": "إخفاء"
+  },
+  {
+   "fr": "Fermer",
+   "en": "Close",
+   "ar": "إغلاق"
+  },
+  {
+   "fr": "Retour",
+   "en": "Back",
+   "ar": "رجوع"
+  },
+  {
+   "fr": "← Retour",
+   "en": "← Back",
+   "ar": "→ رجوع"
+  },
+  {
+   "fr": "Annuler",
+   "en": "Cancel",
+   "ar": "إلغاء"
+  },
+  {
+   "fr": "← Annuler",
+   "en": "← Cancel",
+   "ar": "→ إلغاء"
+  },
+  {
+   "fr": "Enregistrer",
+   "en": "Save",
+   "ar": "حفظ"
+  },
+  {
+   "fr": "Continuer",
+   "en": "Continue",
+   "ar": "متابعة"
+  },
+  {
+   "fr": "Supprimer",
+   "en": "Delete",
+   "ar": "حذف"
+  },
+  {
+   "fr": "Modifier",
+   "en": "Edit",
+   "ar": "تعديل"
+  },
+  {
+   "fr": "Confirmation",
+   "en": "Confirmation",
+   "ar": "تأكيد"
+  },
+  {
+   "fr": "facultatif",
+   "en": "optional",
+   "ar": "اختياري"
+  },
+  {
+   "fr": "Afficher",
+   "en": "Show",
+   "ar": "إظهار"
+  },
+  {
+   "fr": "Masquer",
+   "en": "Hide",
+   "ar": "إخفاء"
+  },
+  {
+   "fr": "Afficher le mot de passe",
+   "en": "Show password",
+   "ar": "إظهار كلمة السر"
+  },
+  {
+   "fr": "Masquer le mot de passe",
+   "en": "Hide password",
+   "ar": "إخفاء كلمة السر"
+  },
+  {
+   "fr": "Copié",
+   "en": "Copied",
+   "ar": "تم النسخ"
+  },
+  {
+   "fr": "Aucun résultat pour «",
+   "en": "No results for “",
+   "ar": "لا نتائج لـ «"
+  },
+  {
+   "fr": "Autour de moi",
+   "en": "Near me",
+   "ar": "بالقرب مني"
+  },
+  {
+   "fr": "Autour de moi : voir les artisans sur la carte",
+   "en": "Near me: see tradespeople on the map",
+   "ar": "بالقرب مني: شاهد الحرفيين على الخريطة"
+  },
+  {
+   "fr": "Pas encore d’avis",
+   "en": "No reviews yet",
+   "ar": "لا توجد تقييمات بعد"
+  },
+  {
+   "fr": "Aucun avis pour le moment.",
+   "en": "No reviews yet.",
+   "ar": "لا توجد تقييمات حاليًا."
+  },
+  {
+   "fr": "Voir les avis",
+   "en": "See reviews",
+   "ar": "عرض التقييمات"
+  },
+  {
+   "fr": "Voir sur la carte",
+   "en": "View on map",
+   "ar": "عرض على الخريطة"
+  },
+  {
+   "fr": "Localiser sur la carte",
+   "en": "Show on map",
+   "ar": "تحديد الموقع على الخريطة"
+  },
+  {
+   "fr": "Itinéraire en voiture",
+   "en": "Driving directions",
+   "ar": "المسار بالسيارة"
+  },
+  {
+   "fr": "🚗 Itinéraire en voiture",
+   "en": "🚗 Driving directions",
+   "ar": "🚗 المسار بالسيارة"
+  },
+  {
+   "fr": "Itinéraire",
+   "en": "Directions",
+   "ar": "المسار"
+  },
+  {
+   "fr": "Localisation :",
+   "en": "Location:",
+   "ar": "الموقع:"
+  },
+  {
+   "fr": "À propos de moi",
+   "en": "About me",
+   "ar": "نبذة عني"
+  },
+  {
+   "fr": "Ce que je sais faire",
+   "en": "What I can do",
+   "ar": "ما أتقنه"
+  },
+  {
+   "fr": "Expériences",
+   "en": "Experience",
+   "ar": "الخبرات"
+  },
+  {
+   "fr": "Expériences professionnelles",
+   "en": "Work experience",
+   "ar": "الخبرات المهنية"
+  },
+  {
+   "fr": "Du plus récent au plus ancien",
+   "en": "Most recent first",
+   "ar": "من الأحدث إلى الأقدم"
+  },
+  {
+   "fr": "En poste",
+   "en": "Current",
+   "ar": "على رأس العمل"
+  },
+  {
+   "fr": "Galerie de réalisations",
+   "en": "Gallery of work",
+   "ar": "معرض الأعمال"
+  },
+  {
+   "fr": "Contacter cet artisan",
+   "en": "Contact this tradesperson",
+   "ar": "تواصل مع هذا الحرفي"
+  },
+  {
+   "fr": "Appelez-moi directement pour discuter de votre besoin ou demander un devis.",
+   "en": "Call me directly to discuss what you need or to ask for a quote.",
+   "ar": "اتصل بي مباشرة لمناقشة حاجتك أو طلب عرض سعر."
+  },
+  {
+   "fr": "Téléphone",
+   "en": "Phone",
+   "ar": "الهاتف"
+  },
+  {
+   "fr": "WhatsApp",
+   "en": "WhatsApp",
+   "ar": "واتساب"
+  },
+  {
+   "fr": "Écrire sur WhatsApp",
+   "en": "Message on WhatsApp",
+   "ar": "راسلني على واتساب"
+  },
+  {
+   "fr": "C’est le seul moyen de me contacter.",
+   "en": "This is the only way to reach me.",
+   "ar": "هذه هي الطريقة الوحيدة للتواصل معي."
+  },
+  {
+   "fr": "Non communiqué",
+   "en": "Not provided",
+   "ar": "غير متوفر"
+  },
+  {
+   "fr": "Avis clients",
+   "en": "Customer reviews",
+   "ar": "تقييمات الحرفاء"
+  },
+  {
+   "fr": "Ajouter votre avis",
+   "en": "Add your review",
+   "ar": "أضف تقييمك"
+  },
+  {
+   "fr": "Votre note",
+   "en": "Your rating",
+   "ar": "تقييمك"
+  },
+  {
+   "fr": "Client",
+   "en": "Customer",
+   "ar": "حريف"
+  },
+  {
+   "fr": "Avis publié",
+   "en": "Review published",
+   "ar": "تم نشر التقييم"
+  },
+  {
+   "fr": "Avis supprimé",
+   "en": "Review deleted",
+   "ar": "تم حذف التقييم"
+  },
+  {
+   "fr": "Plombier, électricien, peintre…",
+   "en": "Plumber, electrician, painter…",
+   "ar": "سبّاك، كهربائي، نقّاش…"
+  },
+  {
+   "fr": "Votre profil",
+   "en": "Your profile",
+   "ar": "ملفك الشخصي"
+  },
+  {
+   "fr": "C’est exactement ce que voient vos clients.",
+   "en": "This is exactly what your customers see.",
+   "ar": "هذا بالضبط ما يراه حرفاؤك."
+  },
+  {
+   "fr": "Modifier mon profil",
+   "en": "Edit my profile",
+   "ar": "تعديل ملفي"
+  },
+  {
+   "fr": "Mode modification",
+   "en": "Edit mode",
+   "ar": "وضع التعديل"
+  },
+  {
+   "fr": "Touchez « Modifier » sur chaque section. Vos clients verront les changements après l’enregistrement.",
+   "en": "Tap “Edit” on each section. Your customers will see the changes after you save.",
+   "ar": "اضغط على «تعديل» في كل قسم. سيرى حرفاؤك التغييرات بعد الحفظ."
+  },
+  {
+   "fr": "+ Badge",
+   "en": "+ Badge",
+   "ar": "+ شارة"
+  },
+  {
+   "fr": "+ Ajouter",
+   "en": "+ Add",
+   "ar": "+ إضافة"
+  },
+  {
+   "fr": "+ Ajouter une expérience",
+   "en": "+ Add experience",
+   "ar": "+ إضافة خبرة"
+  },
+  {
+   "fr": "+ Nouveau dossier",
+   "en": "+ New folder",
+   "ar": "+ مجلد جديد"
+  },
+  {
+   "fr": "Nouveau dossier",
+   "en": "New folder",
+   "ar": "مجلد جديد"
+  },
+  {
+   "fr": "4 dossiers au maximum, 8 photos par dossier.",
+   "en": "Up to 4 folders, 8 photos per folder.",
+   "ar": "4 مجلدات كحدّ أقصى، و8 صور في كل مجلد."
+  },
+  {
+   "fr": "Modifier mon numéro",
+   "en": "Change my number",
+   "ar": "تغيير رقمي"
+  },
+  {
+   "fr": "Afficher mon numéro au public",
+   "en": "Show my number publicly",
+   "ar": "إظهار رقمي للعموم"
+  },
+  {
+   "fr": "Activé : votre numéro est visible par tous les visiteurs.",
+   "en": "On: your number is visible to all visitors.",
+   "ar": "مفعّل: رقمك ظاهر لجميع الزوار."
+  },
+  {
+   "fr": "Désactivé : le public voit « Non communiqué ».",
+   "en": "Off: the public sees “Not provided”.",
+   "ar": "معطّل: يرى العموم «غير متوفر»."
+  },
+  {
+   "fr": "Désactivé : le public voit « Non communiqué » à la place du numéro.",
+   "en": "Off: the public sees “Not provided” instead of the number.",
+   "ar": "معطّل: يرى العموم «غير متوفر» بدل الرقم."
+  },
+  {
+   "fr": "Modifications en cours",
+   "en": "Unsaved changes",
+   "ar": "تعديلات قيد الإنجاز"
+  },
+  {
+   "fr": "Enregistrer les modifications",
+   "en": "Save changes",
+   "ar": "حفظ التعديلات"
+  },
+  {
+   "fr": "Changer la photo de profil",
+   "en": "Change profile photo",
+   "ar": "تغيير صورة الملف"
+  },
+  {
+   "fr": "Changer la photo",
+   "en": "Change photo",
+   "ar": "تغيير الصورة"
+  },
+  {
+   "fr": "Modifier ma localisation",
+   "en": "Edit my location",
+   "ar": "تعديل موقعي"
+  },
+  {
+   "fr": "Modifier ma présentation",
+   "en": "Edit my introduction",
+   "ar": "تعديل نبذتي"
+  },
+  {
+   "fr": "Ajouter un savoir-faire",
+   "en": "Add a skill",
+   "ar": "إضافة مهارة"
+  },
+  {
+   "fr": "Modifications enregistrées",
+   "en": "Changes saved",
+   "ar": "تم حفظ التعديلات"
+  },
+  {
+   "fr": "Voici l’aperçu, tel que le voient vos clients.",
+   "en": "Here is the preview, as your customers see it.",
+   "ar": "هذه المعاينة كما يراها حرفاؤك."
+  },
+  {
+   "fr": "Profil mis à jour",
+   "en": "Profile updated",
+   "ar": "تم تحديث الملف"
+  },
+  {
+   "fr": "Photo de profil",
+   "en": "Profile photo",
+   "ar": "صورة الملف"
+  },
+  {
+   "fr": "Choisir une photo",
+   "en": "Choose a photo",
+   "ar": "اختيار صورة"
+  },
+  {
+   "fr": "Supprimer la photo",
+   "en": "Delete photo",
+   "ar": "حذف الصورة"
+  },
+  {
+   "fr": "Ce numéro est aussi mon WhatsApp",
+   "en": "This number is also my WhatsApp",
+   "ar": "هذا الرقم هو أيضًا رقم الواتساب الخاص بي"
+  },
+  {
+   "fr": "Numéro actuel :",
+   "en": "Current number:",
+   "ar": "الرقم الحالي:"
+  },
+  {
+   "fr": "WhatsApp activé sur votre fiche",
+   "en": "WhatsApp enabled on your profile",
+   "ar": "تم تفعيل واتساب في ملفك"
+  },
+  {
+   "fr": "WhatsApp retiré de votre fiche",
+   "en": "WhatsApp removed from your profile",
+   "ar": "تم إزالة واتساب من ملفك"
+  },
+  {
+   "fr": "C’est déjà votre numéro actuel. Saisissez un autre numéro.",
+   "en": "This is already your current number. Enter a different one.",
+   "ar": "هذا هو رقمك الحالي. أدخل رقمًا آخر."
+  },
+  {
+   "fr": "Choisissez d’abord un gouvernorat.",
+   "en": "Choose a governorate first.",
+   "ar": "اختر المدينة أولاً."
+  },
+  {
+   "fr": "Choisissez un seul gouvernorat.",
+   "en": "Choose only one governorate.",
+   "ar": "اختر مدينة واحدة فقط."
+  },
+  {
+   "fr": "Tous les gouvernorats",
+   "en": "All governorates",
+   "ar": "كل المدن"
+  },
+  {
+   "fr": "Toutes les délégations",
+   "en": "All delegations",
+   "ar": "كل المناطق"
+  },
+  {
+   "fr": "Filtrer par gouvernorat",
+   "en": "Filter by governorate",
+   "ar": "التصفية حسب المدينة"
+  },
+  {
+   "fr": "Filtrer par délégation",
+   "en": "Filter by delegation",
+   "ar": "التصفية حسب المنطقة"
+  },
+  {
+   "fr": "Appeler",
+   "en": "Call",
+   "ar": "اتصال"
+  },
+  {
+   "fr": "Profil",
+   "en": "Profile",
+   "ar": "الملف"
+  },
+  {
+   "fr": "Remplacer la photo",
+   "en": "Replace photo",
+   "ar": "استبدال الصورة"
+  },
+  {
+   "fr": "Photo supprimée",
+   "en": "Photo removed",
+   "ar": "تم حذف الصورة"
+  },
+  {
+   "fr": "Une photo de vous, bien éclairée, inspire confiance aux clients.",
+   "en": "A clear, well-lit photo of you builds customer trust.",
+   "ar": "صورة واضحة ومضاءة جيدًا لك تبعث الثقة لدى الحرفاء."
+  },
+  {
+   "fr": "Ma localisation",
+   "en": "My location",
+   "ar": "موقعي"
+  },
+  {
+   "fr": "Lieu de votre activité (atelier, garage, local…). Les clients proches vous trouvent grâce à cette position.",
+   "en": "Where you work (workshop, garage, premises…). Nearby customers find you through this position.",
+   "ar": "مكان عملك (ورشة، مرآب، محلّ…). يجدك الحرفاء القريبون بفضل هذا الموقع."
+  },
+  {
+   "fr": "Utiliser ma position",
+   "en": "Use my location",
+   "ar": "استخدام موقعي"
+  },
+  {
+   "fr": "Utiliser ma position actuelle",
+   "en": "Use my current location",
+   "ar": "استخدام موقعي الحالي"
+  },
+  {
+   "fr": "Placer sur la carte",
+   "en": "Place on map",
+   "ar": "تحديد على الخريطة"
+  },
+  {
+   "fr": "Position enregistrée ✓",
+   "en": "Location saved ✓",
+   "ar": "تم حفظ الموقع ✓"
+  },
+  {
+   "fr": "✓ Position enregistrée",
+   "en": "✓ Location saved",
+   "ar": "✓ تم حفظ الموقع"
+  },
+  {
+   "fr": "Aucune position : vous n’apparaissez pas sur la carte.",
+   "en": "No location: you won’t appear on the map.",
+   "ar": "لا يوجد موقع: لن تظهر على الخريطة."
+  },
+  {
+   "fr": "Position non partagée : vous n’apparaîtrez pas sur la carte.",
+   "en": "Location not shared: you won’t appear on the map.",
+   "ar": "الموقع غير مشارك: لن تظهر على الخريطة."
+  },
+  {
+   "fr": "Recherche de votre position…",
+   "en": "Finding your location…",
+   "ar": "جارٍ تحديد موقعك…"
+  },
+  {
+   "fr": "Impossible de vous localiser. Placez le repère sur la carte.",
+   "en": "We couldn’t find you. Place the pin on the map.",
+   "ar": "تعذّر تحديد موقعك. ضع العلامة على الخريطة."
+  },
+  {
+   "fr": "Touchez la carte pour placer votre repère, puis déplacez-le si besoin.",
+   "en": "Tap the map to place your pin, then drag it if needed.",
+   "ar": "المس الخريطة لوضع العلامة، ثم حرّكها عند الحاجة."
+  },
+  {
+   "fr": "Retirer",
+   "en": "Remove",
+   "ar": "إزالة"
+  },
+  {
+   "fr": "Mes badges",
+   "en": "My badges",
+   "ar": "شاراتي"
+  },
+  {
+   "fr": "0 / 6 sélectionnés",
+   "en": "0 / 6 selected",
+   "ar": "0 / 6 محددة"
+  },
+  {
+   "fr": "Badges mis à jour",
+   "en": "Badges updated",
+   "ar": "تم تحديث الشارات"
+  },
+  {
+   "fr": "Présentez-vous en quelques lignes",
+   "en": "Introduce yourself in a few lines",
+   "ar": "عرّف بنفسك في بضعة أسطر"
+  },
+  {
+   "fr": "Votre métier, vos années d’expérience, les zones où vous intervenez…",
+   "en": "Your trade, your years of experience, the areas where you work…",
+   "ar": "مهنتك، سنوات خبرتك، المناطق التي تعمل بها…"
+  },
+  {
+   "fr": "Écrivez au moins 20 caractères.",
+   "en": "Write at least 20 characters.",
+   "ar": "اكتب 20 حرفًا على الأقل."
+  },
+  {
+   "fr": "Présentation mise à jour",
+   "en": "Introduction updated",
+   "ar": "تم تحديث النبذة"
+  },
+  {
+   "fr": "Présentation",
+   "en": "Introduction",
+   "ar": "النبذة"
+  },
+  {
+   "fr": "Ajouter une expérience",
+   "en": "Add experience",
+   "ar": "إضافة خبرة"
+  },
+  {
+   "fr": "Nom de la société",
+   "en": "Company name",
+   "ar": "اسم الشركة"
+  },
+  {
+   "fr": "Début",
+   "en": "Start",
+   "ar": "البداية"
+  },
+  {
+   "fr": "Fin",
+   "en": "End",
+   "ar": "النهاية"
+  },
+  {
+   "fr": "J’y travaille actuellement",
+   "en": "I currently work here",
+   "ar": "أعمل بها حاليًا"
+  },
+  {
+   "fr": "Mois de début",
+   "en": "Start month",
+   "ar": "شهر البداية"
+  },
+  {
+   "fr": "Année de début",
+   "en": "Start year",
+   "ar": "سنة البداية"
+  },
+  {
+   "fr": "Mois de fin",
+   "en": "End month",
+   "ar": "شهر النهاية"
+  },
+  {
+   "fr": "Année de fin",
+   "en": "End year",
+   "ar": "سنة النهاية"
+  },
+  {
+   "fr": "Indiquez le nom de la société.",
+   "en": "Enter the company name.",
+   "ar": "أدخل اسم الشركة."
+  },
+  {
+   "fr": "Choisissez le mois et l’année de début.",
+   "en": "Choose the start month and year.",
+   "ar": "اختر شهر وسنة البداية."
+  },
+  {
+   "fr": "Choisissez la date de fin ou cochez « J’y travaille actuellement ».",
+   "en": "Choose the end date or tick “I currently work here”.",
+   "ar": "اختر تاريخ النهاية أو حدّد «أعمل بها حاليًا»."
+  },
+  {
+   "fr": "La date de début ne peut pas être dans le futur.",
+   "en": "The start date can’t be in the future.",
+   "ar": "لا يمكن أن يكون تاريخ البداية في المستقبل."
+  },
+  {
+   "fr": "La date de fin ne peut pas être dans le futur.",
+   "en": "The end date can’t be in the future.",
+   "ar": "لا يمكن أن يكون تاريخ النهاية في المستقبل."
+  },
+  {
+   "fr": "La date de fin doit être après la date de début.",
+   "en": "The end date must be after the start date.",
+   "ar": "يجب أن يكون تاريخ النهاية بعد تاريخ البداية."
+  },
+  {
+   "fr": "Expérience ajoutée",
+   "en": "Experience added",
+   "ar": "تمت إضافة الخبرة"
+  },
+  {
+   "fr": "Expérience modifiée",
+   "en": "Experience updated",
+   "ar": "تم تعديل الخبرة"
+  },
+  {
+   "fr": "Expérience supprimée",
+   "en": "Experience deleted",
+   "ar": "تم حذف الخبرة"
+  },
+  {
+   "fr": "Nom du dossier",
+   "en": "Folder name",
+   "ar": "اسم المجلد"
+  },
+  {
+   "fr": "Créer le dossier",
+   "en": "Create folder",
+   "ar": "إنشاء المجلد"
+  },
+  {
+   "fr": "Vous pourrez ensuite y ajouter jusqu’à 8 photos. La première sert de miniature.",
+   "en": "You can then add up to 8 photos. The first one is used as the thumbnail.",
+   "ar": "يمكنك بعد ذلك إضافة حتى 8 صور. تُستخدم الأولى كصورة مصغّرة."
+  },
+  {
+   "fr": "Donnez un nom à votre dossier (2 lettres minimum).",
+   "en": "Give your folder a name (2 letters minimum).",
+   "ar": "أعطِ مجلدك اسمًا (حرفان على الأقل)."
+  },
+  {
+   "fr": "Un dossier porte déjà ce nom",
+   "en": "A folder already has this name",
+   "ar": "يوجد مجلد بهذا الاسم"
+  },
+  {
+   "fr": "Un dossier porte déjà ce nom.",
+   "en": "A folder already has this name.",
+   "ar": "يوجد مجلد بهذا الاسم."
+  },
+  {
+   "fr": "Dossier supprimé",
+   "en": "Folder deleted",
+   "ar": "تم حذف المجلد"
+  },
+  {
+   "fr": "Ajoutez vos réalisations pour convaincre vos futurs clients.",
+   "en": "Add your work to win over future customers.",
+   "ar": "أضف أعمالك لإقناع حرفائك المستقبليين."
+  },
+  {
+   "fr": "Photo ajoutée",
+   "en": "Photo added",
+   "ar": "تمت إضافة الصورة"
+  },
+  {
+   "fr": "Photo mise à jour",
+   "en": "Photo updated",
+   "ar": "تم تحديث الصورة"
+  },
+  {
+   "fr": "Pour votre sécurité, nous envoyons un code par SMS afin de vérifier que ce numéro est bien le vôtre. L’ancien numéro reste affiché jusqu’à la vérification.",
+   "en": "For your security, we send an SMS code to check that this number is yours. Your old number stays displayed until it is verified.",
+   "ar": "لأمانك، نرسل رمزًا عبر رسالة قصيرة للتأكد من أن هذا الرقم يخصّك. يبقى الرقم القديم ظاهرًا إلى حين التحقق."
+  },
+  {
+   "fr": "Nouveau numéro de téléphone",
+   "en": "New phone number",
+   "ar": "رقم الهاتف الجديد"
+  },
+  {
+   "fr": "Nouveau numéro",
+   "en": "New number",
+   "ar": "الرقم الجديد"
+  },
+  {
+   "fr": "Un code SMS vous sera envoyé.",
+   "en": "You’ll get a code by SMS.",
+   "ar": "سيصلك رمز عبر رسالة قصيرة."
+  },
+  {
+   "fr": "Connexion par téléphone",
+   "en": "Sign in with your phone",
+   "ar": "تسجيل الدخول بالهاتف"
+  },
+  {
+   "fr": "Être rappelé",
+   "en": "Get a call back",
+   "ar": "اطلب مكالمة"
+  },
+  {
+   "fr": "Votre numéro",
+   "en": "Your number",
+   "ar": "رقمك"
+  },
+  {
+   "fr": "Indiquez votre prénom.",
+   "en": "Enter your first name.",
+   "ar": "أدخل اسمك."
+  },
+  {
+   "fr": "Me rappeler",
+   "en": "Call me back",
+   "ar": "اتصلوا بي"
+  },
+  {
+   "fr": "C’est aussi mon WhatsApp",
+   "en": "It’s also my WhatsApp",
+   "ar": "هذا رقمي على واتساب أيضًا"
+  },
+  {
+   "fr": "WhatsApp activé",
+   "en": "WhatsApp on",
+   "ar": "تم تفعيل واتساب"
+  },
+  {
+   "fr": "WhatsApp retiré",
+   "en": "WhatsApp off",
+   "ar": "تمت إزالة واتساب"
+  },
+  {
+   "fr": "Numéro mis à jour",
+   "en": "Number updated",
+   "ar": "تم تحديث الرقم"
+  },
+  {
+   "fr": "Envoyer le code",
+   "en": "Send code",
+   "ar": "إرسال الرمز"
+  },
+  {
+   "fr": "C’est déjà votre numéro actuel.",
+   "en": "This is already your current number.",
+   "ar": "هذا هو رقمك الحالي بالفعل."
+  },
+  {
+   "fr": "Numéro vérifié et mis à jour",
+   "en": "Number verified and updated",
+   "ar": "تم التحقق من الرقم وتحديثه"
+  },
+  {
+   "fr": "Indicatif du pays :",
+   "en": "Country code:",
+   "ar": "مفتاح البلد:"
+  },
+  {
+   "fr": "Choisir l’indicatif du pays",
+   "en": "Choose the country code",
+   "ar": "اختر مفتاح البلد"
+  },
+  {
+   "fr": "Numéro de téléphone, sans l’indicatif",
+   "en": "Phone number, without country code",
+   "ar": "رقم الهاتف دون المفتاح"
+  },
+  {
+   "fr": "Localisation mise à jour",
+   "en": "Location updated",
+   "ar": "تم تحديث الموقع"
+  },
+  {
+   "fr": "Modifications annulées",
+   "en": "Changes cancelled",
+   "ar": "تم إلغاء التعديلات"
+  },
+  {
+   "fr": "Dossier",
+   "en": "Folder",
+   "ar": "مجلد"
+  },
+  {
+   "fr": "Photos de réalisations",
+   "en": "Work photos",
+   "ar": "صور الأعمال"
+  },
+  {
+   "fr": "+ Photo",
+   "en": "+ Photo",
+   "ar": "+ صورة"
+  },
+  {
+   "fr": "+ Présentation",
+   "en": "+ Introduction",
+   "ar": "+ نبذة"
+  },
+  {
+   "fr": "+ Une expérience",
+   "en": "+ An experience",
+   "ar": "+ خبرة"
+  },
+  {
+   "fr": "+ Photos de réalisations",
+   "en": "+ Work photos",
+   "ar": "+ صور الأعمال"
+  },
+  {
+   "fr": "Votre profil est en ligne",
+   "en": "Your profile is live",
+   "ar": "ملفك متاح الآن على المنصة"
+  },
+  {
+   "fr": "Présentez-vous en quelques lignes pour rassurer vos futurs clients.",
+   "en": "Introduce yourself in a few lines to reassure future customers.",
+   "ar": "عرّف بنفسك في بضعة أسطر لطمأنة حرفائك المستقبليين."
+  },
+  {
+   "fr": "Ajoutez ce que vous savez faire : les clients vous trouvent grâce à ces mots.",
+   "en": "Add what you can do: customers find you through these words.",
+   "ar": "أضف ما تتقنه: يجدك الحرفاء من خلال هذه الكلمات."
+  },
+  {
+   "fr": "Ajoutez les sociétés pour lesquelles vous avez travaillé et la période.",
+   "en": "Add the companies you worked for and the period.",
+   "ar": "أضف الشركات التي اشتغلت بها والفترة."
+  },
+  {
+   "fr": "Aucune recommandation pour le moment.",
+   "en": "No recommendations yet.",
+   "ar": "لا توجد توصيات حاليًا."
+  },
+  {
+   "fr": "Ce que vous savez faire (séparez par des virgules)",
+   "en": "What you can do (separate with commas)",
+   "ar": "ما تتقنه (افصل بينها بفواصل)"
+  },
+  {
+   "fr": "Description",
+   "en": "Description",
+   "ar": "الوصف"
+  },
+  {
+   "fr": "Mon profil",
+   "en": "My profile",
+   "ar": "ملفي"
+  },
+  {
+   "fr": "Paramètres",
+   "en": "Settings",
+   "ar": "الإعدادات"
+  },
+  {
+   "fr": "Se déconnecter",
+   "en": "Log out",
+   "ar": "تسجيل الخروج"
+  },
+  {
+   "fr": "Connexion avec Google…",
+   "en": "Signing in with Google…",
+   "ar": "جارٍ الدخول عبر Google…"
+  },
+  {
+   "fr": "Connecté avec Google",
+   "en": "Signed in with Google",
+   "ar": "تم الدخول عبر Google"
+  },
+  {
+   "fr": "Connecté avec Google (maquette)",
+   "en": "Signed in with Google (mockup)",
+   "ar": "تم الدخول عبر Google (نموذج)"
+  },
+  {
+   "fr": "Connecté en tant qu’artisan (maquette)",
+   "en": "Signed in as a tradesperson (mockup)",
+   "ar": "تم الدخول بصفة حرفي (نموذج)"
+  },
+  {
+   "fr": "Artisans à proximité",
+   "en": "Tradespeople nearby",
+   "ar": "الحرفيون القريبون"
+  },
+  {
+   "fr": "Replier les filtres",
+   "en": "Collapse filters",
+   "ar": "طيّ التصفية"
+  },
+  {
+   "fr": "Rechercher une zone : ville, quartier…",
+   "en": "Search an area: city, district…",
+   "ar": "ابحث عن منطقة: مدينة، حي…"
+  },
+  {
+   "fr": "Rechercher une zone",
+   "en": "Search an area",
+   "ar": "ابحث عن منطقة"
+  },
+  {
+   "fr": "Rue, quartier, ville ou délégation…",
+   "en": "Street, area, city or delegation…",
+   "ar": "شارع، حي، مدينة أو منطقة…"
+  },
+  {
+   "fr": "Rue, ville…",
+   "en": "Street, city…",
+   "ar": "شارع، مدينة…"
+  },
+  {
+   "fr": "Rechercher une rue, un quartier, une ville ou une délégation",
+   "en": "Search for a street, area, city or delegation",
+   "ar": "ابحث عن شارع أو حي أو مدينة أو منطقة"
+  },
+  {
+   "fr": "Recherche en cours…",
+   "en": "Searching…",
+   "ar": "جارٍ البحث…"
+  },
+  {
+   "fr": "Pas de connexion internet : seules les villes sont proposées.",
+   "en": "No internet connection: only cities are suggested.",
+   "ar": "لا يوجد اتصال بالإنترنت: تُقترح المدن فقط."
+  },
+  {
+   "fr": "La recherche ne répond pas. Réessayez dans un instant.",
+   "en": "Search is not responding. Please try again shortly.",
+   "ar": "البحث لا يستجيب. أعد المحاولة بعد قليل."
+  },
+  {
+   "fr": "Aucun résultat trouvé.",
+   "en": "No results found.",
+   "ar": "لم يتم العثور على نتائج."
+  },
+  {
+   "fr": "Tapez au moins 3 lettres.",
+   "en": "Type at least 3 letters.",
+   "ar": "اكتب 3 أحرف على الأقل."
+  },
+  {
+   "fr": "Effacer l’itinéraire",
+   "en": "Clear route",
+   "ar": "مسح المسار"
+  },
+  {
+   "fr": "Fermer la carte",
+   "en": "Close map",
+   "ar": "إغلاق الخريطة"
+  },
+  {
+   "fr": "Ma position",
+   "en": "My location",
+   "ar": "موقعي"
+  },
+  {
+   "fr": "Rayon : activez « Ma position »",
+   "en": "Radius: turn on “My location”",
+   "ar": "النطاق: فعّل «موقعي»"
+  },
+  {
+   "fr": "Rayon",
+   "en": "Radius",
+   "ar": "النطاق"
+  },
+  {
+   "fr": "Cliquer pour afficher la carte de profil",
+   "en": "Click to show the profile card",
+   "ar": "اضغط لعرض بطاقة الملف"
+  },
+  {
+   "fr": "Calculer l’itinéraire en voiture",
+   "en": "Get driving directions",
+   "ar": "احسب المسار بالسيارة"
+  },
+  {
+   "fr": "Voir le profil de",
+   "en": "View the profile of",
+   "ar": "عرض ملف"
+  },
+  {
+   "fr": "Aucun artisan dans cette zone. Changez de métier ou élargissez le rayon.",
+   "en": "No tradespeople in this area. Change the trade or widen the radius.",
+   "ar": "لا يوجد حرفيون في هذه المنطقة. غيّر المهنة أو وسّع النطاق."
+  },
+  {
+   "fr": "Veuillez autoriser l’accès à votre position pour calculer l’itinéraire.",
+   "en": "Please allow access to your location to calculate the route.",
+   "ar": "يرجى السماح بالوصول إلى موقعك لحساب المسار."
+  },
+  {
+   "fr": "Impossible de trouver un itinéraire routier vers cet artisan.",
+   "en": "We couldn’t find a driving route to this tradesperson.",
+   "ar": "تعذّر إيجاد مسار بالسيارة إلى هذا الحرفي."
+  },
+  {
+   "fr": "Erreur de connexion au service d’itinéraire.",
+   "en": "Connection error with the route service.",
+   "ar": "خطأ في الاتصال بخدمة المسارات."
+  },
+  {
+   "fr": "La géolocalisation n’est pas supportée par votre navigateur.",
+   "en": "Your browser doesn’t support geolocation.",
+   "ar": "متصفحك لا يدعم تحديد الموقع."
+  },
+  {
+   "fr": "Position non disponible (accès GPS refusé ou désactivé).",
+   "en": "Location unavailable (GPS access denied or turned off).",
+   "ar": "الموقع غير متاح (تم رفض الوصول إلى GPS أو تعطيله)."
+  },
+  {
+   "fr": "La carte n’a pas pu être chargée. Vérifiez votre connexion internet puis réessayez.",
+   "en": "The map couldn’t be loaded. Check your internet connection and try again.",
+   "ar": "تعذّر تحميل الخريطة. تحقّق من اتصالك بالإنترنت ثم أعد المحاولة."
+  },
+  {
+   "fr": "La carte n’a pas pu être chargée. Vérifiez votre connexion.",
+   "en": "The map couldn’t be loaded. Check your connection.",
+   "ar": "تعذّر تحميل الخريطة. تحقّق من اتصالك."
+  },
+  {
+   "fr": "Ce navigateur ne peut pas afficher la carte (WebGL désactivé). Essayez Chrome ou Safari à jour.",
+   "en": "This browser can’t display the map (WebGL turned off). Try an up-to-date Chrome or Safari.",
+   "ar": "لا يمكن لهذا المتصفح عرض الخريطة (WebGL معطّل). جرّب Chrome أو Safari محدّثًا."
+  },
+  {
+   "fr": "Le fond de carte ne s’affiche pas. Vérifiez la connexion internet, puis ouvrez le site dans Chrome ou Safari (pas dans un aperçu WhatsApp, Drive ou e-mail).",
+   "en": "The map background isn’t showing. Check your internet connection, then open the site in Chrome or Safari (not in a WhatsApp, Drive or email preview).",
+   "ar": "لا تظهر خلفية الخريطة. تحقّق من الاتصال بالإنترنت ثم افتح الموقع في Chrome أو Safari (وليس في معاينة واتساب أو Drive أو البريد)."
+  },
+  {
+   "fr": "Localisation non disponible sur cet appareil",
+   "en": "Location isn’t available on this device",
+   "ar": "تحديد الموقع غير متاح على هذا الجهاز"
+  },
+  {
+   "fr": "Localisation indisponible sur cet appareil.",
+   "en": "Location isn’t available on this device.",
+   "ar": "تحديد الموقع غير متاح على هذا الجهاز."
+  },
+  {
+   "fr": "Localisation refusée. Placez le repère sur la carte, ou ne partagez pas votre position.",
+   "en": "Location denied. Place the pin on the map, or don’t share your location.",
+   "ar": "تم رفض تحديد الموقع. ضع العلامة على الخريطة أو لا تشارك موقعك."
+  },
+  {
+   "fr": "Position indisponible pour le moment",
+   "en": "Location unavailable right now",
+   "ar": "الموقع غير متاح حاليًا"
+  },
+  {
+   "fr": "(maquette : numéro fictif)",
+   "en": "(mockup: fictitious number)",
+   "ar": "(نموذج: رقم وهمي)"
+  },
+  {
+   "fr": "Être rappelé par un conseiller",
+   "en": "Get a call back from an advisor",
+   "ar": "اطلب أن يتصل بك مستشار"
+  },
+  {
+   "fr": "Un conseiller vous appelle et crée votre profil avec vous. C’est gratuit.",
+   "en": "An advisor calls you and builds your profile with you. It’s free.",
+   "ar": "يتصل بك مستشار وينشئ ملفك معك. الخدمة مجانية."
+  },
+  {
+   "fr": "Votre prénom",
+   "en": "Your first name",
+   "ar": "اسمك الأول"
+  },
+  {
+   "fr": "Votre téléphone",
+   "en": "Your phone",
+   "ar": "هاتفك"
+  },
+  {
+   "fr": "Merci ! Un conseiller vous rappelle sous 24 h (maquette).",
+   "en": "Thank you! An advisor will call you back within 24 hours (mockup).",
+   "ar": "شكرًا! سيتصل بك مستشار في ظرف 24 ساعة (نموذج)."
+  },
+  {
+   "fr": "Déjà dans votre liste",
+   "en": "Already in your list",
+   "ar": "موجود بالفعل في قائمتك"
+  },
+  {
+   "fr": "Recherche",
+   "en": "Search",
+   "ar": "بحث"
+  }
+ ],
+ "account": [
+  {
+   "fr": "Bienvenue sur CVs and Jobs",
+   "en": "Welcome to CVs and Jobs",
+   "ar": "مرحبًا بك في CVs and Jobs"
+  },
+  {
+   "fr": "Choisissez comment vous souhaitez utiliser la plateforme",
+   "en": "Choose how you want to use the platform",
+   "ar": "اختر كيف تريد استخدام المنصة"
+  },
+  {
+   "fr": "Je suis un candidat",
+   "en": "I’m a candidate",
+   "ar": "أنا باحث عن عمل"
+  },
+  {
+   "fr": "Trouvez des opportunités d’emploi et échangez avec les entreprises.",
+   "en": "Find job opportunities and connect with companies.",
+   "ar": "اعثر على فرص عمل وتواصل مع الشركات."
+  },
+  {
+   "fr": "Continuer en tant que candidat",
+   "en": "Continue as a candidate",
+   "ar": "المتابعة كباحث عن عمل"
+  },
+  {
+   "fr": "Je suis freelance",
+   "en": "I’m a freelancer",
+   "ar": "أنا مستقل"
+  },
+  {
+   "fr": "Présentez vos compétences et échangez avec vos clients.",
+   "en": "Showcase your skills and connect with your clients.",
+   "ar": "اعرض مهاراتك وتواصل مع حرفائك."
+  },
+  {
+   "fr": "Continuer en tant que freelance",
+   "en": "Continue as a freelancer",
+   "ar": "المتابعة كمستقل"
+  },
+  {
+   "fr": "Je suis une entreprise",
+   "en": "I’m a company",
+   "ar": "أنا شركة"
+  },
+  {
+   "fr": "Publiez vos offres d’emploi et trouvez les bons talents.",
+   "en": "Post your job offers and find the right talent.",
+   "ar": "انشر عروض الشغل واعثر على الكفاءات المناسبة."
+  },
+  {
+   "fr": "Continuer en tant qu’entreprise",
+   "en": "Continue as a company",
+   "ar": "المتابعة كشركة"
+  },
+  {
+   "fr": "Je suis artisan",
+   "en": "I’m a tradesperson",
+   "ar": "أنا حرفي"
+  },
+  {
+   "fr": "Inscrivez-vous par téléphone et recevez des demandes de clients.",
+   "en": "Sign up with your phone and receive requests from customers.",
+   "ar": "سجّل برقم هاتفك واستقبل طلبات الحرفاء."
+  },
+  {
+   "fr": "Continuer en tant qu’artisan",
+   "en": "Continue as a tradesperson",
+   "ar": "المتابعة كحرفي"
+  },
+  {
+   "fr": "Déjà inscrit ?",
+   "en": "Already registered?",
+   "ar": "لديك حساب بالفعل؟"
+  },
+  {
+   "fr": "Peut-être plus tard",
+   "en": "Maybe later",
+   "ar": "ربما لاحقًا"
+  },
+  {
+   "fr": "← Changer de profil",
+   "en": "← Change profile",
+   "ar": "→ تغيير الملف"
+  },
+  {
+   "fr": "Créez votre compte candidat",
+   "en": "Create your candidate account",
+   "ar": "أنشئ حسابك كباحث عن عمل"
+  },
+  {
+   "fr": "Gratuit. Créez votre CV et postulez aux offres en un clic.",
+   "en": "Free. Build your CV and apply to jobs in one click.",
+   "ar": "مجاني. أنشئ سيرتك الذاتية وترشّح للعروض بنقرة واحدة."
+  },
+  {
+   "fr": "Créez votre compte freelance",
+   "en": "Create your freelancer account",
+   "ar": "أنشئ حسابك كمستقل"
+  },
+  {
+   "fr": "Gratuit. Présentez vos services et trouvez des missions.",
+   "en": "Free. Present your services and find projects.",
+   "ar": "مجاني. اعرض خدماتك واعثر على مهام."
+  },
+  {
+   "fr": "Créez votre compte entreprise",
+   "en": "Create your company account",
+   "ar": "أنشئ حساب شركتك"
+  },
+  {
+   "fr": "Gratuit. Publiez vos offres et trouvez les bons talents.",
+   "en": "Free. Post your offers and find the right talent.",
+   "ar": "مجاني. انشر عروضك واعثر على الكفاءات المناسبة."
+  },
+  {
+   "fr": "Créez votre profil artisan",
+   "en": "Create your tradesperson profile",
+   "ar": "أنشئ ملفك كحرفي"
+  },
+  {
+   "fr": "Gratuit. Vos futurs clients vous trouvent et vous appellent.",
+   "en": "Free. Your future customers find you and call you.",
+   "ar": "مجاني. يجدك حرفاؤك المستقبليون ويتصلون بك."
+  },
+  {
+   "fr": "Continuer avec Google",
+   "en": "Continue with Google",
+   "ar": "المتابعة عبر Google"
+  },
+  {
+   "fr": "Continuer avec Facebook",
+   "en": "Continue with Facebook",
+   "ar": "المتابعة عبر Facebook"
+  },
+  {
+   "fr": "Continuer avec le téléphone",
+   "en": "Continue with phone",
+   "ar": "المتابعة برقم الهاتف"
+  },
+  {
+   "fr": "ou avec votre e-mail",
+   "en": "or with your email",
+   "ar": "أو عبر بريدك الإلكتروني"
+  },
+  {
+   "fr": "Adresse e-mail",
+   "en": "Email address",
+   "ar": "البريد الإلكتروني"
+  },
+  {
+   "fr": "E-mail professionnel",
+   "en": "Work email",
+   "ar": "البريد الإلكتروني المهني"
+  },
+  {
+   "fr": "E-mail",
+   "en": "Email",
+   "ar": "البريد الإلكتروني"
+  },
+  {
+   "fr": "Étape 1 sur 2",
+   "en": "Step 1 of 2",
+   "ar": "الخطوة 1 من 2"
+  },
+  {
+   "fr": "Définissez votre mot de passe",
+   "en": "Set your password",
+   "ar": "حدّد كلمة السر"
+  },
+  {
+   "fr": "Pour sécuriser votre compte",
+   "en": "To secure your account",
+   "ar": "لتأمين حسابك"
+  },
+  {
+   "fr": "Mot de passe",
+   "en": "Password",
+   "ar": "كلمة السر"
+  },
+  {
+   "fr": "6 caractères minimum",
+   "en": "At least 6 characters",
+   "ar": "6 أحرف على الأقل"
+  },
+  {
+   "fr": "Confirmer le mot de passe",
+   "en": "Confirm password",
+   "ar": "تأكيد كلمة السر"
+  },
+  {
+   "fr": "Répétez le mot de passe",
+   "en": "Repeat the password",
+   "ar": "أعد كتابة كلمة السر"
+  },
+  {
+   "fr": "Plus il est long et varié, plus il est sûr.",
+   "en": "The longer and more varied it is, the safer it is.",
+   "ar": "كلما كانت أطول وأكثر تنوّعًا كانت أكثر أمانًا."
+  },
+  {
+   "fr": "Très faible",
+   "en": "Very weak",
+   "ar": "ضعيفة جدًا"
+  },
+  {
+   "fr": "Faible",
+   "en": "Weak",
+   "ar": "ضعيفة"
+  },
+  {
+   "fr": "Moyen",
+   "en": "Fair",
+   "ar": "متوسطة"
+  },
+  {
+   "fr": "Bon",
+   "en": "Good",
+   "ar": "جيدة"
+  },
+  {
+   "fr": "Excellent",
+   "en": "Excellent",
+   "ar": "ممتازة"
+  },
+  {
+   "fr": "← Modifier l’e-mail",
+   "en": "← Edit email",
+   "ar": "→ تعديل البريد"
+  },
+  {
+   "fr": "Saisissez un mot de passe.",
+   "en": "Enter a password.",
+   "ar": "أدخل كلمة السر."
+  },
+  {
+   "fr": "Saisissez une adresse e-mail valide.",
+   "en": "Enter a valid email address.",
+   "ar": "أدخل بريدًا إلكترونيًا صالحًا."
+  },
+  {
+   "fr": "Adresse e-mail invalide (exemple : nom@domaine.com).",
+   "en": "Invalid email address (example: name@domain.com).",
+   "ar": "بريد إلكتروني غير صالح (مثال: name@domain.com)."
+  },
+  {
+   "fr": "Le mot de passe doit comporter au moins 6 caractères.",
+   "en": "The password must be at least 6 characters long.",
+   "ar": "يجب أن تتكوّن كلمة السر من 6 أحرف على الأقل."
+  },
+  {
+   "fr": "8 caractères minimum, avec au moins une lettre et un chiffre.",
+   "en": "At least 8 characters, with at least one letter and one number.",
+   "ar": "8 أحرف على الأقل، مع حرف ورقم على الأقل."
+  },
+  {
+   "fr": "Confirmez votre mot de passe.",
+   "en": "Confirm your password.",
+   "ar": "أكّد كلمة السر."
+  },
+  {
+   "fr": "Les deux mots de passe ne correspondent pas.",
+   "en": "The two passwords don’t match.",
+   "ar": "كلمتا السر غير متطابقتين."
+  },
+  {
+   "fr": "Vos informations",
+   "en": "Your details",
+   "ar": "معلوماتك"
+  },
+  {
+   "fr": "Elles apparaissent sur votre CV.",
+   "en": "They appear on your CV.",
+   "ar": "ستظهر في سيرتك الذاتية."
+  },
+  {
+   "fr": "Elles apparaissent sur votre profil freelance.",
+   "en": "They appear on your freelancer profile.",
+   "ar": "ستظهر في ملفك كمستقل."
+  },
+  {
+   "fr": "Votre entreprise",
+   "en": "Your company",
+   "ar": "شركتك"
+  },
+  {
+   "fr": "Ces informations apparaissent sur vos offres.",
+   "en": "This information appears on your offers.",
+   "ar": "ستظهر هذه المعلومات في عروضك."
+  },
+  {
+   "fr": "Nom de l’entreprise",
+   "en": "Company name",
+   "ar": "اسم الشركة"
+  },
+  {
+   "fr": "Prénom",
+   "en": "First name",
+   "ar": "الاسم"
+  },
+  {
+   "fr": "Nom",
+   "en": "Last name",
+   "ar": "اللقب"
+  },
+  {
+   "fr": "Saisissez votre prénom (lettres uniquement).",
+   "en": "Enter your first name (letters only).",
+   "ar": "أدخل اسمك (أحرف فقط)."
+  },
+  {
+   "fr": "Compte Google connecté",
+   "en": "Google account connected",
+   "ar": "تم ربط حساب Google"
+  },
+  {
+   "fr": "J’accepte les",
+   "en": "I accept the",
+   "ar": "أوافق على"
+  },
+  {
+   "fr": "conditions d’utilisation",
+   "en": "terms of use",
+   "ar": "شروط الاستخدام"
+  },
+  {
+   "fr": "et ses",
+   "en": "and the",
+   "ar": "و"
+  },
+  {
+   "fr": "politique de confidentialité",
+   "en": "privacy policy",
+   "ar": "سياسة الخصوصية"
+  },
+  {
+   "fr": "Merci d’accepter les conditions d’utilisation pour continuer.",
+   "en": "Please accept the terms of use to continue.",
+   "ar": "يرجى الموافقة على شروط الاستخدام للمتابعة."
+  },
+  {
+   "fr": "Créer mon compte",
+   "en": "Create my account",
+   "ar": "إنشاء حسابي"
+  },
+  {
+   "fr": "Bienvenue !",
+   "en": "Welcome!",
+   "ar": "مرحبًا بك!"
+  },
+  {
+   "fr": "est créé.",
+   "en": "has been created.",
+   "ar": "تم إنشاؤه."
+  },
+  {
+   "fr": "Créer mon CV",
+   "en": "Create my CV",
+   "ar": "إنشاء سيرتي الذاتية"
+  },
+  {
+   "fr": "Compléter mon profil",
+   "en": "Complete my profile",
+   "ar": "إكمال ملفي"
+  },
+  {
+   "fr": "Publier une offre",
+   "en": "Post a job offer",
+   "ar": "نشر عرض شغل"
+  },
+  {
+   "fr": "Créez maintenant votre CV pour être visible des recruteurs.",
+   "en": "Create your CV now to be visible to recruiters.",
+   "ar": "أنشئ سيرتك الذاتية الآن لتكون ظاهرًا للمشغّلين."
+  },
+  {
+   "fr": "Complétez votre profil pour recevoir vos premières missions.",
+   "en": "Complete your profile to receive your first projects.",
+   "ar": "أكمل ملفك لتتلقى أولى مهامك."
+  },
+  {
+   "fr": "Publiez votre première offre et recevez des candidatures.",
+   "en": "Post your first offer and receive applications.",
+   "ar": "انشر أول عرض لك وتلقَّ الترشحات."
+  },
+  {
+   "fr": "Bienvenue ! Compte créé avec Google (maquette)",
+   "en": "Welcome! Account created with Google (mockup)",
+   "ar": "مرحبًا بك! تم إنشاء الحساب عبر Google (نموذج)"
+  },
+  {
+   "fr": "Bienvenue ! Pensez à activer votre compte depuis votre e-mail (maquette)",
+   "en": "Welcome! Remember to activate your account from your email (mockup)",
+   "ar": "مرحبًا بك! لا تنسَ تفعيل حسابك من بريدك الإلكتروني (نموذج)"
+  },
+  {
+   "fr": "Activez votre compte depuis votre adresse e-mail",
+   "en": "Activate your account from your email",
+   "ar": "فعّل حسابك من بريدك الإلكتروني"
+  },
+  {
+   "fr": "Un e-mail de confirmation a été envoyé à",
+   "en": "A confirmation email has been sent to",
+   "ar": "تم إرسال رسالة تأكيد إلى"
+  },
+  {
+   "fr": ". Cliquez sur le lien reçu pour valider votre compte.",
+   "en": ". Click the link you received to confirm your account.",
+   "ar": ". اضغط على الرابط الذي وصلك لتأكيد حسابك."
+  },
+  {
+   "fr": "E-mail d’activation envoyé à",
+   "en": "Activation email sent to",
+   "ar": "تم إرسال رسالة التفعيل إلى"
+  },
+  {
+   "fr": "Connectez-vous pour accéder à votre compte.",
+   "en": "Log in to access your account.",
+   "ar": "سجّل الدخول للوصول إلى حسابك."
+  },
+  {
+   "fr": "Garder la session ouverte",
+   "en": "Keep me signed in",
+   "ar": "ابقَ متصلًا"
+  },
+  {
+   "fr": "Mot de passe oublié ?",
+   "en": "Forgot your password?",
+   "ar": "هل نسيت كلمة السر؟"
+  },
+  {
+   "fr": "Vous n’avez pas encore de compte ?",
+   "en": "Don’t have an account yet?",
+   "ar": "ليس لديك حساب بعد؟"
+  },
+  {
+   "fr": "Créer un compte",
+   "en": "Create an account",
+   "ar": "إنشاء حساب"
+  },
+  {
+   "fr": "Votre mot de passe",
+   "en": "Your password",
+   "ar": "كلمة السر"
+  },
+  {
+   "fr": "vous@exemple.tn",
+   "en": "you@example.com",
+   "ar": "you@example.com"
+  },
+  {
+   "fr": "vous@exemple.com",
+   "en": "you@example.com",
+   "ar": "you@example.com"
+  },
+  {
+   "fr": "Un lien de réinitialisation sera envoyé par e-mail (maquette).",
+   "en": "A reset link will be sent by email (mockup).",
+   "ar": "سيتم إرسال رابط إعادة التعيين بالبريد الإلكتروني (نموذج)."
+  },
+  {
+   "fr": "Connexion réussie",
+   "en": "Signed in",
+   "ar": "تم تسجيل الدخول"
+  },
+  {
+   "fr": "Étape 2 sur 3",
+   "en": "Step 2 of 3",
+   "ar": "الخطوة 2 من 3"
+  },
+  {
+   "fr": "Étape 3 sur 3",
+   "en": "Step 3 of 3",
+   "ar": "الخطوة 3 من 3"
+  },
+  {
+   "fr": "Étape 1 sur 3",
+   "en": "Step 1 of 3",
+   "ar": "الخطوة 1 من 3"
+  },
+  {
+   "fr": "Votre numéro de téléphone",
+   "en": "Your phone number",
+   "ar": "رقم هاتفك"
+  },
+  {
+   "fr": "Numéro de téléphone",
+   "en": "Phone number",
+   "ar": "رقم الهاتف"
+  },
+  {
+   "fr": "Le drapeau est celui du pays choisi à votre arrivée sur le site. Vous pouvez le changer.",
+   "en": "The flag is that of the country you chose when you arrived. You can change it.",
+   "ar": "العلم هو علم البلد الذي اخترته عند دخولك الموقع. يمكنك تغييره."
+  },
+  {
+   "fr": "← Autre méthode",
+   "en": "← Other method",
+   "ar": "→ طريقة أخرى"
+  },
+  {
+   "fr": "Recevoir le code",
+   "en": "Get the code",
+   "ar": "استلام الرمز"
+  },
+  {
+   "fr": "Recevoir le code par SMS",
+   "en": "Get the code by SMS",
+   "ar": "استلام الرمز عبر رسالة قصيرة"
+  },
+  {
+   "fr": "Modifier le numéro",
+   "en": "Change number",
+   "ar": "تغيير الرقم"
+  },
+  {
+   "fr": "Numéro vérifié",
+   "en": "Number verified",
+   "ar": "تم التحقق من الرقم"
+  },
+  {
+   "fr": "Vérifié",
+   "en": "Verified",
+   "ar": "تم التحقق"
+  },
+  {
+   "fr": "Numéro vérifié. Cliquez sur « Continuer » pour passer à l’étape suivante.",
+   "en": "Number verified. Click “Continue” to go to the next step.",
+   "ar": "تم التحقق من الرقم. اضغط على «متابعة» للانتقال إلى الخطوة التالية."
+  },
+  {
+   "fr": "Numéro vérifié par SMS.",
+   "en": "Number verified by SMS.",
+   "ar": "تم التحقق من الرقم عبر رسالة قصيرة."
+  },
+  {
+   "fr": "Numéro vérifié à la création de votre compte.",
+   "en": "Number verified when your account was created.",
+   "ar": "تم التحقق من الرقم عند إنشاء حسابك."
+  },
+  {
+   "fr": "Choisissez l’indicatif, tapez votre numéro, puis vérifiez-le avec le code reçu par SMS.",
+   "en": "Choose the country code, type your number, then verify it with the code sent by SMS.",
+   "ar": "اختر المفتاح واكتب رقمك ثم تحقّق منه بالرمز الذي سيصلك عبر رسالة قصيرة."
+  },
+  {
+   "fr": "Choisissez l’indicatif de votre pays, puis tapez votre numéro sans l’indicatif.",
+   "en": "Choose your country code, then type your number without the code.",
+   "ar": "اختر مفتاح بلدك ثم اكتب رقمك دون المفتاح."
+  },
+  {
+   "fr": "Vérifiez votre numéro : cliquez sur « Recevoir le code par SMS ».",
+   "en": "Verify your number: click “Get the code by SMS”.",
+   "ar": "تحقّق من رقمك: اضغط على «استلام الرمز عبر رسالة قصيرة»."
+  },
+  {
+   "fr": "Entrez le code reçu",
+   "en": "Enter the code you received",
+   "ar": "أدخل الرمز الذي وصلك"
+  },
+  {
+   "fr": "Code à 4 chiffres envoyé par SMS au",
+   "en": "4-digit code sent by SMS to",
+   "ar": "رمز من 4 أرقام أُرسل عبر رسالة قصيرة إلى"
+  },
+  {
+   "fr": "Code reçu par SMS",
+   "en": "Code received by SMS",
+   "ar": "الرمز المستلم عبر رسالة قصيرة"
+  },
+  {
+   "fr": "Chiffre 1 sur 4",
+   "en": "Digit 1 of 4",
+   "ar": "الرقم 1 من 4"
+  },
+  {
+   "fr": "Chiffre 2 sur 4",
+   "en": "Digit 2 of 4",
+   "ar": "الرقم 2 من 4"
+  },
+  {
+   "fr": "Chiffre 3 sur 4",
+   "en": "Digit 3 of 4",
+   "ar": "الرقم 3 من 4"
+  },
+  {
+   "fr": "Chiffre 4 sur 4",
+   "en": "Digit 4 of 4",
+   "ar": "الرقم 4 من 4"
+  },
+  {
+   "fr": "Code à 4 chiffres",
+   "en": "4-digit code",
+   "ar": "رمز من 4 أرقام"
+  },
+  {
+   "fr": "Démo : le code est",
+   "en": "Demo: the code is",
+   "ar": "نموذج: الرمز هو"
+  },
+  {
+   "fr": "Code non reçu ?",
+   "en": "Didn’t get the code?",
+   "ar": "لم يصلك الرمز؟"
+  },
+  {
+   "fr": "Renvoyer le code",
+   "en": "Resend code",
+   "ar": "إعادة إرسال الرمز"
+  },
+  {
+   "fr": "Nouveau code envoyé (maquette : 1234)",
+   "en": "New code sent (mockup: 1234)",
+   "ar": "تم إرسال رمز جديد (نموذج: 1234)"
+  },
+  {
+   "fr": "Code incorrect. Vérifiez le SMS reçu.",
+   "en": "Incorrect code. Check the SMS you received.",
+   "ar": "الرمز غير صحيح. تحقّق من الرسالة التي وصلتك."
+  },
+  {
+   "fr": "Saisissez les 4 chiffres reçus par SMS.",
+   "en": "Enter the 4 digits you received by SMS.",
+   "ar": "أدخل الأرقام الأربعة التي وصلتك عبر رسالة قصيرة."
+  },
+  {
+   "fr": "Modifier",
+   "en": "Edit",
+   "ar": "تعديل"
+  },
+  {
+   "fr": "Où travaillez-vous ?",
+   "en": "Where do you work?",
+   "ar": "أين تعمل؟"
+  },
+  {
+   "fr": "Les clients cherchent des artisans proches dans leur pays.",
+   "en": "Customers look for tradespeople close to them in their country.",
+   "ar": "يبحث الحرفاء عن حرفيين قريبين منهم في بلدهم."
+  },
+  {
+   "fr": "Pays (6 pays couverts)",
+   "en": "Country (6 countries covered)",
+   "ar": "البلد (6 بلدان مشمولة)"
+  },
+  {
+   "fr": "Position de votre lieu de travail",
+   "en": "Your work location",
+   "ar": "موقع مكان عملك"
+  },
+  {
+   "fr": "Atelier, garage ou local : les clients proches vous trouvent sur la carte.",
+   "en": "Workshop, garage or premises: nearby customers find you on the map.",
+   "ar": "ورشة أو مرآب أو محلّ: يجدك الحرفاء القريبون على الخريطة."
+  },
+  {
+   "fr": "Ville / région",
+   "en": "City / region",
+   "ar": "المدينة / الجهة"
+  },
+  {
+   "fr": "Choisissez votre gouvernorat.",
+   "en": "Choose your governorate.",
+   "ar": "اختر مدينتك."
+  },
+  {
+   "fr": "Choisissez votre délégation.",
+   "en": "Choose your delegation.",
+   "ar": "اختر منطقتك."
+  },
+  {
+   "fr": "Choisissez votre ville.",
+   "en": "Choose your city.",
+   "ar": "اختر مدينتك."
+  },
+  {
+   "fr": "Choisissez votre quartier.",
+   "en": "Choose your district.",
+   "ar": "اختر حيّك."
+  },
+  {
+   "fr": "Parlez-nous de vous",
+   "en": "Tell us about yourself",
+   "ar": "حدّثنا عن نفسك"
+  },
+  {
+   "fr": "Dernière étape : votre carte de profil est créée juste après.",
+   "en": "Last step: your profile card is created right after.",
+   "ar": "الخطوة الأخيرة: تُنشأ بطاقة ملفك مباشرة بعدها."
+  },
+  {
+   "fr": "Date de naissance",
+   "en": "Date of birth",
+   "ar": "تاريخ الميلاد"
+  },
+  {
+   "fr": "Faites défiler chaque molette : jour, mois, année.",
+   "en": "Scroll each wheel: day, month, year.",
+   "ar": "مرّر كل عجلة: اليوم، الشهر، السنة."
+  },
+  {
+   "fr": "Jour",
+   "en": "Day",
+   "ar": "اليوم"
+  },
+  {
+   "fr": "Mois",
+   "en": "Month",
+   "ar": "الشهر"
+  },
+  {
+   "fr": "Année",
+   "en": "Year",
+   "ar": "السنة"
+  },
+  {
+   "fr": "Votre métier",
+   "en": "Your trade",
+   "ar": "مهنتك"
+  },
+  {
+   "fr": "Numéro affiché aux clients",
+   "en": "Number shown to customers",
+   "ar": "الرقم الظاهر للحرفاء"
+  },
+  {
+   "fr": "Créer mon profil",
+   "en": "Create my profile",
+   "ar": "إنشاء ملفي"
+  },
+  {
+   "fr": "Saisissez votre prénom et votre nom.",
+   "en": "Enter your first and last name.",
+   "ar": "أدخل اسمك ولقبك."
+  },
+  {
+   "fr": "Choisissez votre date de naissance.",
+   "en": "Choose your date of birth.",
+   "ar": "اختر تاريخ ميلادك."
+  },
+  {
+   "fr": "Vous devez avoir entre 16 et 80 ans pour créer un profil.",
+   "en": "You must be between 16 and 80 to create a profile.",
+   "ar": "يجب أن يتراوح عمرك بين 16 و80 سنة لإنشاء ملف."
+  },
+  {
+   "fr": "Saisissez vos années d’expérience.",
+   "en": "Enter your years of experience.",
+   "ar": "أدخل سنوات خبرتك."
+  },
+  {
+   "fr": "Choisissez votre métier.",
+   "en": "Choose your trade.",
+   "ar": "اختر مهنتك."
+  },
+  {
+   "fr": "ex. 12",
+   "en": "e.g. 12",
+   "ar": "مثال: 12"
+  },
+  {
+   "fr": "Années d’expérience",
+   "en": "Years of experience",
+   "ar": "سنوات الخبرة"
+  },
+  {
+   "fr": "Nous vous envoyons un code par SMS pour vérifier votre numéro.",
+   "en": "We’ll send you a code by SMS to verify your number.",
+   "ar": "نرسل لك رمزًا عبر رسالة قصيرة للتحقق من رقمك."
+  },
+  {
+   "fr": "Vous vous connecterez avec votre numéro",
+   "en": "You will sign in with your number",
+   "ar": "ستسجّل الدخول برقمك"
+  },
+  {
+   "fr": "et ce mot de passe.",
+   "en": "and this password.",
+   "ar": "وكلمة السر هذه."
+  },
+  {
+   "fr": "← Modifier le numéro",
+   "en": "← Change number",
+   "ar": "→ تغيير الرقم"
+  },
+  {
+   "fr": "Mot de passe enregistré",
+   "en": "Password saved",
+   "ar": "تم حفظ كلمة السر"
+  },
+  {
+   "fr": "Saisissez votre mot de passe.",
+   "en": "Enter your password.",
+   "ar": "أدخل كلمة السر."
+  },
+  {
+   "fr": "Nouveau mot de passe",
+   "en": "New password",
+   "ar": "كلمة سر جديدة"
+  },
+  {
+   "fr": "Numéro :",
+   "en": "Number:",
+   "ar": "الرقم:"
+  },
+  {
+   "fr": "Mot de passe oublié",
+   "en": "Forgot password",
+   "ar": "نسيت كلمة السر"
+  },
+  {
+   "fr": "Saisissez votre numéro : vous recevrez un code par SMS pour choisir un nouveau mot de passe.",
+   "en": "Enter your number: you’ll get a code by SMS to choose a new password.",
+   "ar": "أدخل رقمك: سيصلك رمز عبر رسالة قصيرة لاختيار كلمة سر جديدة."
+  }
+ ],
+ "ref": [
+  {
+   "fr": "Artisan",
+   "en": "Tradesperson",
+   "ar": "حرفي"
+  },
+  {
+   "fr": "Ponctuel",
+   "en": "Punctual",
+   "ar": "دقيق في المواعيد"
+  },
+  {
+   "fr": "Devis gratuit",
+   "en": "Free quote",
+   "ar": "عرض سعر مجاني"
+  },
+  {
+   "fr": "Chantier propre",
+   "en": "Clean worksite",
+   "ar": "ورشة نظيفة"
+  },
+  {
+   "fr": "Intervention urgente",
+   "en": "Urgent callouts",
+   "ar": "تدخّل عاجل"
+  },
+  {
+   "fr": "Disponible 7j/7",
+   "en": "Available 7 days a week",
+   "ar": "متوفر 7 أيام على 7"
+  },
+  {
+   "fr": "Déplacement à domicile",
+   "en": "Home visits",
+   "ar": "التنقل إلى المنزل"
+  },
+  {
+   "fr": "Travail garanti",
+   "en": "Guaranteed work",
+   "ar": "عمل مضمون"
+  },
+  {
+   "fr": "Facture fournie",
+   "en": "Invoice provided",
+   "ar": "فاتورة مقدَّمة"
+  },
+  {
+   "fr": "Matériel fourni",
+   "en": "Materials supplied",
+   "ar": "المعدّات متوفرة"
+  },
+  {
+   "fr": "Paiement après travaux",
+   "en": "Pay after the work",
+   "ar": "الدفع بعد إنجاز العمل"
+  },
+  {
+   "fr": "Réponse rapide",
+   "en": "Fast reply",
+   "ar": "ردّ سريع"
+  },
+  {
+   "fr": "Diplômé ou certifié",
+   "en": "Qualified or certified",
+   "ar": "حاصل على شهادة أو تكوين"
+  },
+  {
+   "fr": "Construction",
+   "en": "Construction",
+   "ar": "البناء"
+  },
+  {
+   "fr": "Information Technology",
+   "en": "Information Technology",
+   "ar": "تكنولوجيا المعلومات"
+  },
+  {
+   "fr": "Healthcare",
+   "en": "Healthcare",
+   "ar": "الصحة"
+  },
+  {
+   "fr": "Finance and Banking",
+   "en": "Finance and Banking",
+   "ar": "المالية والبنوك"
+  },
+  {
+   "fr": "Education",
+   "en": "Education",
+   "ar": "التعليم"
+  },
+  {
+   "fr": "Manufacturing",
+   "en": "Manufacturing",
+   "ar": "الصناعة"
+  },
+  {
+   "fr": "Retail and E-commerce",
+   "en": "Retail and E-commerce",
+   "ar": "التجارة والتجارة الإلكترونية"
+  },
+  {
+   "fr": "Marketing and Advertising",
+   "en": "Marketing and Advertising",
+   "ar": "التسويق والإعلان"
+  },
+  {
+   "fr": "Transport",
+   "en": "Transport",
+   "ar": "النقل"
+  },
+  {
+   "fr": "Design",
+   "en": "Design",
+   "ar": "التصميم"
+  },
+  {
+   "fr": "Ressources humaines",
+   "en": "Human resources",
+   "ar": "الموارد البشرية"
+  },
+  {
+   "fr": "Média",
+   "en": "Media",
+   "ar": "الإعلام"
+  },
+  {
+   "fr": "Télécommunications",
+   "en": "Telecommunications",
+   "ar": "الاتصالات"
+  },
+  {
+   "fr": "CDI",
+   "en": "Permanent contract",
+   "ar": "عقد غير محدد المدة"
+  },
+  {
+   "fr": "CDD",
+   "en": "Fixed-term contract",
+   "ar": "عقد محدد المدة"
+  },
+  {
+   "fr": "Stage",
+   "en": "Internship",
+   "ar": "تربص"
+  },
+  {
+   "fr": "CIVP",
+   "en": "CIVP (work-experience contract)",
+   "ar": "عقد الإدماج في الحياة المهنية"
+  },
+  {
+   "fr": "Intérim",
+   "en": "Temp work",
+   "ar": "عمل مؤقت"
+  },
+  {
+   "fr": "Saisonnier",
+   "en": "Seasonal",
+   "ar": "موسمي"
+  },
+  {
+   "fr": "Al Karama",
+   "en": "Al Karama",
+   "ar": "الكرامة"
+  },
+  {
+   "fr": "Temps plein",
+   "en": "Full time",
+   "ar": "وقت كامل"
+  },
+  {
+   "fr": "Temps partiel",
+   "en": "Part time",
+   "ar": "وقت جزئي"
+  },
+  {
+   "fr": "Sur site",
+   "en": "On site",
+   "ar": "في عين المكان"
+  },
+  {
+   "fr": "Télétravail",
+   "en": "Remote",
+   "ar": "عن بُعد"
+  },
+  {
+   "fr": "Hybride",
+   "en": "Hybrid",
+   "ar": "هجين"
+  },
+  {
+   "fr": "Tunisie",
+   "en": "Tunisia",
+   "ar": "تونس"
+  },
+  {
+   "fr": "Égypte",
+   "en": "Egypt",
+   "ar": "مصر"
+  },
+  {
+   "fr": "Arabie saoudite",
+   "en": "Saudi Arabia",
+   "ar": "المملكة العربية السعودية"
+  },
+  {
+   "fr": "Émirats arabes unis",
+   "en": "United Arab Emirates",
+   "ar": "الإمارات العربية المتحدة"
+  },
+  {
+   "fr": "Qatar",
+   "en": "Qatar",
+   "ar": "قطر"
+  },
+  {
+   "fr": "Syrie",
+   "en": "Syria",
+   "ar": "سوريا"
+  },
+  {
+   "fr": "🇹🇳 Tunisie",
+   "en": "🇹🇳 Tunisia",
+   "ar": "🇹🇳 تونس"
+  },
+  {
+   "fr": "🇪🇬 Égypte",
+   "en": "🇪🇬 Egypt",
+   "ar": "🇪🇬 مصر"
+  },
+  {
+   "fr": "🇸🇦 Arabie saoudite",
+   "en": "🇸🇦 Saudi Arabia",
+   "ar": "🇸🇦 المملكة العربية السعودية"
+  },
+  {
+   "fr": "🇦🇪 Émirats arabes unis",
+   "en": "🇦🇪 United Arab Emirates",
+   "ar": "🇦🇪 الإمارات العربية المتحدة"
+  },
+  {
+   "fr": "🇶🇦 Qatar",
+   "en": "🇶🇦 Qatar",
+   "ar": "🇶🇦 قطر"
+  },
+  {
+   "fr": "🇸🇾 Syrie",
+   "en": "🇸🇾 Syria",
+   "ar": "🇸🇾 سوريا"
+  },
+  {
+   "fr": "Tunisia",
+   "en": "Tunisia",
+   "ar": "تونس"
+  },
+  {
+   "fr": "Egypt",
+   "en": "Egypt",
+   "ar": "مصر"
+  },
+  {
+   "fr": "Syria",
+   "en": "Syria",
+   "ar": "سوريا"
+  },
+  {
+   "fr": "Saudi Arabia",
+   "en": "Saudi Arabia",
+   "ar": "المملكة العربية السعودية"
+  },
+  {
+   "fr": "United Arab Emirates",
+   "en": "United Arab Emirates",
+   "ar": "الإمارات العربية المتحدة"
+  }
+ ],
+ "names": [
+  {
+   "fr": "Mohamed Ben Salah",
+   "ar": "محمد بن صالح"
+  },
+  {
+   "fr": "Fathi Jlassi",
+   "ar": "فتحي الجلاصي"
+  },
+  {
+   "fr": "Hédi Mansouri",
+   "ar": "الهادي المنصوري"
+  },
+  {
+   "fr": "Nadia Gharbi",
+   "ar": "نادية الغربي"
+  },
+  {
+   "fr": "Slim Dridi",
+   "ar": "سليم الدريدي"
+  },
+  {
+   "fr": "Yassine Trabelsi",
+   "ar": "ياسين الطرابلسي"
+  },
+  {
+   "fr": "Ali Mejri",
+   "ar": "علي المجري"
+  },
+  {
+   "fr": "Sonia Ben Amor",
+   "ar": "سنية بن عمر"
+  },
+  {
+   "fr": "Ahmed Hassan",
+   "ar": "أحمد حسن"
+  },
+  {
+   "fr": "Mahmoud El-Sayed",
+   "ar": "محمود السيد"
+  },
+  {
+   "fr": "Tariq Al-Otaibi",
+   "ar": "طارق العتيبي"
+  },
+  {
+   "fr": "Khalid Al-Ghamdi",
+   "ar": "خالد الغامدي"
+  },
+  {
+   "fr": "Rashid Al-Nuaimi",
+   "ar": "راشد النعيمي"
+  },
+  {
+   "fr": "Mansoor Al-Blooshi",
+   "ar": "منصور البلوشي"
+  },
+  {
+   "fr": "Jassim Al-Kuwari",
+   "ar": "جاسم الكواري"
+  },
+  {
+   "fr": "Bassam Al-Homsi",
+   "ar": "بسام الحمصي"
+  },
+  {
+   "fr": "Kais Trabelsi",
+   "ar": "قيس الطرابلسي"
+  },
+  {
+   "fr": "Bilel Riahi",
+   "ar": "بلال الرياحي"
+  },
+  {
+   "fr": "Monia Khemiri",
+   "ar": "منية الخميري"
+  },
+  {
+   "fr": "Adel Hammami",
+   "ar": "عادل الحمامي"
+  },
+  {
+   "fr": "Sofiene Ayari",
+   "ar": "سفيان العياري"
+  },
+  {
+   "fr": "Lassaad Bouazizi",
+   "ar": "لسعد بوعزيزي"
+  },
+  {
+   "fr": "Marwa Zoghlami",
+   "ar": "مروى الزغلامي"
+  },
+  {
+   "fr": "Walid Sassi",
+   "ar": "وليد الساسي"
+  },
+  {
+   "fr": "Houssem Belhaj",
+   "ar": "حسام بالحاج"
+  },
+  {
+   "fr": "Nabil Chahed",
+   "ar": "نبيل الشاهد"
+  },
+  {
+   "fr": "Farouk Mathlouthi",
+   "ar": "فاروق المثلوثي"
+  },
+  {
+   "fr": "Habib Cherif",
+   "ar": "الحبيب الشريف"
+  },
+  {
+   "fr": "Anis Guediche",
+   "ar": "أنيس القديش"
+  },
+  {
+   "fr": "Riadh Ben Mahmoud",
+   "ar": "رياض بن محمود"
+  },
+  {
+   "fr": "Chaker Oueslati",
+   "ar": "شاكر الوسلاتي"
+  },
+  {
+   "fr": "Lotfi Dhaouadi",
+   "ar": "لطفي الضاوي"
+  },
+  {
+   "fr": "Samia Guellouz",
+   "ar": "سامية قلوز"
+  },
+  {
+   "fr": "Tahar Snoussi",
+   "ar": "الطاهر السنوسي"
+  },
+  {
+   "fr": "Foued Mabrouk",
+   "ar": "فؤاد مبروك"
+  },
+  {
+   "fr": "Khadija Ben Salem",
+   "ar": "خديجة بن سالم"
+  },
+  {
+   "fr": "Zouhair Ammar",
+   "ar": "زهير عمار"
+  },
+  {
+   "fr": "Mourad Zaibi",
+   "ar": "مراد الزايبي"
+  },
+  {
+   "fr": "Hedi Jelassi",
+   "ar": "الهادي الجلاصي"
+  },
+  {
+   "fr": "Sabri Ferchichi",
+   "ar": "صبري الفرشيشي"
+  },
+  {
+   "fr": "Anouar Ben Hassine",
+   "ar": "أنور بن حسين"
+  },
+  {
+   "fr": "Belhassen Gharbi",
+   "ar": "بلحسن الغربي"
+  },
+  {
+   "fr": "Moez Driss",
+   "ar": "معز إدريس"
+  },
+  {
+   "fr": "Tarek Jerbi",
+   "ar": "طارق الجربي"
+  },
+  {
+   "fr": "Imen Khemiri",
+   "ar": "إيمان الخميري"
+  }
+ ],
+ "pl": [
+  {
+   "fr": "Ariana",
+   "ar": "أريانة"
+  },
+  {
+   "fr": "Béja",
+   "ar": "باجة"
+  },
+  {
+   "fr": "Ben Arous",
+   "ar": "بن عروس"
+  },
+  {
+   "fr": "Bizerte",
+   "ar": "بنزرت"
+  },
+  {
+   "fr": "Gabès",
+   "ar": "قابس"
+  },
+  {
+   "fr": "Gafsa",
+   "ar": "قفصة"
+  },
+  {
+   "fr": "Jendouba",
+   "ar": "جندوبة"
+  },
+  {
+   "fr": "Kairouan",
+   "ar": "القيروان"
+  },
+  {
+   "fr": "Kasserine",
+   "ar": "القصرين"
+  },
+  {
+   "fr": "Kébili",
+   "ar": "قبلي"
+  },
+  {
+   "fr": "Kef",
+   "ar": "الكاف"
+  },
+  {
+   "fr": "Mahdia",
+   "ar": "المهدية"
+  },
+  {
+   "fr": "Manouba",
+   "ar": "منوبة"
+  },
+  {
+   "fr": "Médenine",
+   "ar": "مدنين"
+  },
+  {
+   "fr": "Monastir",
+   "ar": "المنستير"
+  },
+  {
+   "fr": "Nabeul",
+   "ar": "نابل"
+  },
+  {
+   "fr": "Sfax",
+   "ar": "صفاقس"
+  },
+  {
+   "fr": "Sidi Bouzid",
+   "ar": "سيدي بوزيد"
+  },
+  {
+   "fr": "Siliana",
+   "ar": "سليانة"
+  },
+  {
+   "fr": "Sousse",
+   "ar": "سوسة"
+  },
+  {
+   "fr": "Tataouine",
+   "ar": "تطاوين"
+  },
+  {
+   "fr": "Tozeur",
+   "ar": "توزر"
+  },
+  {
+   "fr": "Tunis",
+   "ar": "تونس"
+  },
+  {
+   "fr": "Zaghouan",
+   "ar": "زغوان"
+  },
+  {
+   "fr": "Djerba",
+   "ar": "جربة"
+  },
+  {
+   "fr": "Ennasr",
+   "ar": "النصر"
+  },
+  {
+   "fr": "Hammamet",
+   "ar": "الحمامات"
+  },
+  {
+   "fr": "La Marsa",
+   "ar": "المرسى"
+  },
+  {
+   "fr": "Midoun",
+   "ar": "ميدون"
+  },
+  {
+   "fr": "Mégrine",
+   "ar": "مقرين"
+  },
+  {
+   "fr": "Menzel Temime",
+   "ar": "منزل تميم"
+  },
+  {
+   "fr": "Le Kef",
+   "ar": "الكاف"
+  },
+  {
+   "fr": "Gammarth",
+   "ar": "قمرت"
+  },
+  {
+   "fr": "Carthage",
+   "ar": "قرطاج"
+  },
+  {
+   "fr": "Skanes",
+   "ar": "الاسكانس"
+  },
+  {
+   "fr": "Kantaoui",
+   "ar": "القنطاوي"
+  },
+  {
+   "fr": "Radès",
+   "ar": "رادس"
+  },
+  {
+   "fr": "Le Caire",
+   "ar": "القاهرة"
+  },
+  {
+   "fr": "Alexandrie",
+   "ar": "الإسكندرية"
+  },
+  {
+   "fr": "Gizeh",
+   "ar": "الجيزة"
+  },
+  {
+   "fr": "Louxor",
+   "ar": "الأقصر"
+  },
+  {
+   "fr": "Assouan",
+   "ar": "أسوان"
+  },
+  {
+   "fr": "Port-Saïd",
+   "ar": "بورسعيد"
+  },
+  {
+   "fr": "Mansourah",
+   "ar": "المنصورة"
+  },
+  {
+   "fr": "Tanta",
+   "ar": "طنطا"
+  },
+  {
+   "fr": "Charm el-Cheikh",
+   "ar": "شرم الشيخ"
+  },
+  {
+   "fr": "Hurghada",
+   "ar": "الغردقة"
+  },
+  {
+   "fr": "Riyad",
+   "ar": "الرياض"
+  },
+  {
+   "fr": "Djeddah",
+   "ar": "جدة"
+  },
+  {
+   "fr": "La Mecque",
+   "ar": "مكة المكرمة"
+  },
+  {
+   "fr": "Médine",
+   "ar": "المدينة المنورة"
+  },
+  {
+   "fr": "Dammam",
+   "ar": "الدمام"
+  },
+  {
+   "fr": "Khobar",
+   "ar": "الخبر"
+  },
+  {
+   "fr": "Tabouk",
+   "ar": "تبوك"
+  },
+  {
+   "fr": "Abha",
+   "ar": "أبها"
+  },
+  {
+   "fr": "Dubaï",
+   "ar": "دبي"
+  },
+  {
+   "fr": "Abou Dabi",
+   "ar": "أبوظبي"
+  },
+  {
+   "fr": "Charjah",
+   "ar": "الشارقة"
+  },
+  {
+   "fr": "Ajman",
+   "ar": "عجمان"
+  },
+  {
+   "fr": "Ras el-Khaïmah",
+   "ar": "رأس الخيمة"
+  },
+  {
+   "fr": "Fujairah",
+   "ar": "الفجيرة"
+  },
+  {
+   "fr": "Al Ain",
+   "ar": "العين"
+  },
+  {
+   "fr": "Doha",
+   "ar": "الدوحة"
+  },
+  {
+   "fr": "Al Rayyan",
+   "ar": "الريان"
+  },
+  {
+   "fr": "Al Wakrah",
+   "ar": "الوكرة"
+  },
+  {
+   "fr": "Al Khor",
+   "ar": "الخور"
+  },
+  {
+   "fr": "Umm Salal",
+   "ar": "أم صلال"
+  },
+  {
+   "fr": "Damas",
+   "ar": "دمشق"
+  },
+  {
+   "fr": "Alep",
+   "ar": "حلب"
+  },
+  {
+   "fr": "Homs",
+   "ar": "حمص"
+  },
+  {
+   "fr": "Lattaquié",
+   "ar": "اللاذقية"
+  },
+  {
+   "fr": "Hama",
+   "ar": "حماة"
+  },
+  {
+   "fr": "Tartous",
+   "ar": "طرطوس"
+  }
+ ],
+ "dlg": [
+  {
+   "fr": "Ariana Ville",
+   "ar": "أريانة المدينة"
+  },
+  {
+   "fr": "La Soukra",
+   "ar": "سكرة"
+  },
+  {
+   "fr": "Raoued",
+   "ar": "رواد"
+  },
+  {
+   "fr": "Kalâat el-Andalous",
+   "ar": "قلعة الأندلس"
+  },
+  {
+   "fr": "Sidi Thabet",
+   "ar": "سيدي ثابت"
+  },
+  {
+   "fr": "Ettadhamen",
+   "ar": "التضامن"
+  },
+  {
+   "fr": "Mnihla",
+   "ar": "المنيهلة"
+  },
+  {
+   "fr": "Béja Nord",
+   "ar": "باجة الشمالية"
+  },
+  {
+   "fr": "Béja Sud",
+   "ar": "باجة الجنوبية"
+  },
+  {
+   "fr": "Amdoun",
+   "ar": "عمدون"
+  },
+  {
+   "fr": "Nefza",
+   "ar": "نفزة"
+  },
+  {
+   "fr": "Téboursouk",
+   "ar": "تبرسق"
+  },
+  {
+   "fr": "Tibar",
+   "ar": "تيبار"
+  },
+  {
+   "fr": "Testour",
+   "ar": "تستور"
+  },
+  {
+   "fr": "Goubellat",
+   "ar": "قبلاط"
+  },
+  {
+   "fr": "Medjez el-Bab",
+   "ar": "مجاز الباب"
+  },
+  {
+   "fr": "Ben Arous",
+   "ar": "بن عروس"
+  },
+  {
+   "fr": "Nouvelle Médina",
+   "ar": "المدينة الجديدة"
+  },
+  {
+   "fr": "El Mourouj",
+   "ar": "المروج"
+  },
+  {
+   "fr": "Hammam Lif",
+   "ar": "حمام الأنف"
+  },
+  {
+   "fr": "Hammam Chott",
+   "ar": "حمام الشط"
+  },
+  {
+   "fr": "Bou Mhel el-Bassatine",
+   "ar": "بوملّ البساتين"
+  },
+  {
+   "fr": "Ezzahra",
+   "ar": "الزهراء"
+  },
+  {
+   "fr": "Radès",
+   "ar": "رادس"
+  },
+  {
+   "fr": "Mégrine",
+   "ar": "مقرين"
+  },
+  {
+   "fr": "Mohamedia",
+   "ar": "المحمدية"
+  },
+  {
+   "fr": "Fouchana",
+   "ar": "فوشانة"
+  },
+  {
+   "fr": "Mornag",
+   "ar": "مرناق"
+  },
+  {
+   "fr": "Bizerte Nord",
+   "ar": "بنزرت الشمالية"
+  },
+  {
+   "fr": "Bizerte Sud",
+   "ar": "بنزرت الجنوبية"
+  },
+  {
+   "fr": "Zarzouna",
+   "ar": "زرزونة"
+  },
+  {
+   "fr": "Menzel Jemil",
+   "ar": "منزل جميل"
+  },
+  {
+   "fr": "Menzel Bourguiba",
+   "ar": "منزل بورقيبة"
+  },
+  {
+   "fr": "Tinja",
+   "ar": "تينجة"
+  },
+  {
+   "fr": "Utique",
+   "ar": "أوتيك"
+  },
+  {
+   "fr": "Ghezala",
+   "ar": "غزالة"
+  },
+  {
+   "fr": "Mateur",
+   "ar": "ماطر"
+  },
+  {
+   "fr": "Joumine",
+   "ar": "جومين"
+  },
+  {
+   "fr": "Sejnane",
+   "ar": "سجنان"
+  },
+  {
+   "fr": "Ras Jebel",
+   "ar": "راس الجبل"
+  },
+  {
+   "fr": "El Alia",
+   "ar": "العالية"
+  },
+  {
+   "fr": "Ghar el-Melh",
+   "ar": "غار الملح"
+  },
+  {
+   "fr": "Gabès Médina",
+   "ar": "قابس المدينة"
+  },
+  {
+   "fr": "Gabès Ouest",
+   "ar": "قابس الغربية"
+  },
+  {
+   "fr": "Gabès Sud",
+   "ar": "قابس الجنوبية"
+  },
+  {
+   "fr": "Ghannouch",
+   "ar": "غنوش"
+  },
+  {
+   "fr": "El Hamma",
+   "ar": "الحامة"
+  },
+  {
+   "fr": "Matmata",
+   "ar": "مطماطة"
+  },
+  {
+   "fr": "Nouvelle Matmata",
+   "ar": "مطماطة الجديدة"
+  },
+  {
+   "fr": "Mareth",
+   "ar": "مارث"
+  },
+  {
+   "fr": "Menzel El Habib",
+   "ar": "منزل الحبيب"
+  },
+  {
+   "fr": "Métouia",
+   "ar": "المطوية"
+  },
+  {
+   "fr": "Gafsa Nord",
+   "ar": "قفصة الشمالية"
+  },
+  {
+   "fr": "Gafsa Sud",
+   "ar": "قفصة الجنوبية"
+  },
+  {
+   "fr": "Sidi Aïch",
+   "ar": "سيدي عيش"
+  },
+  {
+   "fr": "El Ksar",
+   "ar": "القصر"
+  },
+  {
+   "fr": "Oum El Araies",
+   "ar": "أم العرائس"
+  },
+  {
+   "fr": "Redeyef",
+   "ar": "الرديف"
+  },
+  {
+   "fr": "Métlaoui",
+   "ar": "المتلوي"
+  },
+  {
+   "fr": "Mdhilla",
+   "ar": "المظيلة"
+  },
+  {
+   "fr": "El Guettar",
+   "ar": "القطار"
+  },
+  {
+   "fr": "Belkhir",
+   "ar": "بلخير"
+  },
+  {
+   "fr": "Sned",
+   "ar": "السند"
+  },
+  {
+   "fr": "Jendouba",
+   "ar": "جندوبة"
+  },
+  {
+   "fr": "Jendouba Nord",
+   "ar": "جندوبة الشمالية"
+  },
+  {
+   "fr": "Bou Salem",
+   "ar": "بوسالم"
+  },
+  {
+   "fr": "Tabarka",
+   "ar": "طبرقة"
+  },
+  {
+   "fr": "Aïn Draham",
+   "ar": "عين دراهم"
+  },
+  {
+   "fr": "Fernana",
+   "ar": "فرنانة"
+  },
+  {
+   "fr": "Ghardimaou",
+   "ar": "غار الدماء"
+  },
+  {
+   "fr": "Oued Meliz",
+   "ar": "وادي مليز"
+  },
+  {
+   "fr": "Balta-Bou Aouane",
+   "ar": "بلطة بوعوان"
+  },
+  {
+   "fr": "Kairouan Nord",
+   "ar": "القيروان الشمالية"
+  },
+  {
+   "fr": "Kairouan Sud",
+   "ar": "القيروان الجنوبية"
+  },
+  {
+   "fr": "Echbika",
+   "ar": "الشبيكة"
+  },
+  {
+   "fr": "Sbikha",
+   "ar": "السبيخة"
+  },
+  {
+   "fr": "Haffouz",
+   "ar": "حفوز"
+  },
+  {
+   "fr": "Hajeb El Ayoun",
+   "ar": "حاجب العيون"
+  },
+  {
+   "fr": "Nasrallah",
+   "ar": "نصر الله"
+  },
+  {
+   "fr": "Chrarda",
+   "ar": "الشراردة"
+  },
+  {
+   "fr": "Bouhajla",
+   "ar": "بوحجلة"
+  },
+  {
+   "fr": "Oueslatia",
+   "ar": "الوسلاتية"
+  },
+  {
+   "fr": "El Alâa",
+   "ar": "العلا"
+  },
+  {
+   "fr": "Aïn Djeloula",
+   "ar": "عين جلولة"
+  },
+  {
+   "fr": "Menzel Mehiri",
+   "ar": "منزل المهيري"
+  },
+  {
+   "fr": "Kasserine Nord",
+   "ar": "القصرين الشمالية"
+  },
+  {
+   "fr": "Kasserine Sud",
+   "ar": "القصرين الجنوبية"
+  },
+  {
+   "fr": "Ezzouhour",
+   "ar": "الزهور"
+  },
+  {
+   "fr": "Hassi El Ferid",
+   "ar": "حاسي الفريد"
+  },
+  {
+   "fr": "Sbeïtla",
+   "ar": "سبيطلة"
+  },
+  {
+   "fr": "Sbiba",
+   "ar": "سبيبة"
+  },
+  {
+   "fr": "Djedeliane",
+   "ar": "جدليان"
+  },
+  {
+   "fr": "El Ayoun",
+   "ar": "العيون"
+  },
+  {
+   "fr": "Thala",
+   "ar": "تالة"
+  },
+  {
+   "fr": "Hidra",
+   "ar": "حيدرة"
+  },
+  {
+   "fr": "Foussana",
+   "ar": "فوسانة"
+  },
+  {
+   "fr": "Fériana",
+   "ar": "فريانة"
+  },
+  {
+   "fr": "Majel Bel Abbès",
+   "ar": "ماجل بلعباس"
+  },
+  {
+   "fr": "Kébili Nord",
+   "ar": "قبلي الشمالية"
+  },
+  {
+   "fr": "Kébili Sud",
+   "ar": "قبلي الجنوبية"
+  },
+  {
+   "fr": "Douz Nord",
+   "ar": "دوز الشمالية"
+  },
+  {
+   "fr": "Douz Sud",
+   "ar": "دوز الجنوبية"
+  },
+  {
+   "fr": "Faouar",
+   "ar": "فوار"
+  },
+  {
+   "fr": "Souk Lahad",
+   "ar": "سوق الأحد"
+  },
+  {
+   "fr": "Kef Est",
+   "ar": "الكاف الشرقية"
+  },
+  {
+   "fr": "Kef Ouest",
+   "ar": "الكاف الغربية"
+  },
+  {
+   "fr": "Nebeur",
+   "ar": "نبر"
+  },
+  {
+   "fr": "Sakiet Sidi Youssef",
+   "ar": "ساقية سيدي يوسف"
+  },
+  {
+   "fr": "Tajerouine",
+   "ar": "تاجروين"
+  },
+  {
+   "fr": "Kalâat Senan",
+   "ar": "قلعة سنان"
+  },
+  {
+   "fr": "Kalâat Khasba",
+   "ar": "قلعة خصبة"
+  },
+  {
+   "fr": "Djerissa",
+   "ar": "الجريصة"
+  },
+  {
+   "fr": "El Ksour",
+   "ar": "القصور"
+  },
+  {
+   "fr": "Dahmani",
+   "ar": "الدهماني"
+  },
+  {
+   "fr": "Sers",
+   "ar": "السرس"
+  },
+  {
+   "fr": "Mahdia",
+   "ar": "المهدية"
+  },
+  {
+   "fr": "Bou Merdes",
+   "ar": "بومرداس"
+  },
+  {
+   "fr": "Ouled Chamekh",
+   "ar": "أولاد الشامخ"
+  },
+  {
+   "fr": "Chorbane",
+   "ar": "الشربان"
+  },
+  {
+   "fr": "Hebira",
+   "ar": "هبيرة"
+  },
+  {
+   "fr": "Essouassi",
+   "ar": "السواسي"
+  },
+  {
+   "fr": "El Djem",
+   "ar": "الجم"
+  },
+  {
+   "fr": "Chebba",
+   "ar": "الشابة"
+  },
+  {
+   "fr": "Melloulèche",
+   "ar": "ملولش"
+  },
+  {
+   "fr": "Sidi Alouane",
+   "ar": "سيدي علوان"
+  },
+  {
+   "fr": "Ksour Essef",
+   "ar": "قصور الساف"
+  },
+  {
+   "fr": "Manouba",
+   "ar": "منوبة"
+  },
+  {
+   "fr": "Den Den",
+   "ar": "دندن"
+  },
+  {
+   "fr": "Douar Hicher",
+   "ar": "دوار هيشر"
+  },
+  {
+   "fr": "Oued Ellil",
+   "ar": "وادي الليل"
+  },
+  {
+   "fr": "Mornaguia",
+   "ar": "المرناقية"
+  },
+  {
+   "fr": "Borj El Amri",
+   "ar": "برج العامري"
+  },
+  {
+   "fr": "Djedeida",
+   "ar": "الجديدة"
+  },
+  {
+   "fr": "Tebourba",
+   "ar": "طبربة"
+  },
+  {
+   "fr": "El Battan",
+   "ar": "البطان"
+  },
+  {
+   "fr": "Médenine Nord",
+   "ar": "مدنين الشمالية"
+  },
+  {
+   "fr": "Médenine Sud",
+   "ar": "مدنين الجنوبية"
+  },
+  {
+   "fr": "Beni Khedache",
+   "ar": "بني خداش"
+  },
+  {
+   "fr": "Ben Gardane",
+   "ar": "بن قردان"
+  },
+  {
+   "fr": "Zarzis",
+   "ar": "جرجيس"
+  },
+  {
+   "fr": "Djerba Houmt Souk",
+   "ar": "جربة حومة السوق"
+  },
+  {
+   "fr": "Djerba Midoun",
+   "ar": "جربة ميدون"
+  },
+  {
+   "fr": "Djerba Ajim",
+   "ar": "جربة أجيم"
+  },
+  {
+   "fr": "Sidi Makhlouf",
+   "ar": "سيدي مخلوف"
+  },
+  {
+   "fr": "Monastir",
+   "ar": "المنستير"
+  },
+  {
+   "fr": "Ouerdanine",
+   "ar": "ورقانين"
+  },
+  {
+   "fr": "Sahline",
+   "ar": "الساحلين"
+  },
+  {
+   "fr": "Zéramdine",
+   "ar": "زرمدين"
+  },
+  {
+   "fr": "Beni Hassen",
+   "ar": "بني حسان"
+  },
+  {
+   "fr": "Jemmal",
+   "ar": "جمال"
+  },
+  {
+   "fr": "Bembla",
+   "ar": "بنبلة"
+  },
+  {
+   "fr": "Moknine",
+   "ar": "المكنين"
+  },
+  {
+   "fr": "Bekalta",
+   "ar": "بكالطة"
+  },
+  {
+   "fr": "Teboulba",
+   "ar": "طبلبة"
+  },
+  {
+   "fr": "Ksar Hellal",
+   "ar": "قصر هلال"
+  },
+  {
+   "fr": "Ksibet el-Médiouni",
+   "ar": "قصيبة المديوني"
+  },
+  {
+   "fr": "Sayada-Lamta-Bou Hajar",
+   "ar": "صيادة لمطة بوحجر"
+  },
+  {
+   "fr": "Nabeul",
+   "ar": "نابل"
+  },
+  {
+   "fr": "Dar Chaâbane El Fehri",
+   "ar": "دار شعبان الفهري"
+  },
+  {
+   "fr": "Béni Khiar",
+   "ar": "بني خيار"
+  },
+  {
+   "fr": "Korba",
+   "ar": "قربة"
+  },
+  {
+   "fr": "Menzel Temime",
+   "ar": "منزل تميم"
+  },
+  {
+   "fr": "El Mida",
+   "ar": "الميدة"
+  },
+  {
+   "fr": "Kélibia",
+   "ar": "قليبية"
+  },
+  {
+   "fr": "Hammam Ghezèze",
+   "ar": "حمام الغزاز"
+  },
+  {
+   "fr": "El Haouaria",
+   "ar": "الهوارية"
+  },
+  {
+   "fr": "Takelsa",
+   "ar": "تاكلسة"
+  },
+  {
+   "fr": "Soliman",
+   "ar": "سليمان"
+  },
+  {
+   "fr": "Menzel Bouzelfa",
+   "ar": "منزل بوزلفة"
+  },
+  {
+   "fr": "Béni Khalled",
+   "ar": "بني خلاد"
+  },
+  {
+   "fr": "Grombalia",
+   "ar": "قرمبالية"
+  },
+  {
+   "fr": "Bou Argoub",
+   "ar": "بوعرقوب"
+  },
+  {
+   "fr": "Hammamet",
+   "ar": "الحمامات"
+  },
+  {
+   "fr": "Sfax Ville",
+   "ar": "صفاقس المدينة"
+  },
+  {
+   "fr": "Sfax Ouest",
+   "ar": "صفاقس الغربية"
+  },
+  {
+   "fr": "Sfax Sud",
+   "ar": "صفاقس الجنوبية"
+  },
+  {
+   "fr": "Sakiet Ezzit",
+   "ar": "ساقية الزيت"
+  },
+  {
+   "fr": "Sakiet Eddaïer",
+   "ar": "ساقية الدائر"
+  },
+  {
+   "fr": "Thyna",
+   "ar": "طينة"
+  },
+  {
+   "fr": "Agareb",
+   "ar": "عقارب"
+  },
+  {
+   "fr": "Djebiniana",
+   "ar": "جبنيانة"
+  },
+  {
+   "fr": "El Amra",
+   "ar": "العامرة"
+  },
+  {
+   "fr": "El Hencha",
+   "ar": "الحنشة"
+  },
+  {
+   "fr": "Menzel Chaker",
+   "ar": "منزل شاكر"
+  },
+  {
+   "fr": "Ghraïba",
+   "ar": "الغريبة"
+  },
+  {
+   "fr": "Bir Ali Ben Khalifa",
+   "ar": "بئر علي بن خليفة"
+  },
+  {
+   "fr": "Skhira",
+   "ar": "الصخيرة"
+  },
+  {
+   "fr": "Mahrès",
+   "ar": "المحرس"
+  },
+  {
+   "fr": "Kerkennah",
+   "ar": "قرقنة"
+  },
+  {
+   "fr": "Sidi Bouzid Ouest",
+   "ar": "سيدي بوزيد الغربية"
+  },
+  {
+   "fr": "Sidi Bouzid Est",
+   "ar": "سيدي بوزيد الشرقية"
+  },
+  {
+   "fr": "Jilma",
+   "ar": "جلمة"
+  },
+  {
+   "fr": "Cebbala Ouled Asker",
+   "ar": "السبالة أولاد عسكر"
+  },
+  {
+   "fr": "Bir El Hafey",
+   "ar": "بئر الحفي"
+  },
+  {
+   "fr": "Sidi Ali Ben Aoun",
+   "ar": "سيدي علي بن عون"
+  },
+  {
+   "fr": "Menzel Bouzaiane",
+   "ar": "منزل بوزيان"
+  },
+  {
+   "fr": "Meknassy",
+   "ar": "المكناسي"
+  },
+  {
+   "fr": "Souk Jedid",
+   "ar": "السوق الجديد"
+  },
+  {
+   "fr": "Mezzouna",
+   "ar": "المزونة"
+  },
+  {
+   "fr": "Regueb",
+   "ar": "الرقاب"
+  },
+  {
+   "fr": "Ouled Haffouz",
+   "ar": "أولاد حفوز"
+  },
+  {
+   "fr": "Siliana Nord",
+   "ar": "سليانة الشمالية"
+  },
+  {
+   "fr": "Siliana Sud",
+   "ar": "سليانة الجنوبية"
+  },
+  {
+   "fr": "Bou Arada",
+   "ar": "بوعرادة"
+  },
+  {
+   "fr": "Gaâfour",
+   "ar": "قعفور"
+  },
+  {
+   "fr": "El Krib",
+   "ar": "الكريب"
+  },
+  {
+   "fr": "Bourouis",
+   "ar": "بورويس"
+  },
+  {
+   "fr": "Makthar",
+   "ar": "مكثر"
+  },
+  {
+   "fr": "Rouhia",
+   "ar": "الروحية"
+  },
+  {
+   "fr": "Kesra",
+   "ar": "كسرى"
+  },
+  {
+   "fr": "Bargou",
+   "ar": "برقو"
+  },
+  {
+   "fr": "El Aroussa",
+   "ar": "العروسة"
+  },
+  {
+   "fr": "Sousse Ville",
+   "ar": "سوسة المدينة"
+  },
+  {
+   "fr": "Sousse Riadh",
+   "ar": "سوسة الرياض"
+  },
+  {
+   "fr": "Sousse Jawhara",
+   "ar": "سوسة جوهرة"
+  },
+  {
+   "fr": "Sousse Sidi Abdelhamid",
+   "ar": "سوسة سيدي عبد الحميد"
+  },
+  {
+   "fr": "Hammam Sousse",
+   "ar": "حمام سوسة"
+  },
+  {
+   "fr": "Akouda",
+   "ar": "أكودة"
+  },
+  {
+   "fr": "Kalâa Kebira",
+   "ar": "القلعة الكبرى"
+  },
+  {
+   "fr": "Sidi Bou Ali",
+   "ar": "سيدي بوعلي"
+  },
+  {
+   "fr": "Hergla",
+   "ar": "هرقلة"
+  },
+  {
+   "fr": "Enfidha",
+   "ar": "النفيضة"
+  },
+  {
+   "fr": "Bouficha",
+   "ar": "بوفيشة"
+  },
+  {
+   "fr": "Kondar",
+   "ar": "كندار"
+  },
+  {
+   "fr": "Sidi El Hani",
+   "ar": "سيدي الهاني"
+  },
+  {
+   "fr": "M’saken",
+   "ar": "مساكن"
+  },
+  {
+   "fr": "Kalâa Seghira",
+   "ar": "القلعة الصغرى"
+  },
+  {
+   "fr": "Zaouiet Ksibet Thrayet",
+   "ar": "زاوية قصيبة ثريات"
+  },
+  {
+   "fr": "Tataouine Nord",
+   "ar": "تطاوين الشمالية"
+  },
+  {
+   "fr": "Tataouine Sud",
+   "ar": "تطاوين الجنوبية"
+  },
+  {
+   "fr": "Smâr",
+   "ar": "سمار"
+  },
+  {
+   "fr": "Bir Lahmar",
+   "ar": "بئر الأحمر"
+  },
+  {
+   "fr": "Ghomrassen",
+   "ar": "غمراسن"
+  },
+  {
+   "fr": "Dhehiba",
+   "ar": "الذهيبة"
+  },
+  {
+   "fr": "Remada",
+   "ar": "رمادة"
+  },
+  {
+   "fr": "Tozeur",
+   "ar": "توزر"
+  },
+  {
+   "fr": "Degache",
+   "ar": "دقاش"
+  },
+  {
+   "fr": "Tameghza",
+   "ar": "تمغزة"
+  },
+  {
+   "fr": "Nefta",
+   "ar": "نفطة"
+  },
+  {
+   "fr": "Hazoua",
+   "ar": "حزوة"
+  },
+  {
+   "fr": "Carthage",
+   "ar": "قرطاج"
+  },
+  {
+   "fr": "La Médina",
+   "ar": "المدينة"
+  },
+  {
+   "fr": "Bab El Bhar",
+   "ar": "باب البحر"
+  },
+  {
+   "fr": "Bab Souika",
+   "ar": "باب سويقة"
+  },
+  {
+   "fr": "El Omrane",
+   "ar": "العمران"
+  },
+  {
+   "fr": "El Omrane supérieur",
+   "ar": "العمران الأعلى"
+  },
+  {
+   "fr": "Ettahrir",
+   "ar": "التحرير"
+  },
+  {
+   "fr": "El Menzah",
+   "ar": "المنزه"
+  },
+  {
+   "fr": "Cité El Khadra",
+   "ar": "حي الخضراء"
+  },
+  {
+   "fr": "Le Bardo",
+   "ar": "باردو"
+  },
+  {
+   "fr": "Séjoumi",
+   "ar": "السيجومي"
+  },
+  {
+   "fr": "Hraïria",
+   "ar": "الحرايرية"
+  },
+  {
+   "fr": "Sidi Hassine",
+   "ar": "سيدي حسين"
+  },
+  {
+   "fr": "El Ouardia",
+   "ar": "الوردية"
+  },
+  {
+   "fr": "El Kabaria",
+   "ar": "الكبارية"
+  },
+  {
+   "fr": "Sidi El Béchir",
+   "ar": "سيدي البشير"
+  },
+  {
+   "fr": "Djebel Jelloud",
+   "ar": "جبل الجلود"
+  },
+  {
+   "fr": "La Goulette",
+   "ar": "حلق الوادي"
+  },
+  {
+   "fr": "Le Kram",
+   "ar": "الكرم"
+  },
+  {
+   "fr": "La Marsa",
+   "ar": "المرسى"
+  },
+  {
+   "fr": "Zaghouan",
+   "ar": "زغوان"
+  },
+  {
+   "fr": "Zriba",
+   "ar": "الزريبة"
+  },
+  {
+   "fr": "Bir Mcherga",
+   "ar": "بئر مشارقة"
+  },
+  {
+   "fr": "Djebel Oust",
+   "ar": "جبل الوسط"
+  },
+  {
+   "fr": "El Fahs",
+   "ar": "الفحص"
+  },
+  {
+   "fr": "Nadhour",
+   "ar": "الناظور"
+  },
+  {
+   "fr": "Saouaf",
+   "ar": "الصواف"
+  }
+ ],
+ "zn": [
+  {
+   "fr": "Nasr City",
+   "ar": "مدينة نصر"
+  },
+  {
+   "fr": "Héliopolis",
+   "ar": "مصر الجديدة"
+  },
+  {
+   "fr": "Maadi",
+   "ar": "المعادي"
+  },
+  {
+   "fr": "Zamalek",
+   "ar": "الزمالك"
+  },
+  {
+   "fr": "Garden City",
+   "ar": "جاردن سيتي"
+  },
+  {
+   "fr": "Choubra",
+   "ar": "شبرا"
+  },
+  {
+   "fr": "Mokattam",
+   "ar": "المقطم"
+  },
+  {
+   "fr": "Nouveau Caire",
+   "ar": "القاهرة الجديدة"
+  },
+  {
+   "fr": "Montaza",
+   "ar": "المنتزه"
+  },
+  {
+   "fr": "Sidi Gaber",
+   "ar": "سيدي جابر"
+  },
+  {
+   "fr": "Smouha",
+   "ar": "سموحة"
+  },
+  {
+   "fr": "Miami",
+   "ar": "ميامي"
+  },
+  {
+   "fr": "Agami",
+   "ar": "العجمي"
+  },
+  {
+   "fr": "El Raml",
+   "ar": "الرمل"
+  },
+  {
+   "fr": "Borg El Arab",
+   "ar": "برج العرب"
+  },
+  {
+   "fr": "Dokki",
+   "ar": "الدقي"
+  },
+  {
+   "fr": "Mohandessin",
+   "ar": "المهندسين"
+  },
+  {
+   "fr": "Haram",
+   "ar": "الهرم"
+  },
+  {
+   "fr": "Agouza",
+   "ar": "العجوزة"
+  },
+  {
+   "fr": "Imbaba",
+   "ar": "إمبابة"
+  },
+  {
+   "fr": "6-Octobre",
+   "ar": "6 أكتوبر"
+  },
+  {
+   "fr": "Cheikh Zayed",
+   "ar": "الشيخ زايد"
+  },
+  {
+   "fr": "Rive Est",
+   "ar": "الضفة الشرقية"
+  },
+  {
+   "fr": "Rive Ouest",
+   "ar": "الضفة الغربية"
+  },
+  {
+   "fr": "Karnak",
+   "ar": "الكرنك"
+  },
+  {
+   "fr": "El Awamia",
+   "ar": "العوامية"
+  },
+  {
+   "fr": "Centre-ville",
+   "ar": "وسط المدينة"
+  },
+  {
+   "fr": "Éléphantine",
+   "ar": "الفنتين"
+  },
+  {
+   "fr": "Sahary",
+   "ar": "الصحاري"
+  },
+  {
+   "fr": "Kom Ombo",
+   "ar": "كوم أمبو"
+  },
+  {
+   "fr": "El Sharq",
+   "ar": "الشرق"
+  },
+  {
+   "fr": "El Arab",
+   "ar": "العرب"
+  },
+  {
+   "fr": "El Manakh",
+   "ar": "المناخ"
+  },
+  {
+   "fr": "Port-Fouad",
+   "ar": "بورفؤاد"
+  },
+  {
+   "fr": "El Zohour",
+   "ar": "الزهور"
+  },
+  {
+   "fr": "Toriel",
+   "ar": "توريل"
+  },
+  {
+   "fr": "El Gamaa",
+   "ar": "الجامعة"
+  },
+  {
+   "fr": "Talkha",
+   "ar": "طلخا"
+  },
+  {
+   "fr": "Sigar",
+   "ar": "سيجر"
+  },
+  {
+   "fr": "El Bahr",
+   "ar": "البحر"
+  },
+  {
+   "fr": "Kafr Essam",
+   "ar": "كفر عصام"
+  },
+  {
+   "fr": "Naama Bay",
+   "ar": "خليج نعمة"
+  },
+  {
+   "fr": "Hadaba",
+   "ar": "الهضبة"
+  },
+  {
+   "fr": "Nabq",
+   "ar": "نبق"
+  },
+  {
+   "fr": "Sharks Bay",
+   "ar": "خليج القرش"
+  },
+  {
+   "fr": "Old Market",
+   "ar": "السوق القديم"
+  },
+  {
+   "fr": "El Dahar",
+   "ar": "الدهار"
+  },
+  {
+   "fr": "Sakkala",
+   "ar": "السقالة"
+  },
+  {
+   "fr": "El Kawther",
+   "ar": "الكوثر"
+  },
+  {
+   "fr": "El Mamsha",
+   "ar": "الممشى"
+  },
+  {
+   "fr": "Sahl Hasheesh",
+   "ar": "سهل حشيش"
+  },
+  {
+   "fr": "Olaya",
+   "ar": "العليا"
+  },
+  {
+   "fr": "Al Malaz",
+   "ar": "الملز"
+  },
+  {
+   "fr": "Al Sulimaniyah",
+   "ar": "السليمانية"
+  },
+  {
+   "fr": "Al Nakheel",
+   "ar": "النخيل"
+  },
+  {
+   "fr": "Al Yasmin",
+   "ar": "الياسمين"
+  },
+  {
+   "fr": "Al Muruj",
+   "ar": "المروج"
+  },
+  {
+   "fr": "Al Aziziyah",
+   "ar": "العزيزية"
+  },
+  {
+   "fr": "Diriyah",
+   "ar": "الدرعية"
+  },
+  {
+   "fr": "Al Balad",
+   "ar": "البلد"
+  },
+  {
+   "fr": "Al Rawdah",
+   "ar": "الروضة"
+  },
+  {
+   "fr": "Al Hamra",
+   "ar": "الحمراء"
+  },
+  {
+   "fr": "Al Safa",
+   "ar": "الصفا"
+  },
+  {
+   "fr": "Al Shati",
+   "ar": "الشاطئ"
+  },
+  {
+   "fr": "Obhur",
+   "ar": "أبحر"
+  },
+  {
+   "fr": "Al Salamah",
+   "ar": "السلامة"
+  },
+  {
+   "fr": "Al Awali",
+   "ar": "العوالي"
+  },
+  {
+   "fr": "Al Shawqiyah",
+   "ar": "الشوقية"
+  },
+  {
+   "fr": "Al Zahir",
+   "ar": "الزاهر"
+  },
+  {
+   "fr": "Al Naseem",
+   "ar": "النسيم"
+  },
+  {
+   "fr": "Quba",
+   "ar": "قباء"
+  },
+  {
+   "fr": "Al Khalidiyah",
+   "ar": "الخالدية"
+  },
+  {
+   "fr": "Al Uyun",
+   "ar": "العيون"
+  },
+  {
+   "fr": "Sultanah",
+   "ar": "سلطانة"
+  },
+  {
+   "fr": "Al Faisaliyah",
+   "ar": "الفيصلية"
+  },
+  {
+   "fr": "Al Fursan",
+   "ar": "الفرسان"
+  },
+  {
+   "fr": "Al Nuzha",
+   "ar": "النزهة"
+  },
+  {
+   "fr": "Al Jalawiyah",
+   "ar": "الجلوية"
+  },
+  {
+   "fr": "Al Aqrabiyah",
+   "ar": "العقربية"
+  },
+  {
+   "fr": "Al Thuqbah",
+   "ar": "الثقبة"
+  },
+  {
+   "fr": "Al Rakah",
+   "ar": "الراكة"
+  },
+  {
+   "fr": "Al Ulaya",
+   "ar": "العليا"
+  },
+  {
+   "fr": "Corniche",
+   "ar": "الكورنيش"
+  },
+  {
+   "fr": "Al Sulaimaniyah",
+   "ar": "السليمانية"
+  },
+  {
+   "fr": "Al Manhal",
+   "ar": "المنهل"
+  },
+  {
+   "fr": "Al Mansak",
+   "ar": "المنسك"
+  },
+  {
+   "fr": "Al Muwazafin",
+   "ar": "الموظفين"
+  },
+  {
+   "fr": "Deira",
+   "ar": "ديرة"
+  },
+  {
+   "fr": "Bur Dubaï",
+   "ar": "بر دبي"
+  },
+  {
+   "fr": "Jumeirah",
+   "ar": "جميرا"
+  },
+  {
+   "fr": "Al Barsha",
+   "ar": "البرشاء"
+  },
+  {
+   "fr": "Dubai Marina",
+   "ar": "دبي مارينا"
+  },
+  {
+   "fr": "Business Bay",
+   "ar": "الخليج التجاري"
+  },
+  {
+   "fr": "Al Quoz",
+   "ar": "القوز"
+  },
+  {
+   "fr": "Mirdif",
+   "ar": "مردف"
+  },
+  {
+   "fr": "Al Mushrif",
+   "ar": "المشرف"
+  },
+  {
+   "fr": "Khalifa City",
+   "ar": "مدينة خليفة"
+  },
+  {
+   "fr": "Al Reem",
+   "ar": "الريم"
+  },
+  {
+   "fr": "Musaffah",
+   "ar": "مصفح"
+  },
+  {
+   "fr": "Al Bateen",
+   "ar": "البطين"
+  },
+  {
+   "fr": "Al Majaz",
+   "ar": "المجاز"
+  },
+  {
+   "fr": "Al Nahda",
+   "ar": "النهدة"
+  },
+  {
+   "fr": "Al Qasimia",
+   "ar": "القاسمية"
+  },
+  {
+   "fr": "Muwaileh",
+   "ar": "مويلح"
+  },
+  {
+   "fr": "Al Khan",
+   "ar": "الخان"
+  },
+  {
+   "fr": "Al Nuaimiya",
+   "ar": "النعيمية"
+  },
+  {
+   "fr": "Al Rashidiya",
+   "ar": "الراشدية"
+  },
+  {
+   "fr": "Al Jurf",
+   "ar": "الجرف"
+  },
+  {
+   "fr": "Al Rawda",
+   "ar": "الروضة"
+  },
+  {
+   "fr": "Al Dhait",
+   "ar": "الظيت"
+  },
+  {
+   "fr": "Khuzam",
+   "ar": "خزام"
+  },
+  {
+   "fr": "Dibba",
+   "ar": "دبا"
+  },
+  {
+   "fr": "Al Faseel",
+   "ar": "الفصيل"
+  },
+  {
+   "fr": "Mirbah",
+   "ar": "مربح"
+  },
+  {
+   "fr": "Al Jimi",
+   "ar": "الجيمي"
+  },
+  {
+   "fr": "Al Muwaiji",
+   "ar": "المويجعي"
+  },
+  {
+   "fr": "Al Hili",
+   "ar": "الهيلي"
+  },
+  {
+   "fr": "Al Towayya",
+   "ar": "الطوية"
+  },
+  {
+   "fr": "Zakher",
+   "ar": "زاخر"
+  },
+  {
+   "fr": "West Bay",
+   "ar": "الخليج الغربي"
+  },
+  {
+   "fr": "Al Sadd",
+   "ar": "السد"
+  },
+  {
+   "fr": "Msheireb",
+   "ar": "مشيرب"
+  },
+  {
+   "fr": "Al Dafna",
+   "ar": "الدفنة"
+  },
+  {
+   "fr": "The Pearl",
+   "ar": "اللؤلؤة"
+  },
+  {
+   "fr": "Al Waab",
+   "ar": "الوعب"
+  },
+  {
+   "fr": "Bin Mahmoud",
+   "ar": "بن محمود"
+  },
+  {
+   "fr": "Najma",
+   "ar": "نجمة"
+  },
+  {
+   "fr": "Muaither",
+   "ar": "معيذر"
+  },
+  {
+   "fr": "Al Gharafa",
+   "ar": "الغرافة"
+  },
+  {
+   "fr": "Education City",
+   "ar": "المدينة التعليمية"
+  },
+  {
+   "fr": "Abu Hamour",
+   "ar": "أبو هامور"
+  },
+  {
+   "fr": "Ain Khaled",
+   "ar": "عين خالد"
+  },
+  {
+   "fr": "Al Wukair",
+   "ar": "الوكير"
+  },
+  {
+   "fr": "Mesaieed",
+   "ar": "مسيعيد"
+  },
+  {
+   "fr": "Barwa City",
+   "ar": "مدينة بروة"
+  },
+  {
+   "fr": "Al Thakhira",
+   "ar": "الذخيرة"
+  },
+  {
+   "fr": "Simaisma",
+   "ar": "سميسمة"
+  },
+  {
+   "fr": "Umm Salal Mohammed",
+   "ar": "أم صلال محمد"
+  },
+  {
+   "fr": "Umm Salal Ali",
+   "ar": "أم صلال علي"
+  },
+  {
+   "fr": "Al Kharaitiyat",
+   "ar": "الخريطيات"
+  },
+  {
+   "fr": "Mezzeh",
+   "ar": "المزة"
+  },
+  {
+   "fr": "Abou Roummaneh",
+   "ar": "أبو رمانة"
+  },
+  {
+   "fr": "Al Malki",
+   "ar": "المالكي"
+  },
+  {
+   "fr": "Bab Touma",
+   "ar": "باب توما"
+  },
+  {
+   "fr": "Kafr Sousseh",
+   "ar": "كفرسوسة"
+  },
+  {
+   "fr": "Al Midan",
+   "ar": "الميدان"
+  },
+  {
+   "fr": "Rukn al-Din",
+   "ar": "ركن الدين"
+  },
+  {
+   "fr": "Jaramana",
+   "ar": "جرمانا"
+  },
+  {
+   "fr": "Al Jamiliyah",
+   "ar": "الجميلية"
+  },
+  {
+   "fr": "Al Furqan",
+   "ar": "الفرقان"
+  },
+  {
+   "fr": "Al Shahba",
+   "ar": "الشهباء"
+  },
+  {
+   "fr": "Al Hamdaniyah",
+   "ar": "الحمدانية"
+  },
+  {
+   "fr": "Bab al-Faraj",
+   "ar": "باب الفرج"
+  },
+  {
+   "fr": "Al Hamidiyah",
+   "ar": "الحميدية"
+  },
+  {
+   "fr": "Al Inshaat",
+   "ar": "الإنشاءات"
+  },
+  {
+   "fr": "Al Waer",
+   "ar": "الوعر"
+  },
+  {
+   "fr": "Bab Amr",
+   "ar": "بابا عمرو"
+  },
+  {
+   "fr": "Al Ziraa",
+   "ar": "الزراعة"
+  },
+  {
+   "fr": "Al Tabiyat",
+   "ar": "الطابيات"
+  },
+  {
+   "fr": "Cheikh Daher",
+   "ar": "الشيخ ضاهر"
+  },
+  {
+   "fr": "Raml al-Janoubi",
+   "ar": "الرمل الجنوبي"
+  },
+  {
+   "fr": "Al Hader",
+   "ar": "الحاضر"
+  },
+  {
+   "fr": "Al Murabit",
+   "ar": "المرابط"
+  },
+  {
+   "fr": "Al Sabouniyah",
+   "ar": "الصابونية"
+  },
+  {
+   "fr": "Bab Qibli",
+   "ar": "باب قبلي"
+  },
+  {
+   "fr": "Banias",
+   "ar": "بانياس"
+  }
+ ],
+ "more": [
+  {
+   "fr": "janvier",
+   "en": "January",
+   "ar": "جانفي"
+  },
+  {
+   "fr": "février",
+   "en": "February",
+   "ar": "فيفري"
+  },
+  {
+   "fr": "mars",
+   "en": "March",
+   "ar": "مارس"
+  },
+  {
+   "fr": "avril",
+   "en": "April",
+   "ar": "أفريل"
+  },
+  {
+   "fr": "mai",
+   "en": "May",
+   "ar": "ماي"
+  },
+  {
+   "fr": "juin",
+   "en": "June",
+   "ar": "جوان"
+  },
+  {
+   "fr": "juillet",
+   "en": "July",
+   "ar": "جويلية"
+  },
+  {
+   "fr": "août",
+   "en": "August",
+   "ar": "أوت"
+  },
+  {
+   "fr": "septembre",
+   "en": "September",
+   "ar": "سبتمبر"
+  },
+  {
+   "fr": "octobre",
+   "en": "October",
+   "ar": "أكتوبر"
+  },
+  {
+   "fr": "novembre",
+   "en": "November",
+   "ar": "نوفمبر"
+  },
+  {
+   "fr": "décembre",
+   "en": "December",
+   "ar": "ديسمبر"
+  },
+  {
+   "fr": "Renvoyer le code dans",
+   "en": "Resend code in",
+   "ar": "إعادة إرسال الرمز بعد"
+  },
+  {
+   "fr": "Effacer la recherche",
+   "en": "Clear search",
+   "ar": "مسح البحث"
+  },
+  {
+   "fr": "Masquer la barre de recherche",
+   "en": "Hide search bar",
+   "ar": "إخفاء شريط البحث"
+  },
+  {
+   "fr": "Afficher la recherche et les filtres",
+   "en": "Show search and filters",
+   "ar": "إظهار البحث والتصفية"
+  },
+  {
+   "fr": "Aujourd’hui",
+   "en": "Today",
+   "ar": "اليوم"
+  },
+  {
+   "fr": "Appliquer",
+   "en": "Apply",
+   "ar": "تطبيق"
+  },
+  {
+   "fr": "Prénom​",
+   "en": "First name",
+   "ar": "First name"
+  },
+  {
+   "fr": "Nom​",
+   "en": "Last name",
+   "ar": "Last name"
+  },
+  {
+   "fr": "Entrez votre prénom​",
+   "en": "Enter your first name",
+   "ar": "Enter your first name"
+  },
+  {
+   "fr": "Entrez votre nom​",
+   "en": "Enter your last name",
+   "ar": "Enter your last name"
+  },
+  {
+   "fr": "Les deux écritures sont obligatoires : votre nom s’affiche en arabe quand le site est en arabe, en lettres latines sinon.",
+   "en": "Both spellings are required: your name appears in Arabic when the site is in Arabic, and in Latin letters otherwise.",
+   "ar": "الكتابتان إجباريتان: يظهر اسمك بالعربية عندما يكون الموقع بالعربية، وبالأحرف اللاتينية في غير ذلك."
+  },
+  {
+   "fr": "Saisissez votre prénom et votre nom en arabe.",
+   "en": "Enter your first and last name in Arabic.",
+   "ar": "أدخل اسمك ولقبك بالعربية."
+  },
+  {
+   "fr": "Prénom et nom en arabe : lettres arabes uniquement.",
+   "en": "First and last name in Arabic: Arabic letters only.",
+   "ar": "الاسم واللقب بالعربية: أحرف عربية فقط."
+  },
+  {
+   "fr": "Ville…",
+   "en": "City…",
+   "ar": "المدينة…"
+  },
+  {
+   "fr": "+ Photo",
+   "en": "+ Photo",
+   "ar": "+ صورة"
+  },
+  {
+   "fr": "Confirmation",
+   "en": "Confirmation",
+   "ar": "تأكيد"
+  },
+  {
+   "fr": "Ce champ est obligatoire.",
+   "en": "This field is required.",
+   "ar": "هذا الحقل إجباري."
+  },
+  {
+   "fr": "Utilisez seulement des lettres.",
+   "en": "Use letters only.",
+   "ar": "استخدم الأحرف فقط."
+  },
+  {
+   "fr": "Le code contient 4 chiffres.",
+   "en": "The code has 4 digits.",
+   "ar": "يتكوّن الرمز من 4 أرقام."
+  },
+  {
+   "fr": "Merci de cocher cette case pour continuer.",
+   "en": "Please tick this box to continue.",
+   "ar": "يرجى تحديد هذه الخانة للمتابعة."
+  },
+  {
+   "fr": "Photo précédente",
+   "en": "Previous photo",
+   "ar": "الصورة السابقة"
+  },
+  {
+   "fr": "Photo suivante",
+   "en": "Next photo",
+   "ar": "الصورة التالية"
+  },
+  {
+   "fr": "Photo",
+   "en": "Photo",
+   "ar": "صورة"
+  },
+  {
+   "fr": "Français (maquette)",
+   "en": "Français (mockup)",
+   "ar": "Français (نموذج)"
+  },
+  {
+   "fr": "English (maquette)",
+   "en": "English (mockup)",
+   "ar": "English (نموذج)"
+  },
+  {
+   "fr": "العربية (maquette)",
+   "en": "العربية (mockup)",
+   "ar": "العربية (نموذج)"
+  },
+  {
+   "fr": "Français",
+   "en": "Français",
+   "ar": "Français"
+  },
+  {
+   "fr": "English",
+   "en": "English",
+   "ar": "English"
+  },
+  {
+   "fr": "العربية",
+   "en": "العربية",
+   "ar": "العربية"
+  },
+  {
+   "fr": "Choisir le pays",
+   "en": "Choose a country",
+   "ar": "اختر البلد"
+  },
+  {
+   "fr": "Je suis artisan, je m’inscris",
+   "en": "I’m a tradesperson, sign me up",
+   "ar": "أنا حرفي، أريد التسجيل"
+  },
+  {
+   "fr": "Le champ arabe doit être écrit en lettres arabes.",
+   "en": "The Arabic field must be written in Arabic script.",
+   "ar": "يجب كتابة الحقل العربي بحروف عربية."
+  },
+  {
+   "fr": "Le texte arabe s’affiche quand le site est en arabe. Laissé vide, le texte français s’affiche.",
+   "en": "The Arabic text is shown when the site is in Arabic. If left empty, the French text is shown.",
+   "ar": "يظهر النص العربي عندما يكون الموقع بالعربية. إذا تُرك فارغًا، يظهر النص الفرنسي."
+  },
+  {
+   "fr": "Savoir-faire en arabe",
+   "en": "Skill in Arabic",
+   "ar": "المهارة بالعربية"
+  },
+  {
+   "fr": "Cette présentation s’affiche quand le site est en arabe.",
+   "en": "This introduction is shown when the site is in Arabic.",
+   "ar": "تظهر هذه النبذة عندما يكون الموقع بالعربية."
+  },
+  {
+   "fr": "(obligatoire)",
+   "en": "(required)",
+   "ar": "(إجباري)"
+  },
+  {
+   "fr": "(obligatoire)​",
+   "en": "(required)",
+   "ar": "(required)"
+  },
+  {
+   "fr": "Saisissez aussi votre présentation en arabe.",
+   "en": "Also enter your introduction in Arabic.",
+   "ar": "اكتب نبذتك بالعربية أيضًا."
+  },
+  {
+   "fr": "Présentez-vous en quelques lignes​",
+   "en": "Introduce yourself in a few lines",
+   "ar": "Introduce yourself in a few lines"
+  },
+  {
+   "fr": "Votre métier, vos années d’expérience, les zones où vous intervenez…​",
+   "en": "Your trade, your years of experience, the areas where you work…",
+   "ar": "Your trade, your years of experience, the areas where you work…"
+  },
+  {
+   "fr": "Écrivez ce que vous savez faire​",
+   "en": "Write what you can do",
+   "ar": "Write what you can do"
+  },
+  {
+   "fr": "Nom de la société​",
+   "en": "Company name",
+   "ar": "Company name"
+  },
+  {
+   "fr": "Nom du dossier​",
+   "en": "Folder name",
+   "ar": "Folder name"
+  }
+ ],
+ "demo": [
+  {
+   "fr": "Entreprise Al Amal",
+   "en": "Al Amal Company",
+   "ar": "مؤسسة الأمل"
+  },
+  {
+   "fr": "Société Sud Travaux",
+   "en": "Sud Travaux Company",
+   "ar": "شركة أشغال الجنوب"
+  },
+  {
+   "fr": "Groupe Batipro",
+   "en": "Batipro Group",
+   "ar": "مجمع باتيبرو"
+  },
+  {
+   "fr": "Atelier Ben Youssef",
+   "en": "Ben Youssef Workshop",
+   "ar": "ورشة بن يوسف"
+  },
+  {
+   "fr": "Maison Carthage Services",
+   "en": "Carthage Services",
+   "ar": "دار قرطاج للخدمات"
+  },
+  {
+   "fr": "Établissements Mansour",
+   "en": "Mansour Establishments",
+   "ar": "مؤسسات منصور"
+  },
+  {
+   "fr": "Plombier depuis 15 ans, je répare les fuites, installe salles de bain et chauffe-eau. Intervention rapide dans tout le gouvernorat de Gabès.",
+   "en": "Plumber for 15 years: I fix leaks and install bathrooms and water heaters. Fast service across the whole Gabes governorate.",
+   "ar": "سبّاك منذ 15 سنة، أصلح التسرّبات وأركّب الحمّامات وسخّانات الماء. تدخّل سريع في كامل ولاية قابس."
+  },
+  {
+   "fr": "Installation et mise aux normes électriques pour villas et appartements. Dépannage urgent.",
+   "en": "Electrical installation and compliance work for villas and apartments. Urgent repairs.",
+   "ar": "تركيب وتطابق مع معايير الكهرباء للفيلات والشقق. إصلاح عاجل للأعطال."
+  },
+  {
+   "fr": "Maçon et carreleur, 25 ans de chantiers : extensions, rénovations, façades.",
+   "en": "Mason and tiler with 25 years on site: extensions, renovations, façades.",
+   "ar": "بنّاء ومبلّط بخبرة 25 سنة في الورشات: توسعات، ترميمات، واجهات."
+  },
+  {
+   "fr": "Pâtisserie maison et traiteur pour mariages, fêtes et anniversaires. Commande 3 jours à l’avance.",
+   "en": "Homemade pastries and catering for weddings, parties and birthdays. Order 3 days ahead.",
+   "ar": "حلويات منزلية وتموين للأعراس والحفلات وأعياد الميلاد. الطلب قبل 3 أيام."
+  },
+  {
+   "fr": "Menuiserie bois sur mesure : portes, cuisines, placards.",
+   "en": "Made-to-measure woodwork: doors, kitchens, wardrobes.",
+   "ar": "نجارة خشب حسب الطلب: أبواب، مطابخ، خزائن."
+  },
+  {
+   "fr": "Création et entretien de jardins, taille de haies et arrosage automatique.",
+   "en": "Garden design and upkeep, hedge trimming and automatic watering.",
+   "ar": "تهيئة الحدائق وصيانتها، تقليم الأسيجة والسقي الآلي."
+  },
+  {
+   "fr": "Plomberie et sanitaire à La Marsa et au Grand Tunis : installation, réparation, recherche de fuites.",
+   "en": "Plumbing and sanitary work in La Marsa and Greater Tunis: installation, repairs, leak detection.",
+   "ar": "سباكة وتجهيزات صحية بالمرسى وتونس الكبرى: تركيب، إصلاح، كشف التسرّبات."
+  },
+  {
+   "fr": "Peinture intérieure et extérieure, enduits décoratifs et ravalement de façade.",
+   "en": "Interior and exterior painting, decorative plaster and façade renovation.",
+   "ar": "دهن داخلي وخارجي، طلاء ديكوري وتجديد الواجهات."
+  },
+  {
+   "fr": "Plombier sanitaire qualifié au Caire : dépannage urgent, tuyauterie, chauffe-eau et installation salle de bain.",
+   "en": "Qualified plumber in Cairo: urgent repairs, piping, water heaters and bathroom installation.",
+   "ar": "سبّاك مؤهَّل بالقاهرة: إصلاح عاجل، أنابيب، سخّانات الماء وتركيب الحمّامات."
+  },
+  {
+   "fr": "Électricien professionnel à Alexandrie : tableaux électriques, éclairage LED moderne et climatisation.",
+   "en": "Professional electrician in Alexandria: electrical panels, modern LED lighting and air conditioning.",
+   "ar": "كهربائي محترف بالإسكندرية: لوحات كهربائية، إضاءة LED حديثة وتكييف."
+  },
+  {
+   "fr": "Spécialiste climatisation centrale et split à Riyad : installation, recharge fréon et maintenance rapide.",
+   "en": "Central and split air-conditioning specialist in Riyadh: installation, refrigerant refills and quick maintenance.",
+   "ar": "مختص في التكييف المركزي والسبليت بالرياض: تركيب، تعبئة الفريون وصيانة سريعة."
+  },
+  {
+   "fr": "Menuiserie bois et cuisines sur mesure à Djeddah : portes sculptées, placards et agencement de villas.",
+   "en": "Custom woodwork and kitchens in Jeddah: carved doors, wardrobes and villa fit-outs.",
+   "ar": "نجارة خشب ومطابخ حسب الطلب بجدة: أبواب منحوتة، خزائن وتجهيز الفيلات."
+  },
+  {
+   "fr": "Peintre décorateur à Dubaï : peintures intérieures modernes, stuc, stucco vénitien et façades extérieures.",
+   "en": "Decorative painter in Dubai: modern interior paintwork, stucco, Venetian plaster and exterior façades.",
+   "ar": "نقّاش ديكور بدبي: دهانات داخلية عصرية، جبس وستوكو فينيسي وواجهات خارجية."
+  },
+  {
+   "fr": "Installations électriques et domotique pour résidences et commerces à Abou Dabi.",
+   "en": "Electrical installations and home automation for homes and businesses in Abu Dhabi.",
+   "ar": "تركيبات كهربائية وأنظمة المنزل الذكي للمساكن والمحلات التجارية بأبوظبي."
+  },
+  {
+   "fr": "Plombier sanitaire à Doha : réparation urgente fuite d'eau, pompes et robinetterie de luxe.",
+   "en": "Plumber in Doha: urgent water-leak repairs, pumps and premium taps and fittings.",
+   "ar": "سبّاك بالدوحة: إصلاح عاجل لتسرّب المياه، مضخات وحنفيات فاخرة."
+  },
+  {
+   "fr": "Maître carreleur à Damas : mosaïque traditionnelle, faïence, marbre et carrelage grand format.",
+   "en": "Master tiler in Damascus: traditional mosaic, wall tiles, marble and large-format tiling.",
+   "ar": "معلّم تبليط بدمشق: فسيفساء تقليدية، سيراميك، رخام وبلاط كبير الحجم."
+  },
+  {
+   "fr": "Plomberie sanitaire, recherche de fuite et pose chauffe-eau à La Marsa et Gammarth. Intervention d'urgence soignée.",
+   "en": "Plumbing, leak detection and water-heater fitting in La Marsa and Gammarth. Careful emergency service.",
+   "ar": "سباكة وتجهيزات صحية، كشف التسرّب وتركيب سخّان الماء بالمرسى وقمرت. تدخّل عاجل بإتقان."
+  },
+  {
+   "fr": "Électricien qualifié pour villas et résidences : installation générale, tableaux électriques et mise aux normes.",
+   "en": "Qualified electrician for villas and residences: general installation, electrical panels and compliance work.",
+   "ar": "كهربائي مؤهَّل للفيلات والمساكن: تركيب عام، لوحات كهربائية وتطابق مع المعايير."
+  },
+  {
+   "fr": "Peinture décorative intérieure et extérieure, stuc, papier peint et rénovation complète d'appartements.",
+   "en": "Decorative interior and exterior painting, stucco, wallpaper and full apartment renovation.",
+   "ar": "دهن ديكوري داخلي وخارجي، جبس، ورق جدران وترميم كامل للشقق."
+  },
+  {
+   "fr": "Menuiserie bois massif et agencement sur mesure : portes, cuisines, placards et dressings haut de gamme.",
+   "en": "Solid-wood joinery and bespoke fit-outs: doors, kitchens, wardrobes and high-end dressing rooms.",
+   "ar": "نجارة الخشب الصلب والتجهيز حسب الطلب: أبواب، مطابخ، خزائن وغرف ملابس راقية."
+  },
+  {
+   "fr": "Installation, recharge gaz fréon et réparation tous types de climatiseurs split et gainables sur le Grand Tunis.",
+   "en": "Installation, refrigerant refills and repair of all types of split and ducted air conditioners in Greater Tunis.",
+   "ar": "تركيب، تعبئة غاز الفريون وإصلاح جميع أنواع المكيّفات (سبليت ومخفية) بتونس الكبرى."
+  },
+  {
+   "fr": "Maçonnerie gros œuvre et second œuvre : fondations, surélévation, clôtures et chapes béton.",
+   "en": "Structural and finishing masonry: foundations, extra storeys, fencing and concrete screeds.",
+   "ar": "أشغال بناء الهيكل والتشطيب: أساسات، طوابق إضافية، أسوار وأرضيات إسمنتية."
+  },
+  {
+   "fr": "Pâtisserie artisanale et gâteaux sur commande pour mariages, réceptions et fêtes à Bizerte.",
+   "en": "Artisan pastries and made-to-order cakes for weddings, receptions and parties in Bizerte.",
+   "ar": "حلويات تقليدية وكعك حسب الطلب للأعراس والحفلات والمناسبات ببنزرت."
+  },
+  {
+   "fr": "Pose de carrelage grand format, faïence murale et marbre pour villas et commerces au Sahel.",
+   "en": "Large-format tiling, wall tiles and marble for villas and shops in the Sahel.",
+   "ar": "تبليط بالبلاط كبير الحجم، سيراميك جداري ورخام للفيلات والمحلات بالساحل."
+  },
+  {
+   "fr": "Entretien de jardins de villas, pose de gazon en rouleau, taille de palmiers et systèmes d'arrosage automatique.",
+   "en": "Villa garden upkeep, turf laying, palm-tree pruning and automatic irrigation systems.",
+   "ar": "صيانة حدائق الفيلات، تركيب العشب الجاهز، تقليم النخيل وأنظمة السقي الآلي."
+  },
+  {
+   "fr": "Dépannage plomberie d'urgence, débouchage canalisation, installation chauffe-eau solaire et rénovation sanitaire à Sfax.",
+   "en": "Emergency plumbing repairs, drain unblocking, solar water-heater installation and bathroom renovation in Sfax.",
+   "ar": "إصلاح سباكة عاجل، فتح المجاري، تركيب سخّان شمسي وتجديد التجهيزات الصحية بصفاقس."
+  },
+  {
+   "fr": "Installation électrique complète pour maisons neuves, interphonie et éclairage de jardin à Monastir et Skanes.",
+   "en": "Complete electrical installation for new homes, intercoms and garden lighting in Monastir and Skanes.",
+   "ar": "تركيب كهربائي كامل للمنازل الجديدة، الهاتف الداخلي وإنارة الحدائق بالمنستير والاسكانس."
+  },
+  {
+   "fr": "Ferronnerie d'art et soudure métallique : portes blindées, fenêtres forgées, rampes et hangars à Kairouan.",
+   "en": "Wrought-iron work and metal welding: security doors, forged windows, railings and sheds in Kairouan.",
+   "ar": "حدادة فنية ولحام معادن: أبواب مصفّحة، نوافذ حديد مشغول، درابزين وحظائر بالقيروان."
+  },
+  {
+   "fr": "Menuiserie aluminium et PVC : fenêtres double vitrage, volets roulants motorisés et vérandas dans tout le Cap Bon.",
+   "en": "Aluminium and PVC joinery: double-glazed windows, motorised roller shutters and verandas across Cap Bon.",
+   "ar": "نجارة ألمنيوم وPVC: نوافذ بزجاج مزدوج، ستائر دوّارة آلية وشرفات مغلقة بكامل الوطن القبلي."
+  },
+  {
+   "fr": "Peintre artisan à Djerba : chaux traditionnelle djerbienne, rénovation de menzels et peintures modernes extérieures.",
+   "en": "Craftsman painter in Djerba: traditional Djerbian lime wash, menzel renovation and modern exterior paints.",
+   "ar": "نقّاش حرفي بجربة: الجير التقليدي الجربي، ترميم المنازل التقليدية (المنزل) ودهانات خارجية عصرية."
+  },
+  {
+   "fr": "Mécanicien auto à domicile : diagnostic valise, remplacement plaquettes, vidange et dépannage sur route à Béja.",
+   "en": "Mobile car mechanic: diagnostic scan, brake-pad replacement, oil change and roadside repairs in Beja.",
+   "ar": "ميكانيكي سيارات متنقّل: تشخيص إلكتروني، تغيير فرامل، تفريغ الزيت وإصلاح على الطريق بباجة."
+  },
+  {
+   "fr": "Plombier chauffagiste expérimenté à Bizerte : dépannage fuite, radiateurs, chaudières murales et conduites d'eau.",
+   "en": "Experienced plumber and heating engineer in Bizerte: leak repairs, radiators, wall-mounted boilers and water pipes.",
+   "ar": "سبّاك وفنّي تدفئة ذو خبرة ببنزرت: إصلاح التسرّبات، مشعّات، مراجل جدارية وقنوات المياه."
+  },
+  {
+   "fr": "Couture traditionnelle et moderne à Mahdia : broderie au fil d'or, caftans, robes de mariée et retouches.",
+   "en": "Traditional and modern tailoring in Mahdia: gold-thread embroidery, kaftans, wedding dresses and alterations.",
+   "ar": "خياطة تقليدية وعصرية بالمهدية: تطريز بخيط الذهب، قفاطين، فساتين أعراس وتعديلات."
+  },
+  {
+   "fr": "Installation et maintenance de climatisation et chambres froides commerciales pour professionnels et particuliers à Sfax.",
+   "en": "Installation and maintenance of air conditioning and commercial cold rooms for businesses and individuals in Sfax.",
+   "ar": "تركيب وصيانة التكييف والغرف الباردة التجارية للمهنيين والأفراد بصفاقس."
+  },
+  {
+   "fr": "Électricien à Gabès : installation domestique neuve, raccordement panneaux solaires et sécurité électrique.",
+   "en": "Electrician in Gabes: new home wiring, solar-panel connection and electrical safety.",
+   "ar": "كهربائي بقابس: تركيب كهربائي منزلي جديد، ربط الألواح الشمسية وسلامة التمديدات الكهربائية."
+  },
+  {
+   "fr": "Traiteur gastronomique tunisien : couscous d'antan, tajines, salés de fête et buffets complets pour cérémonies.",
+   "en": "Tunisian gourmet catering: traditional couscous, tajines, savoury party bites and full buffets for ceremonies.",
+   "ar": "مموّن حفلات بالأكلات التونسية الراقية: كسكسي على الطريقة القديمة، طواجن، مملّحات الأفراح وبوفيهات كاملة للمناسبات."
+  },
+  {
+   "fr": "Maçon traditionnel spécialiste de la pierre de taille à Zaghouan : voûtes, arcades et bâtisses en pierre naturelle.",
+   "en": "Traditional mason specialising in dressed stone in Zaghouan: vaults, arches and natural-stone buildings.",
+   "ar": "بنّاء تقليدي مختص في الحجر المنحوت بزغوان: أقبية، أقواس وبنايات بالحجر الطبيعي."
+  },
+  {
+   "fr": "Charpente en bois, auvents, pergolas et abris de jardin construits avec des bois traités haute résistance.",
+   "en": "Timber framing, canopies, pergolas and garden sheds built with high-resistance treated wood.",
+   "ar": "هياكل خشبية، مظلّات، برغولات ومآوي للحدائق من خشب معالج عالي المقاومة."
+  },
+  {
+   "fr": "Dépannage plomberie express à Mégrine et Radès : fuite d'eau, sanibroyeur, robinet et débouchage évier.",
+   "en": "Express plumbing repairs in Megrine and Rades: water leaks, macerators, taps and sink unblocking.",
+   "ar": "إصلاح سباكة سريع بمقرين ورادس: تسرّب المياه، طاحونة المراحيض، حنفيات وفتح أحواض الغسيل."
+  },
+  {
+   "fr": "Peinture intérieure et façade au Kef : préparation des murs, enduit lissé et peintures anti-humidité durables.",
+   "en": "Interior and façade painting in El Kef: wall preparation, smooth plaster and durable damp-proof paints.",
+   "ar": "دهن داخلي وواجهات بالكاف: تهيئة الجدران، طلاء أملس ودهانات مقاومة للرطوبة ومتينة."
+  },
+  {
+   "fr": "Électricien à Sousse et Kantaoui : dépannage urgent, installation domotique, caméras IP et alarme sans fil.",
+   "en": "Electrician in Sousse and Kantaoui: urgent repairs, home automation, IP cameras and wireless alarms.",
+   "ar": "كهربائي بسوسة والقنطاوي: إصلاح عاجل، تركيب المنزل الذكي، كاميرات IP وإنذار لاسلكي."
+  },
+  {
+   "fr": "Paysagiste et entretien de parcs et jardins privés sur La Marsa, Gammarth et Carthage. Devis gratuit.",
+   "en": "Landscaper maintaining parks and private gardens in La Marsa, Gammarth and Carthage. Free quote.",
+   "ar": "مهندس مناظر طبيعية وصيانة الحدائق الخاصة بالمرسى وقمرت وقرطاج. عرض سعر مجاني."
+  },
+  {
+   "fr": "Atelier de menuiserie bois à Monastir : fabrication sur commande de chambres à coucher, salons et boiseries.",
+   "en": "Woodworking shop in Monastir: made-to-order bedrooms, living rooms and panelling.",
+   "ar": "ورشة نجارة بالمنستير: صنع غرف النوم وقاعات الجلوس والتلبيس الخشبي حسب الطلب."
+  },
+  {
+   "fr": "Carreleur mosaïste à Djerba : dallage terrasse, contour piscine, faïence hammam et salles de bain artisanales.",
+   "en": "Mosaic tiler in Djerba: terrace paving, pool surrounds, hammam tiles and handcrafted bathrooms.",
+   "ar": "مبلّط وفنان فسيفساء بجربة: تبليط المصطبات، محيط المسابح، سيراميك الحمّام والحمّامات الحرفية."
+  },
+  {
+   "fr": "Fuite d’eau",
+   "en": "Water leak",
+   "ar": "تسرّب مياه"
+  },
+  {
+   "fr": "Chauffe-eau",
+   "en": "Water heater",
+   "ar": "سخّان ماء"
+  },
+  {
+   "fr": "Sanitaire",
+   "en": "Sanitaryware",
+   "ar": "تجهيزات صحية"
+  },
+  {
+   "fr": "Débouchage",
+   "en": "Drain unblocking",
+   "ar": "فتح المجاري"
+  },
+  {
+   "fr": "Robinetterie",
+   "en": "Taps and fittings",
+   "ar": "حنفيات"
+  },
+  {
+   "fr": "Tableau électrique",
+   "en": "Electrical panel",
+   "ar": "لوحة كهربائية"
+  },
+  {
+   "fr": "Installation neuve",
+   "en": "New installation",
+   "ar": "تركيب جديد"
+  },
+  {
+   "fr": "Dépannage",
+   "en": "Repairs",
+   "ar": "إصلاح الأعطال"
+  },
+  {
+   "fr": "Éclairage",
+   "en": "Lighting",
+   "ar": "إنارة"
+  },
+  {
+   "fr": "Climatisation",
+   "en": "Air conditioning",
+   "ar": "تكييف"
+  },
+  {
+   "fr": "Carrelage",
+   "en": "Tiling",
+   "ar": "تبليط"
+  },
+  {
+   "fr": "Enduit",
+   "en": "Plastering",
+   "ar": "طلاء الجدران"
+  },
+  {
+   "fr": "Dalle béton",
+   "en": "Concrete slab",
+   "ar": "بلاطة إسمنتية"
+  },
+  {
+   "fr": "Extension",
+   "en": "Extension",
+   "ar": "توسعة"
+  },
+  {
+   "fr": "Rénovation",
+   "en": "Renovation",
+   "ar": "ترميم"
+  },
+  {
+   "fr": "Gâteau de mariage",
+   "en": "Wedding cake",
+   "ar": "كعكة الزفاف"
+  },
+  {
+   "fr": "Makroud",
+   "en": "Makroud",
+   "ar": "مقروض"
+  },
+  {
+   "fr": "Pâtisserie orientale",
+   "en": "Oriental pastries",
+   "ar": "حلويات شرقية"
+  },
+  {
+   "fr": "Traiteur",
+   "en": "Catering",
+   "ar": "تموين حفلات"
+  },
+  {
+   "fr": "Anniversaire",
+   "en": "Birthdays",
+   "ar": "أعياد الميلاد"
+  },
+  {
+   "fr": "Porte sur mesure",
+   "en": "Custom door",
+   "ar": "باب حسب الطلب"
+  },
+  {
+   "fr": "Cuisine",
+   "en": "Kitchen",
+   "ar": "مطبخ"
+  },
+  {
+   "fr": "Placard",
+   "en": "Wardrobe",
+   "ar": "خزانة"
+  },
+  {
+   "fr": "Charpente bois",
+   "en": "Timber framing",
+   "ar": "هيكل خشبي"
+  },
+  {
+   "fr": "Parquet",
+   "en": "Parquet flooring",
+   "ar": "باركيه"
+  },
+  {
+   "fr": "Taille de haies",
+   "en": "Hedge trimming",
+   "ar": "تقليم الأسيجة"
+  },
+  {
+   "fr": "Pelouse",
+   "en": "Lawn",
+   "ar": "عشب"
+  },
+  {
+   "fr": "Arrosage automatique",
+   "en": "Automatic watering",
+   "ar": "سقي آلي"
+  },
+  {
+   "fr": "Palmiers",
+   "en": "Palm trees",
+   "ar": "نخيل"
+  },
+  {
+   "fr": "Recherche de fuite",
+   "en": "Leak detection",
+   "ar": "كشف التسرّب"
+  },
+  {
+   "fr": "Peinture intérieure",
+   "en": "Interior painting",
+   "ar": "دهن داخلي"
+  },
+  {
+   "fr": "Enduit décoratif",
+   "en": "Decorative plaster",
+   "ar": "طلاء ديكوري"
+  },
+  {
+   "fr": "Façade",
+   "en": "Façade",
+   "ar": "واجهة"
+  },
+  {
+   "fr": "Papier peint",
+   "en": "Wallpaper",
+   "ar": "ورق جدران"
+  },
+  {
+   "fr": "Éclairage LED",
+   "en": "LED lighting",
+   "ar": "إنارة LED"
+  },
+  {
+   "fr": "Climatisation Split",
+   "en": "Split air conditioning",
+   "ar": "مكيّف سبليت"
+  },
+  {
+   "fr": "Entretien climatiseur",
+   "en": "Air-conditioner servicing",
+   "ar": "صيانة المكيّف"
+  },
+  {
+   "fr": "Gainable",
+   "en": "Ducted systems",
+   "ar": "مكيّف مخفي"
+  },
+  {
+   "fr": "Dépannage urgent",
+   "en": "Urgent repairs",
+   "ar": "إصلاح عاجل"
+  },
+  {
+   "fr": "Bois noble",
+   "en": "Fine hardwood",
+   "ar": "خشب نبيل"
+  },
+  {
+   "fr": "Stucco",
+   "en": "Stucco",
+   "ar": "ستوكو"
+  },
+  {
+   "fr": "Domotique",
+   "en": "Home automation",
+   "ar": "المنزل الذكي"
+  },
+  {
+   "fr": "Mise aux normes",
+   "en": "Compliance work",
+   "ar": "مطابقة المعايير"
+  },
+  {
+   "fr": "Éclairage extérieur",
+   "en": "Outdoor lighting",
+   "ar": "إنارة خارجية"
+  },
+  {
+   "fr": "Pompe à eau",
+   "en": "Water pump",
+   "ar": "مضخة مياه"
+  },
+  {
+   "fr": "Carrelage grand format",
+   "en": "Large-format tiling",
+   "ar": "بلاط كبير الحجم"
+  },
+  {
+   "fr": "Mosaïque",
+   "en": "Mosaic",
+   "ar": "فسيفساء"
+  },
+  {
+   "fr": "Marbre",
+   "en": "Marble",
+   "ar": "رخام"
+  },
+  {
+   "fr": "Dépannage 24/7",
+   "en": "24/7 repairs",
+   "ar": "إصلاح على مدار الساعة"
+  },
+  {
+   "fr": "Cuisine moderne",
+   "en": "Modern kitchen",
+   "ar": "مطبخ عصري"
+  },
+  {
+   "fr": "Placard mural",
+   "en": "Built-in wardrobe",
+   "ar": "خزانة جدارية"
+  },
+  {
+   "fr": "Bois massif",
+   "en": "Solid wood",
+   "ar": "خشب صلب"
+  },
+  {
+   "fr": "Installation climatiseur",
+   "en": "Air-conditioner installation",
+   "ar": "تركيب المكيّفات"
+  },
+  {
+   "fr": "Recharge gaz",
+   "en": "Gas refill",
+   "ar": "تعبئة الغاز"
+  },
+  {
+   "fr": "Nettoyage filtre",
+   "en": "Filter cleaning",
+   "ar": "تنظيف المصفاة"
+  },
+  {
+   "fr": "Béton armé",
+   "en": "Reinforced concrete",
+   "ar": "إسمنت مسلّح"
+  },
+  {
+   "fr": "Extension villa",
+   "en": "Villa extension",
+   "ar": "توسعة فيلا"
+  },
+  {
+   "fr": "Mur de clôture",
+   "en": "Boundary wall",
+   "ar": "سور"
+  },
+  {
+   "fr": "Enduit façade",
+   "en": "Façade plaster",
+   "ar": "طلاء الواجهات"
+  },
+  {
+   "fr": "Gâteaux orientaux",
+   "en": "Oriental cakes",
+   "ar": "حلويات شرقية"
+  },
+  {
+   "fr": "Pâtisserie fine",
+   "en": "Fine pastries",
+   "ar": "حلويات راقية"
+  },
+  {
+   "fr": "Buffet mariage",
+   "en": "Wedding buffet",
+   "ar": "بوفيه الأعراس"
+  },
+  {
+   "fr": "Baklawa",
+   "en": "Baklava",
+   "ar": "بقلاوة"
+  },
+  {
+   "fr": "Carrelage 60x120",
+   "en": "60x120 tiles",
+   "ar": "بلاط 60×120"
+  },
+  {
+   "fr": "Faïence cuisine",
+   "en": "Kitchen wall tiles",
+   "ar": "سيراميك المطبخ"
+  },
+  {
+   "fr": "Pose marbre",
+   "en": "Marble laying",
+   "ar": "تركيب الرخام"
+  },
+  {
+   "fr": "Chape",
+   "en": "Screed",
+   "ar": "أرضية إسمنتية"
+  },
+  {
+   "fr": "Gazon naturel",
+   "en": "Natural turf",
+   "ar": "عشب طبيعي"
+  },
+  {
+   "fr": "Taille oliviers",
+   "en": "Olive-tree pruning",
+   "ar": "تقليم الزيتون"
+  },
+  {
+   "fr": "Arrosage goutte à goutte",
+   "en": "Drip irrigation",
+   "ar": "سقي بالتنقيط"
+  },
+  {
+   "fr": "Aménagement extérieur",
+   "en": "Outdoor landscaping",
+   "ar": "تهيئة الفضاءات الخارجية"
+  },
+  {
+   "fr": "Chauffe-eau solaire",
+   "en": "Solar water heater",
+   "ar": "سخّان شمسي"
+  },
+  {
+   "fr": "Débouchage haute pression",
+   "en": "High-pressure drain unblocking",
+   "ar": "فتح المجاري بالضغط العالي"
+  },
+  {
+   "fr": "Canalisation",
+   "en": "Piping",
+   "ar": "قنوات"
+  },
+  {
+   "fr": "Installation villa",
+   "en": "Villa installation",
+   "ar": "تركيب كهربائي لفيلا"
+  },
+  {
+   "fr": "Interphone",
+   "en": "Intercom",
+   "ar": "هاتف داخلي"
+  },
+  {
+   "fr": "Tableau divisionnaire",
+   "en": "Sub-distribution board",
+   "ar": "لوحة توزيع فرعية"
+  },
+  {
+   "fr": "Éclairage jardin",
+   "en": "Garden lighting",
+   "ar": "إنارة الحديقة"
+  },
+  {
+   "fr": "Portail fer forgé",
+   "en": "Wrought-iron gate",
+   "ar": "باب حديد مشغول"
+  },
+  {
+   "fr": "Grilles de sécurité",
+   "en": "Security grilles",
+   "ar": "شبابيك حماية"
+  },
+  {
+   "fr": "Rampe d'escalier",
+   "en": "Stair railing",
+   "ar": "درابزين الدرج"
+  },
+  {
+   "fr": "Structure métallique",
+   "en": "Steel structure",
+   "ar": "هيكل معدني"
+  },
+  {
+   "fr": "Menuiserie aluminium",
+   "en": "Aluminium joinery",
+   "ar": "نجارة ألمنيوم"
+  },
+  {
+   "fr": "Volets roulants",
+   "en": "Roller shutters",
+   "ar": "ستائر دوّارة"
+  },
+  {
+   "fr": "Moustiquaires",
+   "en": "Insect screens",
+   "ar": "شباك الناموس"
+  },
+  {
+   "fr": "Véranda",
+   "en": "Veranda",
+   "ar": "شرفة مغلقة"
+  },
+  {
+   "fr": "Chaux traditionnelle",
+   "en": "Traditional lime wash",
+   "ar": "الجير التقليدي"
+  },
+  {
+   "fr": "Façade houch",
+   "en": "Houch façade",
+   "ar": "واجهة الحوش"
+  },
+  {
+   "fr": "Peinture étanche",
+   "en": "Waterproof paint",
+   "ar": "دهن مقاوم للماء"
+  },
+  {
+   "fr": "Décoration",
+   "en": "Decoration",
+   "ar": "ديكور"
+  },
+  {
+   "fr": "Diagnostic moteur",
+   "en": "Engine diagnostics",
+   "ar": "تشخيص المحرّك"
+  },
+  {
+   "fr": "Freinage",
+   "en": "Braking",
+   "ar": "الفرامل"
+  },
+  {
+   "fr": "Vidange à domicile",
+   "en": "Home oil change",
+   "ar": "تفريغ الزيت في المنزل"
+  },
+  {
+   "fr": "Dépannage panne",
+   "en": "Breakdown repairs",
+   "ar": "إصلاح الأعطال الطارئة"
+  },
+  {
+   "fr": "Fuite d'eau urgente",
+   "en": "Urgent water leak",
+   "ar": "تسرّب مياه عاجل"
+  },
+  {
+   "fr": "Installation gaz",
+   "en": "Gas installation",
+   "ar": "تركيب الغاز"
+  },
+  {
+   "fr": "Robe traditionnelle",
+   "en": "Traditional dress",
+   "ar": "لباس تقليدي"
+  },
+  {
+   "fr": "Broderie soie",
+   "en": "Silk embroidery",
+   "ar": "تطريز بالحرير"
+  },
+  {
+   "fr": "Retouche urgente",
+   "en": "Urgent alterations",
+   "ar": "تعديل عاجل"
+  },
+  {
+   "fr": "Rideaux",
+   "en": "Curtains",
+   "ar": "ستائر"
+  },
+  {
+   "fr": "Installation split",
+   "en": "Split installation",
+   "ar": "تركيب سبليت"
+  },
+  {
+   "fr": "Chambre froide",
+   "en": "Cold room",
+   "ar": "غرفة باردة"
+  },
+  {
+   "fr": "Entretien régulier",
+   "en": "Regular servicing",
+   "ar": "صيانة دورية"
+  },
+  {
+   "fr": "Régulation",
+   "en": "Control systems",
+   "ar": "أنظمة التحكّم"
+  },
+  {
+   "fr": "Câblage maison",
+   "en": "Home wiring",
+   "ar": "تمديدات المنزل"
+  },
+  {
+   "fr": "Prises et interrupteurs",
+   "en": "Sockets and switches",
+   "ar": "مآخذ ومفاتيح"
+  },
+  {
+   "fr": "Énergie solaire",
+   "en": "Solar energy",
+   "ar": "طاقة شمسية"
+  },
+  {
+   "fr": "Mise à la terre",
+   "en": "Earthing",
+   "ar": "التأريض"
+  },
+  {
+   "fr": "Couscous tunisien",
+   "en": "Tunisian couscous",
+   "ar": "كسكسي تونسي"
+  },
+  {
+   "fr": "Buffet dînatoire",
+   "en": "Buffet dinner",
+   "ar": "بوفيه عشاء"
+  },
+  {
+   "fr": "Salés prestige",
+   "en": "Premium savouries",
+   "ar": "مملّحات فاخرة"
+  },
+  {
+   "fr": "Événements",
+   "en": "Events",
+   "ar": "مناسبات"
+  },
+  {
+   "fr": "Construction pierre",
+   "en": "Stone building",
+   "ar": "بناء بالحجر"
+  },
+  {
+   "fr": "Restauration",
+   "en": "Restoration",
+   "ar": "ترميم المباني القديمة"
+  },
+  {
+   "fr": "Carrelage extérieur",
+   "en": "Outdoor tiling",
+   "ar": "تبليط خارجي"
+  },
+  {
+   "fr": "Pergola jardin",
+   "en": "Garden pergola",
+   "ar": "برغولة حديقة"
+  },
+  {
+   "fr": "Toiture tuiles",
+   "en": "Tiled roofing",
+   "ar": "سقف القرميد"
+  },
+  {
+   "fr": "Isolation bois",
+   "en": "Timber insulation",
+   "ar": "عزل الخشب"
+  },
+  {
+   "fr": "Fuite d'eau",
+   "en": "Water leak",
+   "ar": "تسرّب مياه"
+  },
+  {
+   "fr": "Raccordement",
+   "en": "Connection work",
+   "ar": "توصيلات"
+  },
+  {
+   "fr": "Chauffe-eau électrique",
+   "en": "Electric water heater",
+   "ar": "سخّان ماء كهربائي"
+  },
+  {
+   "fr": "Peinture mate/satinée",
+   "en": "Matt/satin paint",
+   "ar": "دهن مطفأ/ساتان"
+  },
+  {
+   "fr": "Enduit fin",
+   "en": "Fine plaster",
+   "ar": "طلاء ناعم"
+  },
+  {
+   "fr": "Ravalement",
+   "en": "Façade renovation",
+   "ar": "تجديد الواجهات"
+  },
+  {
+   "fr": "Électricité générale",
+   "en": "General electrical work",
+   "ar": "كهرباء عامة"
+  },
+  {
+   "fr": "Caméras surveillance",
+   "en": "Surveillance cameras",
+   "ar": "كاميرات مراقبة"
+  },
+  {
+   "fr": "Alarme",
+   "en": "Alarm",
+   "ar": "إنذار"
+  },
+  {
+   "fr": "Création jardin",
+   "en": "Garden design",
+   "ar": "تهيئة حديقة"
+  },
+  {
+   "fr": "Gazon en rouleau",
+   "en": "Rolled turf",
+   "ar": "عشب جاهز"
+  },
+  {
+   "fr": "Élagage palmiers",
+   "en": "Palm pruning",
+   "ar": "تقليم النخيل"
+  },
+  {
+   "fr": "Système arrosage",
+   "en": "Irrigation system",
+   "ar": "نظام سقي"
+  },
+  {
+   "fr": "Chambre à coucher",
+   "en": "Bedroom",
+   "ar": "غرفة نوم"
+  },
+  {
+   "fr": "Dressing sur mesure",
+   "en": "Custom dressing room",
+   "ar": "غرفة ملابس حسب الطلب"
+  },
+  {
+   "fr": "Meuble salle de bain",
+   "en": "Bathroom furniture",
+   "ar": "أثاث الحمّام"
+  },
+  {
+   "fr": "Portes",
+   "en": "Doors",
+   "ar": "أبواب"
+  },
+  {
+   "fr": "Carrelage piscine",
+   "en": "Pool tiling",
+   "ar": "تبليط المسابح"
+  },
+  {
+   "fr": "Terrasse extérieure",
+   "en": "Outdoor terrace",
+   "ar": "مصطبة خارجية"
+  },
+  {
+   "fr": "Faïence",
+   "en": "Wall tiles",
+   "ar": "سيراميك جداري"
+  },
+  {
+   "fr": "Salle de bain",
+   "en": "Bathroom",
+   "ar": "حمّام"
+  },
+  {
+   "fr": "Tableau",
+   "en": "Panel",
+   "ar": "لوحة"
+  },
+  {
+   "fr": "Dalle",
+   "en": "Slab",
+   "ar": "بلاطة"
+  },
+  {
+   "fr": "Mariage",
+   "en": "Wedding",
+   "ar": "زفاف"
+  },
+  {
+   "fr": "Salle de bain 1",
+   "en": "Bathroom 1",
+   "ar": "حمّام 1"
+  },
+  {
+   "fr": "Chauffe-eau 1",
+   "en": "Water heater 1",
+   "ar": "سخّان ماء 1"
+  },
+  {
+   "fr": "Tuyauterie 1",
+   "en": "Piping 1",
+   "ar": "أنابيب 1"
+  },
+  {
+   "fr": "Tuyauterie",
+   "en": "Piping",
+   "ar": "أنابيب"
+  },
+  {
+   "fr": "Venu le jour même, travail propre.",
+   "en": "Came the same day, clean work.",
+   "ar": "حضر في نفس اليوم، عمل نظيف."
+  },
+  {
+   "fr": "Fuite réglée en une heure, prix correct.",
+   "en": "Leak fixed within an hour, fair price.",
+   "ar": "تم إصلاح التسرّب في ساعة، والسعر معقول."
+  },
+  {
+   "fr": "Sérieux, un peu en retard.",
+   "en": "Reliable, a little late.",
+   "ar": "جدّي، لكن تأخّر قليلًا."
+  },
+  {
+   "fr": "Tableau refait proprement.",
+   "en": "Electrical panel redone neatly.",
+   "ar": "أعاد تركيب اللوحة الكهربائية بإتقان."
+  },
+  {
+   "fr": "Très compétent.",
+   "en": "Very skilled.",
+   "ar": "كفء جدًا."
+  },
+  {
+   "fr": "Excellente finition du carrelage.",
+   "en": "Excellent tiling finish.",
+   "ar": "تشطيب ممتاز للتبليط."
+  },
+  {
+   "fr": "Gâteau magnifique et délicieux.",
+   "en": "Gorgeous and delicious cake.",
+   "ar": "كعكة رائعة ولذيذة."
+  },
+  {
+   "fr": "Parfait pour le mariage.",
+   "en": "Perfect for the wedding.",
+   "ar": "مثالي للزفاف."
+  },
+  {
+   "fr": "Jardin transformé.",
+   "en": "Garden transformed.",
+   "ar": "تحوّلت الحديقة تمامًا."
+  },
+  {
+   "fr": "Rapide et propre.",
+   "en": "Quick and tidy.",
+   "ar": "سريع ونظيف."
+  },
+  {
+   "fr": "Bon travail.",
+   "en": "Good work.",
+   "ar": "عمل جيد."
+  },
+  {
+   "fr": "Finition parfaite.",
+   "en": "Perfect finish.",
+   "ar": "تشطيب مثالي."
+  },
+  {
+   "fr": "Très ponctuel et travail soigné.",
+   "en": "Very punctual and careful work.",
+   "ar": "دقيق جدًا في المواعيد وعمل متقن."
+  },
+  {
+   "fr": "Intervention rapide et prix juste.",
+   "en": "Quick service and a fair price.",
+   "ar": "تدخّل سريع وسعر عادل."
+  },
+  {
+   "fr": "Dépannage en moins de 2h en plein été, parfait.",
+   "en": "Fixed in under 2 hours in the middle of summer, perfect.",
+   "ar": "إصلاح في أقل من ساعتين في عزّ الصيف، ممتاز."
+  },
+  {
+   "fr": "Finitions parfaites pour notre villa.",
+   "en": "Perfect finishing for our villa.",
+   "ar": "تشطيبات مثالية لفيلتنا."
+  },
+  {
+   "fr": "Travail impeccable et délais respectés.",
+   "en": "Impeccable work, deadlines met.",
+   "ar": "عمل لا تشوبه شائبة والآجال محترمة."
+  },
+  {
+   "fr": "Très professionnel et méticuleux.",
+   "en": "Very professional and meticulous.",
+   "ar": "محترف جدًا ودقيق."
+  },
+  {
+   "fr": "Intervention rapide à West Bay.",
+   "en": "Quick callout to West Bay.",
+   "ar": "تدخّل سريع في الخليج الغربي."
+  },
+  {
+   "fr": "Un vrai maître artisan, superbe travail.",
+   "en": "A true master craftsman, superb work.",
+   "ar": "حرفي معلّم حقيقي، عمل رائع."
+  },
+  {
+   "fr": "Très ponctuel et travail très propre à La Marsa.",
+   "en": "Very punctual and very clean work in La Marsa.",
+   "ar": "دقيق جدًا في المواعيد وعمل نظيف جدًا بالمرسى."
+  },
+  {
+   "fr": "Dépannage rapide en soirée.",
+   "en": "Quick evening repair.",
+   "ar": "إصلاح سريع في المساء."
+  },
+  {
+   "fr": "Tableau refait à neuf, très sérieux.",
+   "en": "Panel redone like new, very reliable.",
+   "ar": "لوحة كهربائية جديدة كليًا، جدّي جدًا."
+  },
+  {
+   "fr": "Finition impeccable, salon magnifique.",
+   "en": "Impeccable finish, magnificent living room.",
+   "ar": "تشطيب لا تشوبه شائبة وقاعة جلوس رائعة."
+  },
+  {
+   "fr": "Un grand artisan de confiance.",
+   "en": "A great tradesman you can trust.",
+   "ar": "حرفي كبير يُوثَق به."
+  },
+  {
+   "fr": "Intervention rapide en plein mois de juillet.",
+   "en": "Quick callout in the middle of July.",
+   "ar": "تدخّل سريع في عزّ شهر جويلية."
+  },
+  {
+   "fr": "Travail costaud et conforme aux plans.",
+   "en": "Solid work, true to the plans.",
+   "ar": "عمل متين ومطابق للمخططات."
+  },
+  {
+   "fr": "Délicieux gâteaux pour nos fiançailles.",
+   "en": "Delicious cakes for our engagement.",
+   "ar": "حلويات لذيذة لخطوبتنا."
+  },
+  {
+   "fr": "Alignement parfait des carreaux.",
+   "en": "Perfect tile alignment.",
+   "ar": "استقامة مثالية للبلاط."
+  },
+  {
+   "fr": "Notre villa à Hammamet est méconnaissable, bravo.",
+   "en": "Our villa in Hammamet is unrecognisable, bravo.",
+   "ar": "فيلتنا بالحمامات لم تعد كما كانت، أحسنت."
+  },
+  {
+   "fr": "Très expérimenté, problème réglé en un clin d’œil.",
+   "en": "Very experienced, problem solved in no time.",
+   "ar": "ذو خبرة كبيرة، حلّ المشكلة في لمح البصر."
+  },
+  {
+   "fr": "Ponctuel et tarif très honnête.",
+   "en": "Punctual with a very honest price.",
+   "ar": "دقيق في المواعيد وسعر نزيه جدًا."
+  },
+  {
+   "fr": "Forge artisanale de très grande qualité.",
+   "en": "Very high-quality handcrafted ironwork.",
+   "ar": "حدادة حرفية عالية الجودة."
+  },
+  {
+   "fr": "Aluminium de première qualité et finitions soignées.",
+   "en": "First-class aluminium and careful finishing.",
+   "ar": "ألمنيوم من الدرجة الأولى وتشطيبات متقنة."
+  },
+  {
+   "fr": "Spécialiste des maisons traditionnelles djerbiennes.",
+   "en": "Specialist in traditional Djerbian houses.",
+   "ar": "مختص في المنازل الجربية التقليدية."
+  },
+  {
+   "fr": "Venu dépanner ma voiture sur place, chapeau.",
+   "en": "Came to fix my car on the spot, hats off.",
+   "ar": "جاء لإصلاح سيارتي في عين المكان، تحية له."
+  },
+  {
+   "fr": "Travail rapide et sérieux.",
+   "en": "Fast and serious work.",
+   "ar": "عمل سريع وجدّي."
+  },
+  {
+   "fr": "Costume de mariage traditionnel somptueux.",
+   "en": "Sumptuous traditional wedding outfit.",
+   "ar": "لباس عرس تقليدي فاخر."
+  },
+  {
+   "fr": "Très bon technicien et respect des horaires.",
+   "en": "Very good technician who keeps to the schedule.",
+   "ar": "فنّي ممتاز ويحترم المواعيد."
+  },
+  {
+   "fr": "Jeune artisan dynamique et très compétent.",
+   "en": "Dynamic young tradesman, very skilled.",
+   "ar": "حرفي شاب نشيط وكفء جدًا."
+  },
+  {
+   "fr": "Buffet copieux et raffiné pour 80 personnes.",
+   "en": "Generous, refined buffet for 80 guests.",
+   "ar": "بوفيه وفير وراقٍ لـ80 شخصًا."
+  },
+  {
+   "fr": "Connaît la pierre de Zaghouan comme personne.",
+   "en": "Knows Zaghouan stone like no one else.",
+   "ar": "يعرف حجر زغوان كما لا يعرفه أحد."
+  },
+  {
+   "fr": "Pergola magnifique, bois traité impeccable.",
+   "en": "Beautiful pergola, flawless treated wood.",
+   "ar": "برغولة رائعة وخشب معالج بإتقان."
+  },
+  {
+   "fr": "Intervenu en 30 minutes, un grand merci.",
+   "en": "Arrived within 30 minutes, thank you so much.",
+   "ar": "تدخّل في 30 دقيقة، شكرًا جزيلًا."
+  },
+  {
+   "fr": "Travail rapide et très propre au Kef.",
+   "en": "Fast and very clean work in El Kef.",
+   "ar": "عمل سريع ونظيف جدًا بالكاف."
+  },
+  {
+   "fr": "Installation caméras au top.",
+   "en": "Camera installation was top-notch.",
+   "ar": "تركيب الكاميرات في المستوى الأعلى."
+  },
+  {
+   "fr": "Équipe très professionnelle et ponctuelle.",
+   "en": "Very professional and punctual team.",
+   "ar": "فريق محترف جدًا ودقيق في المواعيد."
+  },
+  {
+   "fr": "Dressing sur mesure livré dans les temps.",
+   "en": "Custom dressing room delivered on time.",
+   "ar": "غرفة ملابس حسب الطلب سُلّمت في الوقت المحدد."
+  },
+  {
+   "fr": "Piscine carrelée avec une précision rare.",
+   "en": "Pool tiled with rare precision.",
+   "ar": "تبليط المسبح بدقة نادرة."
+  }
+ ]
+}

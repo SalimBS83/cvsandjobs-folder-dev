@@ -1,0 +1,436 @@
+/* ---------- Téléphone : indicatif + drapeau, puis numéro (étape 3 artisan) ---------- */
+.pcw{display:flex;align-items:stretch;gap:8px;direction:ltr}
+.pcc{position:relative;flex:none}
+.pcb{display:inline-flex;align-items:center;gap:8px;height:100%;min-height:46px;padding:0 10px 0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.pcb:hover,.pcb[aria-expanded="true"]{border-color:var(--mut)}
+.pcb img,.pcl img{display:block;width:26px;height:18px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px var(--line);flex:none}
+.pcb i{font-style:normal;font-size:11px;color:var(--mut)}
+.pcl{position:absolute;z-index:40;top:calc(100% + 6px);left:0;min-width:270px;max-width:calc(100vw - 48px);max-height:300px;overflow:auto;margin:0;padding:6px;list-style:none;background:var(--surf);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.pcl[hidden]{display:none}
+.pcl:focus{outline:none}
+.pcl li{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 10px;border-radius:8px;cursor:pointer}
+.pcl li .n{flex:1;min-width:0}
+.pcl li b{color:var(--mut);font-weight:600}
+.pcl li.pca{background:var(--cand)}
+.pcl li[aria-selected="true"] .n{font-weight:700}
+.pcl li[aria-selected="true"]::after{content:"✓";font-weight:700;color:var(--ink)}
+.pcw input{flex:1;min-width:0}
+.pcw input:focus{outline:2px solid var(--y);outline-offset:1px}
+
+/* ---------- Fenêtre « code SMS » : petite carte centrée, 4 cases ---------- */
+#v2otp{width:min(340px,calc(100vw - 32px));max-width:none;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:24px 24px 18px;text-align:center}
+#v2otp .otpx{position:absolute;top:10px;inset-inline-end:10px;width:34px;height:34px;font-size:20px}
+#v2otp h2{margin:0 30px 6px;font-size:20px;line-height:1.25}
+#v2otp .otpd{margin:0 0 16px;color:var(--mut);font-size:14px;line-height:1.45}
+#v2otp .otpd b{color:var(--ink);white-space:nowrap}
+#v2otp .otpd .v2-link{font-size:inherit}
+#v2otp .otpb{display:flex;justify-content:center;gap:10px}
+#v2otp .otpi{width:52px;height:60px;padding:0;text-align:center;font:inherit;font-size:26px;font-weight:700;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+#v2otp .otpi:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(242,196,24,.5)}
+#v2otp .otpi.bad{border-color:#c0392b}
+#v2otp .otpe{margin-top:10px;color:#c0392b;font-size:13px;font-weight:600}
+#v2otp .otpe[hidden]{display:none}
+:root[data-theme="dark"] #v2otp .otpe,:root[data-theme="dark"] #v2otp .otpi.bad{color:#ff8f80;border-color:#ff8f80}
+#v2otp .otpr{margin:14px 0 0;color:var(--mut);font-size:13px}
+#v2otp .otpr b{color:var(--ink)}
+#v2otp .otpr .v2-link{font-size:inherit}
+#v2otp .otpdemo{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);color:var(--mut);font-size:12px}
+/* téléphone (vrai écran ≤ 640 px ou aperçu « Mobile ») */
+@media (max-width:640px){
+ #v2otp{width:min(320px,calc(100vw - 32px));padding:20px 16px 14px}
+ #v2otp h2{font-size:18px}
+ #v2otp .otpb{gap:8px}
+ #v2otp .otpi{width:48px;height:56px;font-size:24px}
+}
+#v2otp[data-sz="m"]{width:min(320px,calc(100vw - 32px));padding:20px 16px 14px}
+#v2otp[data-sz="m"] h2{font-size:18px}
+#v2otp[data-sz="m"] .otpb{gap:8px}
+#v2otp[data-sz="m"] .otpi{width:48px;height:56px;font-size:24px}
+/* écran peu haut (téléphone à l'horizontale, clavier ouvert) */
+@media (max-height:480px){
+ #v2otp{padding:12px 16px 10px}
+ #v2otp h2{font-size:16px;margin-bottom:2px}
+ #v2otp .otpd{margin-bottom:8px;font-size:13px}
+ #v2otp .otpi{width:44px;height:44px;font-size:20px}
+ #v2otp .otpr{margin-top:8px}
+ #v2otp .otpdemo{display:none}
+}
+
+/* ---------- Date de naissance : molettes (serrure de valise) ---------- */
+.dobh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0 6px}
+.dobl{font-weight:600;font-size:14px}
+.dobage{font-weight:700;font-size:13px;border-radius:99px;padding:2px 10px;background:var(--b3bg);color:var(--b3)}
+.dobage:empty{display:none}
+.dobage.bad{background:var(--b5bg);color:var(--b5)}
+.dob{position:relative;display:grid;grid-template-columns:1fr 1.9fr 1.3fr;height:132px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden;user-select:none;-webkit-user-select:none}
+.dob:focus-within{border-color:var(--ink)}
+.dobband{position:absolute;left:6px;right:6px;top:44px;height:44px;border-radius:10px;background:var(--surf);box-shadow:0 0 0 1.5px var(--yd) inset,0 1px 3px rgba(0,0,0,.08);pointer-events:none}
+.wh{position:relative;z-index:1;height:132px;padding-block:44px;overflow-x:hidden;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:grab;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.3),#000 34%,#000 66%,rgba(0,0,0,.3));mask-image:linear-gradient(to bottom,rgba(0,0,0,.3),#000 34%,#000 66%,rgba(0,0,0,.3))}
+.wh::-webkit-scrollbar{display:none}
+.wh:active{cursor:grabbing}
+.wh:focus-visible{outline:2px solid var(--y);outline-offset:-3px;border-radius:10px}
+.wi{height:44px;display:flex;align-items:center;justify-content:center;scroll-snap-align:center;font-size:17px;color:var(--mut);cursor:pointer}
+.wi.on{color:var(--ink);font-weight:700;font-size:18px}
+.dob[data-t="0"] .wi.on{color:var(--mut);font-weight:600}
+
+/* ---------- Écran « Bienvenue » : choix du profil ----------
+   Du jaune, mais dosé : pastille crème + icône jaune, bouton jaune clair qui devient plein au survol.
+   La carte survolée avance ; seule la carte Artisan a le badge NEW et le reflet de lumière. */
+.v2-wiz.v2-wel{max-width:none;padding:0;font-size:16px}
+.wl{background:var(--surf);padding:64px 24px 48px;text-align:center}
+.wl-h{margin:0;font-size:40px;line-height:1.15;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.wl-h:focus{outline:none}
+.wl-sub{max-width:46ch;margin:12px auto 0;font-size:17px;line-height:1.5;color:var(--mut)}
+.wl-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1240px;margin:44px auto 0}
+.wl-c{position:relative;z-index:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;padding:32px 18px 20px;background:var(--surf);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,.04);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.wl-c:hover,.wl-c:focus-within{z-index:2;transform:translateY(-8px) scale(1.025);border-color:color-mix(in srgb,var(--y) 60%,var(--line));box-shadow:0 22px 44px rgba(0,0,0,.14)}
+.wl-ic{display:grid;place-items:center;width:80px;height:80px;border-radius:50%;background:color-mix(in srgb,var(--y) 18%,var(--surf));color:var(--ink)}
+.wl-ic .ac{fill:var(--y)}
+.wl-c h2{margin:20px 0 8px;font-size:20px;line-height:1.25;font-weight:700;color:var(--ink)}
+.wl-c p{flex:1;margin:0 0 22px;font-size:15px;line-height:1.55;color:var(--mut)}
+.wl-b{width:100%;min-height:48px;padding:10px 8px;border:1.5px solid color-mix(in srgb,var(--y) 55%,var(--surf));border-radius:12px;background:color-mix(in srgb,var(--y) 20%,var(--surf));color:var(--ink);font:inherit;font-size:14.5px;font-weight:700;line-height:1.25;cursor:pointer;transition:background .2s,border-color .2s}
+.wl-b::after{content:"";position:absolute;inset:0} /* toute la carte est cliquable */
+.wl-c:hover .wl-b,.wl-c:focus-within .wl-b{background:var(--y);border-color:var(--y);color:#111}
+.wl-b:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* nouveauté : badge NEW + reflet de lumière (rien d'autre ne change sur la carte) */
+.wl-tag{position:absolute;top:14px;inset-inline-end:14px;z-index:3;padding:4px 10px;border-radius:99px;background:var(--y);color:#16161a;font-size:11px;font-weight:800;letter-spacing:.08em;box-shadow:0 2px 8px rgba(242,196,24,.5);animation:wl-tag 2.4s ease-in-out infinite}
+.wl-shine{position:absolute;z-index:4;top:-10%;bottom:-10%;left:0;width:36%;pointer-events:none;background:linear-gradient(100deg,transparent 0,rgba(255,255,255,0) 20%,rgba(255,255,255,.85) 50%,rgba(255,255,255,0) 80%,transparent 100%);transform:translateX(-160%) skewX(-18deg);animation:wl-shine 4.5s ease-in-out infinite}
+@keyframes wl-shine{0%{transform:translateX(-160%) skewX(-18deg)}38%,100%{transform:translateX(380%) skewX(-18deg)}}
+@keyframes wl-tag{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+:root[data-theme="dark"] .wl-shine{background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .wl-shine{background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent)}}
+.wl-foot{margin:36px 0 0;color:var(--mut);font-size:15px}
+.wl-later{display:block;margin:6px auto 0;padding:10px 14px;border:0;background:none;color:var(--mut);font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.wl-later:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.wl-c,.wl-b{transition:none}.wl-c:hover,.wl-c:focus-within{transform:none}}
+/* Téléphones / tablettes avec « Réduire les animations » ou l'économiseur de batterie actif (28/11) :
+   le reflet et le badge NEW restaient figés. On garde une version douce : reflet plus lent, badge qui respire à peine. */
+@media (prefers-reduced-motion:reduce){
+ .wl-shine{display:block;animation:wl-shine 7s ease-in-out infinite!important;animation-duration:7s!important}
+ .wl-tag{animation:wl-tag-soft 3.2s ease-in-out infinite!important;animation-duration:3.2s!important}
+}
+@keyframes wl-tag-soft{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@container (max-width:1100px){.wl-g{grid-template-columns:repeat(2,minmax(0,1fr));max-width:700px}.wl-h{font-size:34px}}
+@container (max-width:640px){
+ .wl{padding:36px 16px 32px}
+ .wl-h{font-size:28px}.wl-sub{margin-top:8px;font-size:16px}
+ .wl-g{grid-template-columns:1fr;gap:12px;margin-top:26px}
+ .wl-c{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;padding:16px;text-align:start}
+ .wl-c:hover,.wl-c:focus-within{transform:translateY(-3px) scale(1.01)}
+ .wl-ic{grid-row:1/3;width:56px;height:56px}.wl-ic svg{width:30px;height:30px}
+ .wl-c h2{align-self:end;margin:0;font-size:17px}
+ .wl-c p{align-self:start;margin:0;font-size:14px;line-height:1.45}
+ .wl-b{grid-column:1/-1;margin-top:12px}
+ .wl-new h2{padding-inline-end:56px}.wl-tag{top:12px;inset-inline-end:12px}
+ .wl-foot{margin-top:28px}
+}
+
+/* ---------- Espace artisan : modifier mon profil ----------
+   Règle de style : le jaune (charte) n'est utilisé que pour l'action principale
+   (« Modifier mon profil », « Enregistrer »). Le reste est blanc, gris et bleu. */
+.phw{position:relative;justify-self:start}
+.obar{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surf)}
+.obar>div{flex:1;min-width:0}.obar b{display:block;font-size:15px}.obar small{display:block;color:var(--mut);font-size:13px;line-height:1.4}
+.obi{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--cand);color:var(--ink)}
+.obar.on{border-inline-start:4px solid var(--y)}
+.obar.ok .obi{background:var(--freebg);color:var(--free)}
+.axy,.axq,.axs{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:12px;font:inherit;font-size:15px;font-weight:700;line-height:1.2;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s}
+.axy{border:0;background:var(--y);color:#111}.axy:hover{background:var(--yd)}
+.axq,.axs{border:1.5px solid var(--line);background:var(--surf);color:var(--ink)}
+.axq:hover,.axs:hover{border-color:var(--ink)}
+.axs{min-height:40px;padding:0 14px;font-size:14px}.axs small{color:var(--mut);font-weight:600}
+.axs:disabled,.axy:disabled,.v2-btn:disabled{opacity:.45;cursor:not-allowed}
+.axy:focus-visible,.axq:focus-visible,.axs:focus-visible,.aed:focus-visible,.aed-cam:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.aed{display:inline-flex;align-items:center;gap:6px;flex:none;border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:99px;padding:5px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;transition:background .15s,border-color .15s}
+.aed:hover{background:var(--bg);border-color:var(--ink)}
+.aed.wide{width:100%;justify-content:center;margin-top:10px;padding:10px 12px;min-height:44px;font-size:14px;border-radius:12px}
+.rh .aed{margin-top:-4px}
+.pm .aed{margin-inline-start:4px;padding:2px 10px}
+.aed-cam{position:absolute;inset-inline-end:-6px;bottom:-6px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surf);color:var(--ink);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.aed-cam:hover{background:var(--bg)}
+.pc.ed{border-style:dashed;border-color:color-mix(in srgb,var(--mut) 45%,var(--line))}
+.axe0{margin:0;color:var(--mut);font-style:italic}
+.axh{display:block;margin-top:10px;color:var(--mut);font-size:12.5px}
+.axn{margin:0 0 16px;color:var(--mut);line-height:1.5;font-size:14.5px}
+.axe{color:#c0392b;font-size:13px;font-weight:600}.axe:empty{display:none}
+.axcur{margin:0 0 10px;color:var(--mut);font-size:14px}.axcur b{color:var(--ink)}
+#axtl .v2wa{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;font-weight:500;cursor:pointer}
+#axtl .v2wa input{width:18px;height:18px;margin:0;accent-color:#25D366;flex:none}
+/* « Modifier mon numéro », « Connexion par téléphone », « Être rappelé » : fenêtres étroites et épurées (29/11) */
+#axtl,.v2-dlg.v2tl{width:min(400px,calc(100vw - 24px));overflow:visible} /* la liste des pays dépasse de la fenêtre au lieu d'être coupée */
+#axtl .v2-dh,.v2tl .v2-dh{border-radius:18px 18px 0 0}#axtl .v2-df,.v2tl .v2-df{border-radius:0 0 18px 18px}
+#axtl .v2-db,.v2tl .v2-db{padding:16px 20px 18px}
+#axtl .axcur{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:13.5px}
+#axtl .axn,.v2tl .axn{margin:6px 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
+.v2tl .axn.v2tl-i{margin:0 0 14px;font-size:14px}
+.v2tl .v2-in{width:100%;min-height:46px;margin-bottom:14px}
+#axtl .v2wa{margin-top:12px}
+#axtl .pcw input,.v2tl .pcw input{min-height:46px}
+#axtl .v2-df,.v2tl .v2-df{flex-wrap:nowrap}
+#axtl .v2-df .v2-btn,.v2tl .v2-df .v2-btn{flex:1;justify-content:center;min-width:0;padding-inline:12px;white-space:nowrap}
+.axe{margin-top:10px}.axe:not(:empty){padding:9px 12px;border-radius:8px;background:color-mix(in srgb,#c0392b 10%,transparent)}
+
+
+/* Carte : 2e ligne de puces Gouvernorat / Délégation (28/11) */
+.v2-mprow2{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.v2-mprow2[hidden]{display:none}
+.v2-mprow2{direction:ltr}html[dir="rtl"] .v2-mprow2 .v2-mpc{direction:rtl}
+.v2-mpc2{background:var(--surf);box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.v2-mpbar.v2-min .v2-mprow2{display:none!important}
+.v2-mprow:has(#mpq:focus)~.v2-mprow2{display:none}
+
+/* Carte : depuis une fiche (« Voir sur la carte »), sans Gouvernorat / Délégation (29/11) */
+.v2-mpbar.v2-noloc .v2-mprow2{display:none!important}
+/* Carte : résultats d'adresses et de lieux + repère (29/11) */
+#mpr .v2-geo svg{flex:none;color:#e53935}
+#mpr .v2-gt{display:flex;flex-direction:column;min-width:0;line-height:1.3}
+#mpr .v2-gt b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mpr .v2-gt small{font-size:12.5px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mpr .v2-gst{font-size:13.5px}
+#mpr .v2-gerr{color:#b3261e}
+.v2-geomk{display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.v2-geomk span{order:-1;margin-bottom:4px;max-width:200px;padding:4px 10px;border-radius:999px;background:#111;color:#fff;font:600 12.5px/1.3 system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.v2-geomk svg{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+/* Carte : bouton jaune « Appeler » qui invite à l'appel (29/11) :
+   toutes les 4,5 s, l'icône téléphone « sonne » (petit balancement) et un halo jaune s'élargit puis s'efface.
+   Seuls l'icône et l'ombre bougent : le bouton ne change ni de taille ni de place (clic non gêné).
+   Pause au survol / au focus. Avec « Réduire les animations » : version plus lente et plus douce, toujours visible. */
+.v2-mpc-act a.v2-mpc-b.v2-pri{animation:v2CallHalo 4.5s ease-out 1.2s infinite}
+.v2-mpc-act a.v2-mpc-b.v2-pri svg{transform-origin:50% 55%;animation:v2CallRing 4.5s ease-in-out 1.2s infinite}
+.v2-mpc-act a.v2-mpc-b.v2-pri:hover,.v2-mpc-act a.v2-mpc-b.v2-pri:focus-visible,
+.v2-mpc-act a.v2-mpc-b.v2-pri:hover svg,.v2-mpc-act a.v2-mpc-b.v2-pri:focus-visible svg{animation-play-state:paused}
+@keyframes v2CallRing{0%,16%,100%{transform:rotate(0)}2%{transform:rotate(-14deg)}4%{transform:rotate(12deg)}6%{transform:rotate(-10deg)}8%{transform:rotate(8deg)}10%{transform:rotate(-4deg)}12%{transform:rotate(2deg)}}
+@keyframes v2CallHalo{0%{box-shadow:0 0 0 0 rgba(255,196,0,.55)}22%{box-shadow:0 0 0 7px rgba(255,196,0,0)}100%{box-shadow:0 0 0 0 rgba(255,196,0,0)}}
+@media (prefers-reduced-motion:reduce){
+ .v2-mpc-act a.v2-mpc-b.v2-pri{animation:v2CallHalo 6s ease-out 1.2s infinite!important;animation-duration:6s!important}
+ .v2-mpc-act a.v2-mpc-b.v2-pri svg{animation:v2CallRingSoft 6s ease-in-out 1.2s infinite!important;animation-duration:6s!important}
+}
+@keyframes v2CallRingSoft{0%,14%,100%{transform:rotate(0)}4%{transform:rotate(-7deg)}8%{transform:rotate(6deg)}11%{transform:rotate(-2deg)}}
+
+
+/* Languette pour masquer / afficher la barre de l'aperçu (28/11) */
+.tool.v2-toolh{display:none}
+#toolTg{position:fixed;top:0;left:50%;transform:translateX(-50%);z-index:60;width:40px;height:16px;padding:0;border:0;border-radius:0 0 10px 10px;background:#111;color:#fff;opacity:.55;cursor:pointer;display:grid;place-items:center;transition:opacity .15s,height .15s}
+#toolTg:hover,#toolTg:focus-visible{opacity:1;height:20px}
+#toolTg svg{width:14px;height:14px;transition:transform .2s}
+#toolTg.on svg{transform:rotate(180deg)}
+.dd .vlh{margin:0;padding:8px 10px;font-size:13px;color:var(--mut)}
+/* 29/11 : nombre d'artisans au bout de la ligne (Gouvernorat / Délégation) + Délégation désactivée */
+.ddp label .v2-nb{margin-inline-start:auto;padding-inline-start:8px;font-size:11px;font-weight:500;color:color-mix(in srgb,var(--mut) 65%,transparent);font-variant-numeric:tabular-nums}
+.dd.v2-off{opacity:.5}.dd.v2-off .ddb{cursor:not-allowed}
+.axe.shk{animation:axshk .3s}@keyframes axshk{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+:root[data-theme="dark"] .axe{color:#ff8f80}
+/* badges : même bleu que la pastille « ans d'expérience » */
+.ab2{display:inline-flex;align-items:center;gap:6px;background:var(--b2bg);color:var(--b2);border:0;border-radius:99px;font-weight:600;font-family:inherit}
+.ab2 svg{flex:none}
+.ab2 button{border:0;background:color-mix(in srgb,var(--b2) 16%,transparent);color:inherit;width:20px;height:20px;border-radius:50%;padding:0;line-height:1;font-size:14px;cursor:pointer;margin-inline-end:-6px}
+.ab2.add{background:transparent;border:1.5px dashed color-mix(in srgb,var(--b2) 55%,transparent);color:var(--b2);cursor:pointer;padding:2px 12px}
+.ab2.add:hover{background:var(--b2bg)}
+.pm2 .ab2{font-size:13px}
+.bdb li{display:inline-flex;align-items:center;gap:4px;background:var(--b2bg);color:var(--b2)}
+.bdb li svg{flex:none}
+.bdw{display:flex;flex-direction:column;gap:4px;min-width:0}
+/* savoir-faire */
+.pk.edk li{display:inline-flex;align-items:center;gap:6px;padding-inline-end:6px}
+.pk.edk li button{border:0;background:rgba(0,0,0,.1);color:inherit;width:20px;height:20px;border-radius:50%;padding:0;line-height:1;font-size:14px;cursor:pointer}
+.axadd{display:flex;gap:8px;margin-top:14px}.axadd .v2-in{min-height:44px;flex:1;min-width:0}.axadd .axs{flex:none;min-height:44px}
+/* expériences */
+.axtb{position:relative;padding-inline-end:84px}
+.axtb .tm{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tp.cur{background:var(--b2bg);color:var(--b2);font-weight:700}
+.axtb .rm{top:10px}
+/* galerie en dossiers */
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.fold{display:flex;flex-direction:column;gap:8px;padding:0;border:0;background:none;text-align:start;font:inherit;color:inherit;cursor:pointer}
+.fth{position:relative;display:block;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--bg);border:1px solid var(--line);box-shadow:0 4px 0 -1px var(--line),0 2px 10px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
+.fold:hover .fth,.fold:focus-visible .fth{transform:translateY(-3px);box-shadow:0 4px 0 -1px var(--line),0 12px 26px rgba(0,0,0,.16)}
+.fold:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:14px}
+.fth img,.axt{display:grid;place-items:center;width:100%;height:100%;object-fit:cover;color:#fff;font-weight:600;font-size:13px;text-align:center;padding:6px}
+.axt.empty{color:var(--mut);background:var(--bg)}.axt.big{aspect-ratio:4/3;font-size:20px}
+.fcnt{position:absolute;top:8px;inset-inline-start:8px;min-width:26px;height:26px;padding:0 8px;border-radius:99px;display:grid;place-items:center;background:rgba(0,0,0,.62);color:#fff;font-style:normal;font-size:12px;font-weight:700}
+.fed{position:absolute;bottom:8px;inset-inline-end:8px;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;background:var(--surf);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.25);font-style:normal;font-size:12px;font-weight:700}
+.fnm b{display:block;font-size:15px;line-height:1.25}.fnm small{color:var(--mut);font-size:12.5px}
+.fold.new .fth{border:2px dashed color-mix(in srgb,var(--mut) 55%,transparent);box-shadow:none;background:transparent}
+.fold.new:hover .fth{border-color:var(--ink);background:var(--bg)}
+/* fenêtres */
+.v2-btn.dng{background:var(--b5bg);color:var(--b5);border-color:transparent}
+.v2-df .dng{margin-inline-end:auto}
+.axg{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.axph{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--bg)}
+.axph>button:not(.axx){display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.axph .axx{position:absolute;top:6px;inset-inline-end:6px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:17px;line-height:1;cursor:pointer}
+.axph.add{display:grid;place-items:center;align-content:center;border:2px dashed color-mix(in srgb,var(--mut) 55%,transparent);background:transparent;color:var(--ink);cursor:pointer}
+.axph.add span{font-size:28px;line-height:1}.axph.add small{color:var(--mut)}.axph.add:hover{border-color:var(--ink);background:var(--bg)}
+.axlb{display:flex;flex-direction:column;gap:12px}.axlv img,.axlv .axt{width:100%;max-height:60vh;object-fit:contain;border-radius:12px;background:var(--bg)}
+.axln{display:flex;align-items:center;justify-content:center;gap:16px}.axln .v2-btn{min-width:56px}
+.axbg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.axbc{position:relative;display:block;cursor:pointer}.axbc input{position:absolute;opacity:0;inset:0}
+.axbc span{display:flex;align-items:center;gap:8px;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:14px;font-weight:600;background:var(--bg)}
+.axbc span svg{opacity:0;flex:none}
+.axbc input:checked+span{border-color:var(--b2);background:var(--b2bg);color:var(--b2)}.axbc input:checked+span svg{opacity:1}
+.axbc input:focus-visible+span{outline:2px solid var(--ink);outline-offset:2px}.axbc input:disabled+span{opacity:.45}
+.axp{display:flex;align-items:center;gap:18px}
+.axpv{flex:none;display:grid;place-items:center;width:120px;height:120px;border-radius:16px;overflow:hidden;color:#fff;font-size:36px;font-weight:700}.axpv img{width:100%;height:100%;object-fit:cover}
+.axpb{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.axpb .v2-btn{display:inline-flex;align-items:center;gap:8px}.axpb small{color:var(--mut);line-height:1.4}
+.axloc{display:flex;flex-direction:column;gap:8px;align-items:flex-start}.axloc .v2-btn{display:inline-flex;align-items:center;gap:8px}.axloc small{color:var(--mut)}
+.axfs{border:0;margin:0 0 16px;padding:0;min-width:0}.axfs.off{opacity:.45}
+.axrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.axh2{display:flex;justify-content:space-between;gap:10px;margin-top:6px;color:var(--mut);font-size:12.5px}
+/* barre « Annuler / Enregistrer » : petite pastille blanche flottante */
+.axbar{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;align-self:center;display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(100%,540px);padding:8px 8px 8px 16px;border-radius:16px;background:var(--surf);border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.06)}
+.axbt{display:inline-flex;align-items:center;gap:8px;color:var(--mut);font-size:13.5px;font-weight:600}
+.axbt i{width:8px;height:8px;border-radius:50%;background:var(--y)}
+.axba{display:flex;gap:8px;margin-inline-start:auto}
+/* progression d'accueil */
+.wprog{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 8px}
+.wprog i{display:block;height:100%;border-radius:inherit;background:var(--y);transition:width .4s}
+.wtd{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.wpct{margin-inline-end:4px;font-size:13px;font-weight:800}
+.wchip{border:1.5px dashed color-mix(in srgb,var(--mut) 55%,transparent);background:transparent;color:var(--ink);border-radius:99px;padding:5px 12px;min-height:32px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.wchip:hover{border-color:var(--ink);background:var(--bg)}.wdone{color:var(--free);font-size:13px;font-weight:700}
+@media (prefers-reduced-motion:reduce){.fth,.aed,.axy,.axq,.axs,.wprog i{transition:none}}
+@container (max-width:640px){
+ .obar{flex-wrap:wrap}.obar>.axy{width:100%}
+ .fgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .axtb{padding-inline-end:14px;padding-bottom:50px}.axtb .rm{top:auto;bottom:6px}
+ .axbar{width:100%;padding:8px;border-radius:14px}.axbt{display:none}.axba{width:100%}.axba>*{flex:1;padding:0 12px}
+ .axp{flex-direction:column;align-items:center;text-align:center}.axpb{align-items:center}
+ .axbg{grid-template-columns:1fr}
+ .axadd{flex-direction:column}
+ .pm .aed span{display:none}.pm .aed{padding:5px 8px}
+}
+
+/* ---------- Page de connexion (nouveau style, comme l'écran « Bienvenue ») ---------- */
+#lgp .lgx{position:relative;isolation:isolate;overflow:hidden;max-width:none;margin:0;padding:24px 20px 56px;background:var(--surf);display:flex;flex-direction:column;align-items:center}
+#lgp .lgx::before,#lgp .lgx::after{content:"";position:absolute;z-index:-1;border-radius:50%;background:color-mix(in srgb,var(--y) 13%,var(--surf))}
+#lgp .lgx::before{width:220px;height:220px;top:-90px;inset-inline-end:-50px}
+#lgp .lgx::after{width:200px;height:200px;bottom:-90px;inset-inline-start:-60px}
+.lgx>*{width:min(460px,100%)}
+.lgx>.pfb{align-self:flex-start;width:auto;margin:0 0 18px max(0px,calc((100% - 460px)/2))}
+.lgxh{display:flex;align-items:center;gap:16px;margin:0 0 20px}
+.lgxi{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:color-mix(in srgb,var(--y) 18%,var(--surf));color:var(--ink)}
+.lgxh h1{margin:0;font-size:28px;line-height:1.15}.lgxh p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.lgxc{padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--surf);box-shadow:0 2px 14px rgba(0,0,0,.05)}
+.lgxc .sso-btn{min-height:48px;margin-bottom:0;font-size:15px}
+.lgx .sso-btn+.sso-btn{margin-top:10px}
+.lgxs{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:16px;padding:16px 18px;border:1px solid var(--line);border-inline-start:4px solid var(--y);border-radius:12px;background:var(--surf);color:var(--mut);font-size:15px}
+.lgxsi{display:grid;place-items:center;color:var(--y)}
+.lgxs a{color:var(--yd);font-weight:800;text-decoration:none}
+.lgxs a:hover{text-decoration:underline}
+.lgxor{display:flex;align-items:center;gap:12px;margin:18px 0 4px;color:var(--mut);font-size:13px}
+.lgxor::before,.lgxor::after{content:"";flex:1;height:1px;background:var(--line)}
+.lgxc label{margin-top:14px}
+.lgxc input{min-height:46px}
+.lgxc .v2-check input{width:18px;height:18px;min-height:0;margin:0;padding:0;flex:none}
+.lgxc .v2-check{display:flex;align-items:center;gap:10px;margin:0;font-weight:500}
+.lgxr{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;margin:14px 0 4px}
+.lgxr .v2-link{font-size:13.5px}
+.lgxc .lgxb{width:100%;min-height:48px;margin-top:16px;font-size:16px}
+@container (max-width:640px){
+ #lgp .lgx{padding:16px 14px 40px}
+ .lgxh h1{font-size:24px}.lgxi{width:52px;height:52px}
+ .lgxc{padding:18px}
+}
+/* ---------- Galerie artisan : cadrage des photos, fenêtre du dossier compacte, visionneuse (28/11) ---------- */
+
+/* photo de profil : mini menu épuré (28/11) */
+#axph{width:min(280px,calc(100vw - 32px))}
+#axph .v2-dh{padding:12px 14px}#axph .v2-dh h2{font-size:15px}
+#axph .v2-db{padding:6px 8px 8px}
+.axpm{display:grid;gap:2px}
+.axpm button{display:flex;align-items:center;gap:10px;width:100%;padding:11px 10px;border:0;border-radius:8px;background:none;font:inherit;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer;text-align:start}
+.axpm button:hover{background:var(--bg)}
+.axpm button.dng{color:#c0392b}
+.axpm svg{width:17px;height:17px;flex:none}
+.axph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.axph .axt{border-radius:0}
+/* fenêtre « dossier » (mode modification) : plus petite, boutons plus fins */
+#axfd{width:min(520px,calc(100vw - 24px));border-radius:16px}
+#axfd .v2-dh{padding:12px 14px 12px 18px}
+#axfd .v2-dh h2{font-size:16px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#axfd .v2-x{width:32px;height:32px;font-size:18px}
+#axfd .v2-db{padding:14px 18px 12px}
+#axfd .v2-fg{margin-bottom:12px}
+#axfd .v2-lab{font-size:12.5px;margin-bottom:5px;color:var(--mut)}
+#axfd .v2-in{min-height:40px;padding:8px 12px;border-radius:10px;font-size:15px}
+#axfd .axg{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#axfd .axph{border-radius:10px;box-shadow:inset 0 0 0 1px var(--line)}
+#axfd .axph>button:not(.axx){transition:transform .2s}
+#axfd .axph:hover>button:not(.axx) img{transform:scale(1.04)}
+#axfd .axph img{transition:transform .25s}
+#axfd .axph .axx{top:5px;inset-inline-end:5px;width:24px;height:24px;font-size:15px;display:grid;place-items:center;padding:0}
+#axfd .axph .axx:hover{background:var(--b5)}
+#axfd .axph.add{border-width:1.5px;box-shadow:none;gap:2px}
+#axfd .axph.add span{font-size:20px}#axfd .axph.add small{font-size:11.5px}
+#axfd .axh{display:block;margin-top:8px;font-size:12px;color:var(--mut)}
+#axfd .v2-df{padding:10px 14px;gap:8px;flex-wrap:nowrap}
+#axfd .v2-df .v2-btn{min-height:36px;padding:7px 16px;border-radius:10px;font-size:14px;gap:6px}
+#axfd .v2-df .dng{background:transparent;padding-inline:10px;font-weight:600}
+#axfd .v2-df .dng:hover{background:var(--b5bg)}
+#axfd .v2-df .dng svg{width:15px;height:15px}
+@media (max-width:480px){
+ #axfd .axg{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ #axfd .v2-df .dng{font-size:13px;padding-inline:6px}
+}
+/* visionneuse plein écran (visiteur et artisan) */
+.axv{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0d0d0f;color:#fff;overflow:hidden}
+.axv[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.axv::backdrop{background:#000}
+.axvt{display:flex;align-items:center;gap:12px;padding:max(10px,env(safe-area-inset-top)) 14px 10px}
+.axvc{flex:none;min-width:52px;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.12);font-size:13px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.axvn{flex:1;min-width:0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.axvx,.axva{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;transition:background .15s,color .15s,transform .15s}
+.axvx:hover,.axva:hover{background:var(--y);color:#111}
+.axvx:focus-visible,.axva:focus-visible,.axvb button:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.axvs{position:relative;display:grid;place-items:center;min-height:0;padding:4px 76px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.axvf{position:absolute;inset:4px 76px;display:flex;align-items:center;justify-content:center;min-height:0;transition:transform .25s ease}
+.axvf img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5);-webkit-user-drag:none}
+.axvp{width:min(100%,720px);height:auto;max-height:100%;aspect-ratio:4/3;border-radius:8px;font-size:22px}
+.axvf.in-r{animation:axvr .28s ease}.axvf.in-l{animation:axvl .28s ease}
+@keyframes axvr{from{opacity:.2;transform:translateX(40px)}}
+@keyframes axvl{from{opacity:.2;transform:translateX(-40px)}}
+.axva{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;z-index:1}
+.axva.prev{left:16px}.axva.next{right:16px}
+.axvb{display:flex;gap:8px;justify-content:safe center;overflow-x:auto;padding:10px 14px max(12px,env(safe-area-inset-bottom));scrollbar-width:none}
+.axvb::-webkit-scrollbar{display:none}
+.axvb button{flex:none;width:64px;height:48px;padding:0;border:0;border-radius:8px;overflow:hidden;background:#222;opacity:.5;cursor:pointer;outline:2px solid transparent;outline-offset:2px;transition:opacity .15s,outline-color .15s}
+.axvb button:hover{opacity:.85}
+.axvb button[aria-current]{opacity:1;outline-color:var(--y)}
+.axvb img{display:block;width:100%;height:100%;object-fit:cover}
+.axvb .axt{font-size:9px;padding:2px}
+.axv.one .axva,.axv.one .axvb{display:none}
+@media (max-width:640px){
+ .axvs{padding:0 6px}.axvf{inset:0 6px}
+ .axva{width:40px;height:40px;margin-top:-20px;background:rgba(0,0,0,.45);backdrop-filter:blur(4px)}
+ .axva.prev{left:8px}.axva.next{right:8px}
+ .axvf img{border-radius:0;box-shadow:none}
+ .axvb button{width:52px;height:40px}
+}
+@media (hover:none) and (max-width:640px){.axva{opacity:.85}}
+@media (prefers-reduced-motion:reduce){.axvf,.axvf.in-r,.axvf.in-l,#axfd .axph img{animation:none;transition:none}}
+/* Inscription artisan (28/11) : étape 2 « Où travaillez-vous ? » et étape 3 (numéro vérifié) */
+.rgp .v2py select{width:100%}
+.rgp #rgDlW select:disabled{opacity:.7;cursor:not-allowed}
+.rgp .locbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rgp .locbtns .ghost{width:100%;justify-content:center}
+@container (max-width:480px){.rgp .locbtns{grid-template-columns:1fr}}
+.rgp .pcw{position:relative}
+.v2vb{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:99px;background:var(--b3bg);color:var(--b3);font-size:12px;font-weight:700;pointer-events:none}
+.v2vb svg{width:13px;height:13px}
+.rgp .pcw.v2tok input{background:var(--cand,#ececec);color:var(--mut);cursor:not-allowed;padding-inline-end:96px}
+.rgp .pcw.v2tok .pcb{opacity:.7;cursor:not-allowed}
+.rgp .v2tv{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.rgp .v2tv .ghost{width:auto;margin-top:0;padding:9px 14px}
+.rgp .v2tv [hidden]{display:none}
+.rgp .v2wa{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:14px;font-weight:500;cursor:pointer}
+.rgp .v2wa input{width:18px;height:18px;margin:0;accent-color:#25D366;flex:none}
+
+/* Profil artisan, fenêtre « Ma localisation » */
+#axlc .axl2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#axlc .axl2 .v2-fg{margin-bottom:0}
+#axlc .axlb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+#axlc .axlb .v2-btn{width:100%;justify-content:center}
+#axlc .axlmap{height:240px;border-radius:12px;margin-top:10px;overflow:hidden;border:1px solid var(--line)}
+#axlc .axlmap[hidden]{display:none}
+#axlc .axls{display:block;margin-top:8px;font-size:12.5px;color:var(--mut)}
+@media (max-width:480px){#axlc .axl2,#axlc .axlb{grid-template-columns:1fr}}

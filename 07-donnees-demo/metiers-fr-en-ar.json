@@ -1,0 +1,92 @@
+[
+ {
+  "id": "plombier",
+  "fr": "Plombier",
+  "en": "Plumber",
+  "ar": "سبّاك"
+ },
+ {
+  "id": "electricien",
+  "fr": "Électricien bâtiment",
+  "en": "Building electrician",
+  "ar": "كهربائي مباني"
+ },
+ {
+  "id": "macon",
+  "fr": "Maçon",
+  "en": "Mason",
+  "ar": "بنّاء"
+ },
+ {
+  "id": "menuisier",
+  "fr": "Menuisier",
+  "en": "Carpenter",
+  "ar": "نجّار"
+ },
+ {
+  "id": "charpentier",
+  "fr": "Charpentier",
+  "en": "Roof carpenter",
+  "ar": "نجّار هياكل خشبية"
+ },
+ {
+  "id": "peintre",
+  "fr": "Peintre en bâtiment",
+  "en": "House painter",
+  "ar": "نقّاش مباني"
+ },
+ {
+  "id": "carreleur",
+  "fr": "Carreleur",
+  "en": "Tiler",
+  "ar": "مبلّط"
+ },
+ {
+  "id": "jardinier",
+  "fr": "Jardinier",
+  "en": "Gardener",
+  "ar": "بستاني"
+ },
+ {
+  "id": "traiteur",
+  "fr": "Traiteur",
+  "en": "Caterer",
+  "ar": "مموّن حفلات"
+ },
+ {
+  "id": "patissier",
+  "fr": "Pâtissier",
+  "en": "Pastry chef",
+  "ar": "حلواني"
+ },
+ {
+  "id": "mecanicien",
+  "fr": "Mécanicien",
+  "en": "Mechanic",
+  "ar": "ميكانيكي"
+ },
+ {
+  "id": "soudeur",
+  "fr": "Soudeur",
+  "en": "Welder",
+  "ar": "لحّام"
+ },
+ {
+  "id": "climaticien",
+  "fr": "Climaticien",
+  "en": "HVAC technician",
+  "ar": "فنّي تكييف"
+ },
+ {
+  "id": "couturier",
+  "fr": "Couturier",
+  "en": "Tailor",
+  "ar": "خيّاط"
+ },
+ {
+  "id": "autre",
+  "fr": "Autre",
+  "en": "Other",
+  "ar": "أخرى"
+ }
+]

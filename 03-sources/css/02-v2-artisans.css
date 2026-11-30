@@ -1,0 +1,445 @@
+/* =====================================================================
+   CVs and Jobs V2 : module Artisans + optimisation des formulaires
+   ---------------------------------------------------------------------
+   Toutes les classes de ce module commencent par « v2- » pour ne jamais
+   entrer en conflit avec le CSS V1. Les couleurs reprennent les jetons
+   V1 (--y, --surf, --ink, --mut, --line, --bg...) : le mode sombre
+   fonctionne donc sans code supplémentaire.
+   Mise en page : propriétés logiques (inline-start/end) pour l'arabe (RTL).
+   ===================================================================== */
+
+/* ---------- 0. Accessibilité globale (s'applique aussi aux pages V1) ---------- */
+.v2-skip{position:absolute;inset-inline-start:8px;top:-60px;z-index:10000;background:var(--y);color:#111;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none;transition:top .15s}
+.v2-skip:focus{top:8px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.v2-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Champs en erreur / valides (utilisé par V2Form sur les formulaires V1 et V2) */
+[aria-invalid="true"]{border-color:#c0392b!important;box-shadow:0 0 0 3px rgba(192,57,43,.14)}
+.v2-err{display:flex;align-items:flex-start;gap:6px;color:#c0392b;font-size:13px;font-weight:600;margin-top:6px;line-height:1.35}
+.v2-err:empty{display:none}
+.v2-err::before{content:"!";flex:none;width:16px;height:16px;border-radius:50%;background:#c0392b;color:#fff;font-size:11px;display:grid;place-items:center;margin-top:1px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .v2-err{color:#ff8a7a}}
+:root[data-theme="dark"] .v2-err{color:#ff8a7a}
+.v2-hint{color:var(--mut);font-size:13px;margin-top:4px}
+
+/* Mot de passe : bouton Afficher / Masquer ajouté automatiquement */
+.v2-pw{position:relative;display:block}
+.v2-pw input{padding-inline-end:92px!important}
+.v2-pwb{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:var(--cand);border:0;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;color:var(--ink)}
+.v2-meter{height:6px;border-radius:99px;background:var(--cand);margin-top:8px;overflow:hidden}
+.v2-meter i{display:block;height:100%;width:0;background:#c0392b;transition:width .25s,background .25s}
+
+/* Le cadre V1 (.site) ne doit jamais défiler horizontalement (focus / scrollIntoView) */
+.site{overflow:clip}
+
+/* ---------- 1. Boutons et éléments communs ---------- */
+.v2-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:12px;border:0;background:var(--y);color:#111;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.v2-btn:hover{background:var(--yd)}
+.v2-btn:disabled{opacity:.5;cursor:not-allowed}
+.v2-btn.ghost{background:var(--surf);color:var(--ink);border:1.5px solid var(--ink)}
+.v2-btn.ghost:hover{background:var(--ink);color:var(--surf)}
+.v2-btn.soft{background:var(--cand);color:var(--ink)}
+.v2-btn.soft:hover{background:var(--line)}
+.v2-btn.big{min-height:60px;font-size:18px;border-radius:14px;width:100%}
+.v2-btn.call{background:#14603a;color:#fff}.v2-btn.call:hover{background:#0f4d2e}
+.v2-btn.wa{background:#e7f8ee;color:#14603a;border:1.5px solid #9ad8b3}
+.v2-btn svg{flex:none}
+.v2-link{background:none;border:0;padding:4px 2px;color:var(--ink);text-decoration:underline;font:inherit;font-weight:600;cursor:pointer}
+.v2-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--cand);color:var(--ink);white-space:nowrap}
+.v2-badge.ok{background:var(--freebg);color:var(--free)}
+.v2-badge.warn{background:var(--b1bg);color:var(--b1)}
+.v2-badge.off{background:var(--b5bg);color:var(--b5)}
+.v2-badge.trade{background:var(--b2bg);color:var(--b2)}
+.v2-note{background:var(--b1bg);color:var(--b1);border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.45}
+.v2-note.err{background:#fde8e6;color:#8f1d12}
+.v2-note.ok{background:var(--freebg);color:var(--free)}
+.v2-note[hidden]{display:none}
+
+/* Champs et puces communs */
+.v2-lab{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.v2-in{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
+.v2-in:focus{border-color:var(--ink)}
+.v2-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+
+/* ---------- 3. Fenêtres (élément <dialog> natif : focus et Échap gérés par le navigateur) ---------- */
+.v2-dlg{border:0;padding:0;border-radius:18px;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 32px);background:var(--surf);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.v2-dlg::backdrop{background:rgba(0,0,0,.5)}
+.v2-dlg.wide{width:min(760px,calc(100vw - 24px))}
+.v2-dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surf);z-index:1}
+.v2-dh h2{margin:0;font-size:19px}
+.v2-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:22px;line-height:1;flex:none}
+.v2-db{padding:18px 20px}
+.v2-df{display:flex;gap:10px;justify-content:flex-end;padding:14px 20px;border-top:1px solid var(--line);flex-wrap:wrap}
+.v2-fg{margin-bottom:16px}
+.v2-fg textarea.v2-in{min-height:110px;resize:vertical}
+.v2-check{display:flex;gap:10px;align-items:flex-start;font-size:14px;cursor:pointer}
+.v2-check input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--yd)}
+
+/* ---------- 4. Inscription artisan simplifiée ---------- */
+/* Règles : 1 question par écran, cibles ≥ 56 px, texte 17-18 px, pictogrammes, bouton « Écouter » */
+.v2-wiz{max-width:640px;margin:0 auto;padding:20px 16px 40px;font-size:17px}
+.v2-wiz[hidden]{display:none}
+.v2-wtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.v2-wbox{background:var(--surf);border:1px solid var(--line);border-radius:20px;padding:24px}
+.v2-wbox h1{font-size:26px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.v2-wbox h1:focus{outline:none}
+.v2-wbox>p{margin:0 0 18px;color:var(--mut)}
+.v2-or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:14px;margin:18px 0}
+.v2-or::before,.v2-or::after{content:"";flex:1;height:1px;background:var(--line)}
+.v2-tel{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px}
+.v2-wiz .v2-in{min-height:56px;font-size:18px}
+.v2-wact{display:flex;gap:10px;margin-top:22px}
+.v2-wact .v2-btn{flex:1;min-height:60px;font-size:18px}
+.v2-wact .v2-btn.ghost{flex:0 0 auto;min-width:110px}
+.v2-help{margin-top:18px;text-align:center;font-size:15px;color:var(--mut)}
+
+/* Inscription générale : choix du profil */
+.v2-who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.v2-who button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:start;padding:16px;border:2px solid var(--line);border-radius:16px;background:var(--bg);min-height:110px;cursor:pointer;color:var(--ink)}
+.v2-who button b{font-size:17px}
+.v2-who button span{color:var(--mut);font-size:14px}
+.v2-who button em{font-style:normal;font-size:28px}
+.v2-who button:hover,.v2-who button[aria-pressed="true"]{border-color:var(--yd);background:var(--b1bg)}
+
+/* ---------- 5. Responsive (requêtes de conteneur, comme la V1) ---------- */
+@container (max-width:640px){
+ .v2-wbox{padding:18px}
+ .v2-wbox h1{font-size:23px}
+ .v2-tel{grid-template-columns:110px minmax(0,1fr)}
+ .v2-who{grid-template-columns:1fr}
+ .v2-row{grid-template-columns:1fr}
+}
+
+/* ---------- 6. Correctif navbar V1 (écrans larges) ----------
+   En V1, la barre dépassait de ~230 px entre 1001 et 1440 px : « Se connecter » et
+   « S'inscrire » étaient hors écran. On compacte progressivement. */
+@container (min-width:1001px){
+ .nav{gap:14px}
+ .nlinks{gap:12px}
+ .nav>.nsearch{min-width:0;flex:1 1 140px}
+ .nbt.art .ful{display:none}.nbt.art .sht{display:inline}
+ .nbt{padding:9px 12px}
+}
+@container (min-width:1001px) and (max-width:1120px){
+ .nav>.nsearch{display:none}
+ #nsb{display:grid}
+ .nsp:not([hidden]){display:block}
+ .cty-badge b,.cty-badge small{display:none}
+}
+@container (min-width:1001px) and (max-width:1180px){
+ .nl em{display:none}
+ .nauth .nbt[data-m="login"]{width:42px;padding:0}.nauth .nbt[data-m="login"] .at{display:none}.nauth .nbt[data-m="login"] svg{display:block}
+}
+@container (min-width:1001px) and (max-width:1080px){.nlinks{gap:8px}.nav{gap:10px}.nl{font-size:13px}}
+/* Correctif V1 : la classe .fb sert à la fois au bouton « Filtres » et au bloc marque du footer */
+.foot .fb{display:block;border:0;padding:0;background:none;border-radius:0}
+
+/* ---------- 7. Navigation et page Artisans (demandes du 22/11) ---------- */
+/* Pas de filtre ni de sélecteur de pays : le pays est fixé une fois (fenêtre d'accueil / localisation) */
+#fdd .dd[data-k="ps"]{display:none!important}
+.chip:has([data-rm^="ps|"]){display:none}
+#cbadge{display:none!important}
+.mpf label:has(#mppay){display:none}
+.mpf:has(#mppay){grid-template-columns:1fr 1fr}
+/* Bouton « Je suis artisan » retiré de la barre (l'inscription passe par « S'inscrire » → Artisan) */
+#npart,#npartm{display:none!important}
+/* Recherche « Que savez-vous faire ? » et ses badges retirés */
+#aq .sq,#aqc{display:none!important}
+
+/* Onglet « Artisans » : point lumineux + reflet sur le texte à la place du badge « Nouveau » */
+.nl[data-nv="a"] em,.npi[data-nv="a"] span:not(.v2-new){display:none}
+.npi[data-nv="a"]{justify-content:flex-start}
+.nl[data-nv="a"],.npi[data-nv="a"]{position:relative}
+.nl[data-nv="a"] .v2-new,.npi[data-nv="a"] .v2-new{
+ background:linear-gradient(100deg,var(--ink) 0%,var(--ink) 40%,var(--yd) 50%,var(--ink) 60%,var(--ink) 100%);
+ background-size:250% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;
+ animation:v2Shine 3.2s cubic-bezier(.4,0,.2,1) 1s infinite}
+@keyframes v2Shine{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.nl[data-nv="a"] .v2-new,.npi[data-nv="a"] .v2-new{animation:none;color:inherit;background:none}.v2-tag{animation:none!important;opacity:1!important}}
+
+/* Bouton « À proximité » : pilule jaune, texte noir gras, repère + ondes en SVG (pas d image) */
+.mh .near.v2-near{background:var(--y);color:#111;border:0;border-radius:999px;padding:10px 22px 10px 16px;gap:10px;font-size:15.5px;font-weight:800;box-shadow:0 3px 10px rgba(242,196,24,.35);margin-inline-start:auto;position:relative;transition:transform .15s,box-shadow .15s,filter .15s}
+.mh .near.v2-near:hover{filter:brightness(1.04);transform:translateY(-1px);box-shadow:0 6px 16px rgba(242,196,24,.45)}
+.mh .near.v2-near:focus-visible{outline:3px solid #111;outline-offset:2px}
+/* Animation légère : le repère rebondit doucement, les ondes s'allument l'une après l'autre */
+.v2-pin{flex:none;overflow:visible}
+.v2-pin .v2-pd{animation:v2Pin 2.4s ease-in-out infinite;transform-origin:16px 26px}
+.v2-pin .v2-r1,.v2-pin .v2-r2{animation:v2Ring 2.4s ease-out infinite}
+.v2-pin .v2-r2{animation-delay:.3s}
+@keyframes v2Pin{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-2.5px)}}
+@keyframes v2Ring{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.v2-pin .v2-pd,.v2-pin .v2-r1,.v2-pin .v2-r2{animation:none}}
+.mh .near.v2-near[hidden]{display:none}
+.mh{flex-wrap:wrap;align-items:center}
+@container (max-width:640px){.mh .near.v2-near{order:3;width:100%;justify-content:center;margin:2px 0 0}}
+.npi[data-nv="a"] .v2-new{font-size:inherit;font-weight:inherit}
+
+/* Carte « Artisans à proximité » : barre de filtres compacte sur une seule ligne (demande du 28/11)
+   recherche + puces « Métier » et « Rayon » qui ouvrent une petite liste (les selects V1 restent cachés et pilotent la carte) */
+.mpan.v2-mpbar{left:auto;right:68px;top:12px;width:min(580px,calc(100% - 80px));max-width:none;background:none;border:0;box-shadow:none;padding:0;pointer-events:none}
+.v2-mpbar>*{pointer-events:auto}
+.v2-mpbar .mph,.v2-mpbar .mpf{display:none!important}
+.v2-mprow{display:flex;align-items:center;gap:6px;height:48px;padding:0 6px 0 4px;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:99px;box-shadow:0 6px 22px rgba(0,0,0,.18)}
+.v2-mpbar .mps{flex:1;min-width:0;border:0;background:none;padding:0 6px 0 10px}
+.v2-mpbar .mps input{padding:10px 0;font-size:15px}
+.v2-mpc{position:relative;flex:none;display:inline-flex;align-items:center;gap:6px;height:36px;max-width:170px;padding:0 10px 0 11px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s}
+.v2-mpc:hover,.v2-mpc[aria-expanded="true"]{border-color:var(--y)}
+.v2-mpc>svg{flex:none;width:16px;height:16px;color:var(--mut)}
+.v2-mpc .v2-mpv{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v2-mpc .v2-mpd{width:12px;height:12px;transition:transform .15s}.v2-mpc[aria-expanded="true"] .v2-mpd{transform:rotate(180deg)}
+.v2-mpc.on{background:var(--b1bg);border-color:var(--y);color:var(--b1)}.v2-mpc.on>svg{color:var(--b1)}
+.v2-mpc.off{opacity:.55}
+.v2-mpc:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+/* Petite liste des choix (Métier / Rayon) */
+.v2-mpop{position:absolute;z-index:1200;min-width:190px;max-width:min(260px,calc(100vw - 24px));max-height:min(320px,55vh);overflow:auto;margin:0;padding:6px;list-style:none;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.v2-mpop[hidden]{display:none}
+.v2-mpop li{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:9px;font-size:14px;line-height:1.3;font-weight:500;color:var(--ink);cursor:pointer}
+.v2-mpop li:hover,.v2-mpop li.v2-act{background:var(--b1bg)}
+.v2-mpop li[aria-selected="true"]{font-weight:700}
+.v2-mpop li i{flex:none;width:16px;height:16px;display:grid;place-items:center;color:var(--b1)}
+.v2-mpop li i svg{width:16px;height:16px}
+.v2-mpbar .mpr{margin-top:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.v2-mpbar .mpst{margin-top:6px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.v2-mpbar .mpcnt,.v2-mpbar.col .mpcnt{display:table;margin:6px 6px 0 auto;padding:4px 10px;font-size:12px;background:var(--surf);color:var(--mut);border:1px solid var(--line);border-radius:99px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.v2-mpbar .mpcnt:empty{display:none}
+/* Mobile : une ligne, puces « Métier » / « Rayon » courtes (icône + libellé, jaune si un filtre est actif) */
+@media(max-width:640px){
+ .mpan.v2-mpbar{left:12px;right:64px;width:auto}
+ .v2-mprow{height:46px;gap:4px;padding:0 5px 0 2px}
+ .v2-mpbar .mps{padding:0 4px 0 10px;gap:6px}
+ .v2-mpc{gap:4px;max-width:92px;padding:0 9px;font-size:12px}
+ .v2-mpc .v2-mpd{display:none}
+ .v2-mpop li{padding:11px 10px;font-size:15px}
+ .v2-mpbar .mpcnt{max-width:100%}
+}
+
+/* Carte « Artisans à proximité » : marqueurs 3D, regroupements, fiche artisan, position (demande du 28/11, après-midi) */
+.v2-mkw{background:none;border:0}
+.v2-mk{position:relative;display:flex;flex-direction:column;align-items:center;background:none;border:0;padding:0;margin:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}
+.v2-mk-pin{position:relative;display:block;width:44px;height:55px;transform-origin:50% 100%;transition:transform .18s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 3px 3px rgba(0,0,0,.18)) drop-shadow(0 8px 10px rgba(23,35,58,.18));animation:v2MkIn .35s cubic-bezier(.2,.9,.3,1.3) both}
+.v2-mk-svg{display:block;width:100%;height:100%}
+.v2-mk-body{fill:url(#v2pg);stroke:none}
+/* Photo calée sur le cercle blanc du SVG (centre 24,23 ; rayon 13,5 sur 48x60) : positions en % pour rester centrée quelle que soit la taille */
+.v2-mk-av{position:absolute;left:21.875%;top:15.833%;width:56.25%;height:45%;border-radius:50%;overflow:hidden;display:grid;place-items:center;line-height:1;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em}
+.v2-mk-av img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.v2-mk-sh{display:block;width:20px;height:6px;margin-top:-4px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent);transition:transform .18s,opacity .18s}
+/* Infobulle : nom, puis métier en dessous (centrés) */
+.v2-mk-lab{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%) translateY(4px);display:flex;flex-direction:column;align-items:center;gap:1px;white-space:nowrap;text-align:center;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:5px 11px 6px;font-size:12px;line-height:1.3;box-shadow:0 4px 14px rgba(0,0,0,.16);opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+.v2-mk-n{font-weight:700}
+.v2-mk-j{font-size:11px;font-weight:500;color:var(--mut)}
+.v2-mk:hover .v2-mk-pin,.v2-mk:focus-visible .v2-mk-pin{transform:translateY(-4px) scale(1.06)}
+.v2-mk:hover .v2-mk-sh,.v2-mk:focus-visible .v2-mk-sh{transform:scale(.8);opacity:.7}
+@media (hover:hover){.v2-mk:hover .v2-mk-lab{opacity:1;transform:translateX(-50%) translateY(0)}}
+.v2-mk:focus-visible{outline:none}.v2-mk:focus-visible .v2-mk-av{box-shadow:0 0 0 3px #111}
+.v2-mk.on .v2-mk-pin{transform:translateY(-6px) scale(1.18)}
+.v2-mk.on .v2-mk-body{fill:url(#v2pgo);stroke:none}
+.v2-mk.on .v2-mk-sh{transform:scale(.75);opacity:.6}
+.v2-mkw:has(.v2-mk.on){z-index:5}
+@keyframes v2MkIn{from{transform:translateY(-14px) scale(.7);opacity:0}}
+.v2-mkc{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:3px solid #fff;padding:0;cursor:pointer;font:inherit;font-size:14px;font-weight:800;color:#111;background:radial-gradient(circle at 32% 28%,#fff3b8 0,#f2c418 45%,#c99700 100%);box-shadow:0 6px 14px rgba(23,35,58,.28),inset 0 -3px 6px rgba(0,0,0,.12);transition:transform .15s}
+.v2-mkc.l{width:50px;height:50px;font-size:15px}.v2-mkc.xl{width:58px;height:58px;font-size:16px}
+.v2-mkc::before{content:"";position:absolute;inset:-9px;border-radius:50%;background:rgba(242,196,24,.28);z-index:-1;animation:v2Halo 2.4s ease-out infinite}
+.v2-mkc:hover{transform:scale(1.08)}
+@keyframes v2Halo{0%{transform:scale(.8);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.v2-me{width:18px;height:18px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);position:relative}
+.v2-me::after{content:"";position:absolute;inset:-12px;border-radius:50%;background:rgba(26,115,232,.22);animation:v2Halo 2s ease-out infinite;z-index:-1}
+@media (prefers-reduced-motion:reduce){.v2-mk-pin,.v2-mkc::before,.v2-me::after{animation:none}}
+/* Fiche artisan : panneau flottant (ordinateur) / feuille en bas d'écran (mobile) */
+.v2-mpcard{position:absolute;z-index:1160;left:16px;bottom:24px;width:340px;max-width:calc(100% - 32px);box-sizing:border-box;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 16px 40px rgba(23,35,58,.22),0 2px 6px rgba(23,35,58,.08);animation:v2CardIn .22s cubic-bezier(.2,.8,.2,1)}
+.v2-mpcard[hidden]{display:none}
+@keyframes v2CardIn{from{transform:translateY(12px);opacity:0}}
+.v2-mpc-x{position:absolute;top:10px;inset-inline-end:10px;width:30px;height:30px;border-radius:50%;border:0;background:var(--bg);color:var(--mut);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.v2-mpc-x:hover{background:var(--line);color:var(--ink)}
+.v2-mpc-top{display:flex;gap:12px;align-items:center;padding-inline-end:30px}
+.v2-mpc-av{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;box-shadow:0 0 0 3px var(--surf),0 0 0 5px var(--y)}
+.v2-mpc-av img{width:100%;height:100%;object-fit:cover}
+.v2-mpc-id{min-width:0;display:flex;flex-direction:column;gap:2px}
+.v2-mpc-n{font-size:16px;font-weight:800;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.v2-mpc-j{font-size:13.5px;color:var(--mut);font-weight:600}
+.v2-mpc-meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px;font-size:12.5px;color:var(--ink)}
+.v2-mpc-st{color:#b98a00}.v2-mpc-st b{color:var(--ink)}.v2-mpc-st i{font-style:normal;color:var(--mut)}
+.v2-mpc-st.v2-new0{background:var(--b1bg);color:var(--b1);border-radius:99px;padding:1px 8px;font-weight:700}
+.v2-mpc-d{display:inline-flex;align-items:center;gap:3px;color:var(--mut)}.v2-mpc-km{color:var(--ink);font-weight:700;white-space:pre}.v2-mpc-d svg{width:13px;height:13px}
+.v2-mpc-act{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.v2-mpc-b{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}
+.v2-mpc-b svg{width:17px;height:17px;flex:none}
+.v2-mpc-b:hover{border-color:var(--ink)}
+.v2-mpc-b.v2-pri{background:var(--y);border-color:var(--y);color:#111}.v2-mpc-b.v2-pri:hover{background:var(--yd);border-color:var(--yd)}
+.v2-mpc-b:active{transform:scale(.98)}
+/* Fiche avec numéro : 3 boutons « Appeler » (jaune, lien tel:) / « Itinéraire » / « Profil » */
+a.v2-mpc-b{text-decoration:none}
+.v2-mpc-act.v2-3{grid-template-columns:1.1fr 1fr 1fr;gap:6px}
+.v2-mpc-act.v2-3 .v2-mpc-b{font-size:13.5px;gap:5px;padding:0 6px}
+.v2-mpc-b .v2-sh,.v2-mpc-act.v2-3 .v2-mpc-b .v2-lg{display:none}.v2-mpc-act.v2-3 .v2-mpc-b .v2-sh{display:inline}
+.v2-mpc-tel{margin-top:8px;text-align:center;font-size:12.5px;color:var(--mut);font-weight:600;letter-spacing:.02em}
+.v2-mpc-b:focus-visible,.v2-mpc-x:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* Boutons de la carte : « Ma position » au-dessus du zoom, sans chevauchement */
+.mapm .mpl{bottom:132px}
+.mapm .maplibregl-ctrl-group{border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+@media(max-width:640px){
+ .v2-mpcard{left:8px;right:8px;bottom:8px;width:auto;max-width:none;border-radius:20px;padding:18px 16px 16px;animation-name:v2SheetIn}
+ .v2-mpcard::before{content:"";position:absolute;left:50%;width:40px;margin-left:-20px;top:7px;height:4px;border-radius:4px;background:var(--line)}
+ @keyframes v2SheetIn{from{transform:translateY(100%)}}
+ .mapm.v2-cardon .mpl,.mapm.v2-cardon .maplibregl-ctrl-bottom-right{opacity:0;pointer-events:none}
+ .mapm .mpl{bottom:120px}
+}
+/* Panneau d'itinéraire (durée · distance) : compact, couleurs du site (28/11) */
+.mapm .mproute{bottom:20px;width:auto;max-width:min(440px,calc(100% - 24px))}
+@keyframes v2RtUp{from{opacity:0;transform:translateY(16px)}}
+.mapm .mprc{gap:12px;border:1px solid var(--line);border-radius:99px;padding:7px 8px 7px 7px;box-shadow:0 10px 28px rgba(23,35,58,.22)}
+.mapm .mpri-ic{width:40px;height:40px;border-radius:50%;background:#ffc400;color:#111;display:grid;place-items:center;font-size:0}
+.mapm .mpri-ic svg{width:22px;height:22px}
+.mapm .mpri-t{line-height:1.25}
+.mapm .mpri-main{display:flex;align-items:baseline;gap:6px;font-size:15px}
+.mapm .mpri-main b{color:var(--ink);font-size:17px;font-weight:800}
+.mapm .mpri-main span{margin:0;font-size:14px;font-weight:700;color:var(--ink)}
+.mapm .mpri-main .v2-rsep{color:var(--mut);font-weight:400}
+.mapm .mpri-sub{font-size:12px;margin-top:1px}
+.mapm .mpri-sub b{font-weight:700}
+.mapm .mpri-x{width:32px;height:32px;margin-inline-start:4px}
+@media(max-width:640px){.mapm:has(#mproute:not([hidden])) .maplibregl-ctrl-bottom-right{bottom:84px}.mapm:has(#mproute:not([hidden])) .mpl{bottom:204px}.mapm .mproute{left:12px;right:12px;bottom:12px;transform:none;max-width:none;animation-name:v2RtUp}.mapm .mprc{border-radius:18px}}
+/* Barre de la carte, retouches mobile (28/11, après-midi) */
+.v2-mpbar #mpq:focus,.v2-mpbar #mpq:focus-visible{outline:none!important;box-shadow:none!important}
+.v2-mpbar #mpq::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
+.v2-mprow:focus-within{border-color:var(--y);box-shadow:0 0 0 3px rgba(255,196,0,.28),0 6px 22px rgba(0,0,0,.18)}
+.v2-mpclr,.v2-mphide{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:0;padding:0;background:var(--bg);color:var(--mut);cursor:pointer}
+.v2-mpclr[hidden]{display:none}
+.v2-mpclr svg{width:14px;height:14px}.v2-mphide svg{width:18px;height:18px}
+.v2-mpclr:hover,.v2-mphide:hover{background:var(--line);color:var(--ink)}
+.v2-mphide{width:32px;height:32px;background:none}
+.v2-mpopen{display:none;position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surf);color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;place-items:center;padding:0;margin-inline-start:auto}
+.v2-mpopen svg{width:21px;height:21px}
+.v2-mpopen:hover{background:var(--y);color:#111}
+.v2-mpbadge{position:absolute;top:-3px;inset-inline-end:-3px;min-width:18px;height:18px;padding:0 4px;box-sizing:border-box;border-radius:99px;background:#ffc400;color:#111;font-size:11px;font-weight:800;line-height:18px;text-align:center;border:2px solid var(--surf)}
+.v2-mpbadge[hidden]{display:none}
+.mpan.v2-mpbar.v2-min{width:auto;left:auto;display:flex;flex-direction:column;align-items:flex-end}
+.v2-mpbar.v2-min .v2-mpopen{order:-1}
+.v2-mpbar.v2-min .v2-mprow,.v2-mpbar.v2-min .mpr{display:none!important}
+.v2-mpbar.v2-min .v2-mpopen{display:grid}
+.v2-mpbar .mpcnt,.v2-mpbar.col .mpcnt{opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .25s,transform .25s}
+.v2-mpbar .mpcnt.v2-show{opacity:1;transform:none}
+@media(max-width:640px){
+ .v2-mpbar #mpq{font-size:16px}
+ .v2-mprow:has(#mpq:focus) .v2-mpc,.v2-mprow:has(#mpq:focus) .v2-mphide{display:none}
+ .v2-mprow:has(#mpq:focus){padding-inline-end:8px}
+ .mpan.v2-mpbar.v2-min{left:auto;right:64px}
+ .v2-mpbar .mpcnt{margin-inline:auto}
+}
+/* Étoiles des cartes artisans : les étoiles jaunes (calque <i>) avaient un espacement différent des grises => décalage qui ressemblait à une ombre (28/11) */
+.stars .st i{letter-spacing:inherit}
+/* Bouton « Autour de moi » (28/11, épuré) : pilule jaune simple, repère seul, texte court, sans trait ni ombre */
+.mh .near.v2-near{background:#ffc400;color:#111;padding:8px 16px 8px 12px;gap:7px;font-size:14px;font-weight:700;letter-spacing:0;border:0;box-shadow:none}
+.mh .near.v2-near .v2-pin{width:18px;height:18px;color:#111}
+.mh .near.v2-near .v2-pin *{animation:none!important}
+.mh .near.v2-near .v2-pin .v2-r1,.mh .near.v2-near .v2-pin .v2-r2{display:none}
+.mh .near.v2-near .v2-near-t{margin:0;padding:0;border:0;line-height:1.15}
+.mh .near.v2-near:hover{filter:none;background:#ffd02e;transform:none;box-shadow:none}
+.mh .near.v2-near:active{background:#f2b800}
+.mh .near.v2-near:focus-visible{outline:2px solid #111;outline-offset:2px}
+@container (max-width:640px){.mh .near.v2-near{width:auto;justify-content:flex-start;margin:4px 0 0}}
+/* 28/11 (2) : bouton d'origine (repère + anneau), sans trait vertical */
+.mh .near.v2-near .v2-pin{width:24px;height:24px}
+.mh .near.v2-near .v2-pin .v2-r2{display:inline}
+.mh .near.v2-near{padding:7px 16px 7px 12px;gap:8px}
+/* Mobile : en-tête sur 2 lignes (titre + compteur seuls, puis « Autour de moi » à gauche et « Filtres » à droite)
+   et carte artisan compacte (âge/ville sous le métier, étoiles sous l'adresse, puces sur une seule ligne) */
+@container (max-width:640px){
+.mh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.mh>div:first-child{flex:1 0 100%}
+.mh .near.v2-near{order:2;margin:0}
+.mh #fbtn{order:3;margin-inline-start:auto}
+.card{grid-template-columns:84px minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"cph nm" "cph rl" "cph lc" "cph st" "pr pr" "bd bd" "ac ac";gap:3px 12px;padding:12px;align-items:start}
+.cph{align-self:start}.ph{width:84px;height:84px}.cpl{display:none}
+.mid .name h2{font-size:17px;line-height:1.25;margin:0}
+.mid .role{font-size:14.5px;line-height:1.3}
+.meta2 .g.perso{display:block;grid-area:lc;font-size:13px;color:var(--mut);padding:0;border:0}
+.meta2 .g.pro{grid-area:pr;margin-top:8px;flex-wrap:nowrap;overflow:hidden}
+.act{display:contents}.act .top{display:none}
+.act .stars{grid-area:st;justify-self:start;text-align:start;display:flex;align-items:center;gap:8px;margin-top:2px}
+.act .stars .l{display:inline-flex;align-items:center;gap:6px}
+.act .cta{grid-area:ac;margin-top:8px;padding:10px 14px;min-height:0;font-size:14.5px}
+.bdw{grid-area:bd;display:flex;flex-direction:column;gap:5px;min-width:0;margin-top:5px}
+.bad{grid-area:bd;flex-wrap:nowrap;overflow:hidden;max-height:none;margin:0;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}
+.bdw .bad{grid-area:auto}
+.bad li{flex:none}
+html[dir="rtl"] .bad{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)}
+}
+
+/* ---------- 8. Retouches du 22/11 (2) ---------- */
+/* Onglet Artisans : étiquette « NEW » / « جديد » au coin du mot, qui apparaît et disparaît doucement */
+.nl[data-nv="a"]{margin-inline-end:22px}
+.v2-tag{position:absolute;top:5px;inset-inline-end:-27px;font-style:normal;font-size:9.5px;font-weight:800;letter-spacing:.06em;line-height:1;padding:3px 5px;border-radius:5px;background:var(--y);color:#111;box-shadow:0 2px 6px rgba(242,196,24,.45);pointer-events:none;opacity:0;transform:translateY(3px) scale(.85);animation:v2Tag 4.8s ease-in-out .6s infinite}
+.v2-tag[lang="ar"]{font-size:11px;letter-spacing:0;padding:2px 5px;font-family:inherit}
+.npi[data-nv="a"] .v2-tag{position:static;display:inline-block;margin-inline-start:8px;vertical-align:4px}
+@keyframes v2Tag{0%{opacity:0;transform:translateY(3px) scale(.85)}12%,62%{opacity:1;transform:translateY(0) scale(1)}78%,100%{opacity:0;transform:translateY(-2px) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.v2-tag{animation:none;opacity:1;transform:none}}
+
+/* Barre du haut : recherche plus courte, plus d'espace entre les noms de pages */
+@container (min-width:1121px){
+ .nav>.nsearch{flex:1 1 300px;max-width:470px}
+ .nlinks{gap:22px}
+}
+@container (min-width:1121px) and (max-width:1300px){.nlinks{gap:18px}}
+
+/* Fiche artisan : badges jaunes Localisation / Itinéraire remplacés par un bouton « Voir sur la carte » */
+#prof .pm .pmloc{display:none}
+#prof .pct a.cl[data-mapat]{display:none}
+.v2-seemap{display:inline-flex;align-items:center;gap:8px;background:var(--surf);color:var(--ink);border:1.5px solid var(--ink);border-radius:10px;padding:7px 14px;font-weight:700;font-size:14px;cursor:pointer}
+.v2-seemap:hover{background:var(--ink);color:var(--surf)}
+.v2-seemap svg{flex:none}
+
+/* 9. Inscription artisan : choix « téléphone » (étape 1) et écran du numéro */
+.sso-btn.sso-tel svg{color:#14603a}
+.v2-telx{display:flex;align-items:stretch;gap:8px}
+.v2-telx .v2-cc{display:inline-flex;align-items:center;gap:6px;flex:none;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--cand);font-weight:700;font-size:15px;white-space:nowrap}
+.v2-telx .v2-cc span[aria-hidden]{font-size:20px;line-height:1}
+.v2-telx input{flex:1;min-width:0}
+.rgp .lgc .v2-otp{max-width:180px;text-align:center;letter-spacing:.4em;font-size:22px;font-weight:700}
+.rgp .lgc .v2-sm{display:block;color:var(--mut);font-size:12.5px;margin-top:6px}
+.rgp .lgc .v2-sm .v2-link{font-size:inherit}
+/* =====================================================================
+   10. Inscription Candidat / Freelance / Entreprise (même style que l'inscription artisan)
+   ===================================================================== */
+.v2-wiz.v2-rg{max-width:none;padding:0;font-size:15px}
+.v2-sg .lgc .meter{margin:8px 0 0}
+.v2-sg .lgc .v2-sm{display:block;color:var(--mut);font-size:12.5px;margin-top:6px}
+.v2-sg .lgc .v2-pw{display:block;position:relative}
+.v2-sg .lgc .v2-pw input{padding-inline-end:92px}
+.v2-sg .v2-sgl{font-size:13.5px;color:var(--mut)}
+.v2-sg .lgc label.v2-cgu{display:flex;align-items:flex-start;gap:10px;font-weight:400;font-size:13.5px;line-height:1.45;color:var(--mut);margin:18px 0 0;cursor:pointer}
+.v2-sg .lgc .v2-cgu input{width:18px;height:18px;flex:none;margin:1px 0 0;padding:0;accent-color:var(--y);cursor:pointer}
+.v2-sg .lgc .v2-cgu a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+.v2-sg .v2-gok{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 14px;margin-bottom:18px;font-size:13.5px;font-weight:600}
+.v2-sg .v2-gok svg{width:18px;height:18px;flex:none}
+.v2-sg .v2-gok:after{content:"✓";margin-inline-start:auto;color:#14603a;font-weight:700}
+.v2-sg .lgc>.cta:last-child{margin-top:18px}
+.v2-sg .rnotif-activation small b{display:inline;font-size:inherit;margin:0}
+/* Inscription artisan, écran mot de passe : même rendu que les autres profils */
+#reg .lgc .meter{margin:8px 0 0}
+#reg .lgc .v2-pw{display:block;position:relative}
+#reg .lgc .v2-pw input{padding-inline-end:92px}
+/* Œil afficher / masquer (inscription) */
+.v2-pwb.v2-eye{display:grid;place-items:center;width:36px;height:36px;padding:0;background:none;color:var(--mut);cursor:pointer}
+.v2-pwb.v2-eye:hover{color:var(--ink);background:var(--cand)}
+.v2-pwb.v2-eye:focus-visible{outline:2px solid var(--y);outline-offset:1px}
+#reg .lgc .v2-pw input,.v2-sg .lgc .v2-pw input{padding-inline-end:48px}
+
+/* ---------- Textes libres en 2 écritures : français + arabe (29/11) ---------- */
+.axar2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.axar2>.v2-fg{margin-bottom:0;min-width:0;text-align:left}
+.axar2>.v2-fg.axar,.axar{text-align:right}
+.axar .v2-in,#axska{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;text-align:right}
+#axab .axar{margin:6px 0 0}
+.axarh{display:block;margin:6px 0 0;color:var(--mut);font-size:12.5px;line-height:1.45}
+#axfd .axar2 .v2-fg{margin-bottom:0}
+#axxp .axarh{margin:-4px 0 14px}
+html[dir="rtl"] #axa-t,html[dir="rtl"] #axsk{direction:ltr;text-align:left}
+.axar>.v2-lab{direction:rtl;display:flex;flex-direction:row;justify-content:flex-start;align-items:baseline;gap:6px}
+.axreq{display:inline}
+html[data-lang="AR"] label[for="axa-t"]{direction:ltr;text-align:left}
+#axa-n{direction:ltr;unicode-bidi:isolate}
+.axreq,.axreq2{font-weight:600;color:var(--mut);unicode-bidi:isolate}
+.axreq2{display:none}html[data-lang="AR"] .axreq2{display:inline}html[data-lang="AR"] .axreq{display:none}
+@media (max-width:480px){.axar2{grid-template-columns:1fr;gap:10px}}

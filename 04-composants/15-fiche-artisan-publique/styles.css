@@ -1,0 +1,22 @@
+/* ===== extrait de 03-sources/css/01-v1-site.css ===== */
+#prof[hidden],.wrap[hidden]{display:none!important}
+
+/* ===== extrait de 03-sources/css/02-v2-artisans.css ===== */
+#prof .pm .pmloc{display:none}
+#prof .pct a.cl[data-mapat]{display:none}
+.v2-seemap{display:inline-flex;align-items:center;gap:8px;background:var(--surf);color:var(--ink);border:1.5px solid var(--ink);border-radius:10px;padding:7px 14px;font-weight:700;font-size:14px;cursor:pointer}
+.v2-seemap:hover{background:var(--ink);color:var(--surf)}
+.v2-seemap svg{flex:none}
+
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.axh{display:block;margin-top:10px;color:var(--mut);font-size:12.5px}
+.fold{display:flex;flex-direction:column;gap:8px;padding:0;border:0;background:none;text-align:start;font:inherit;color:inherit;cursor:pointer}
+.fold:hover .fth,.fold:focus-visible .fth{transform:translateY(-3px);box-shadow:0 4px 0 -1px var(--line),0 12px 26px rgba(0,0,0,.16)}
+.fold:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:14px}
+.fold.new .fth{border:2px dashed color-mix(in srgb,var(--mut) 55%,transparent);box-shadow:none;background:transparent}
+.fold.new:hover .fth{border-color:var(--ink);background:var(--bg)}
+.axg{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.axh2{display:flex;justify-content:space-between;gap:10px;margin-top:6px;color:var(--mut);font-size:12.5px}
+#axfd .axg{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#axfd .axh{display:block;margin-top:8px;font-size:12px;color:var(--mut)}
+@media (max-width:480px){ #axfd .axg{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px} }

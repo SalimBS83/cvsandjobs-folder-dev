@@ -1,0 +1,17 @@
+/* ===== extrait de 03-sources/css/01-v1-site.css ===== */
+.filt{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.filt h3{margin:0 0 8px;font-size:14px;font-weight:700}
+.filt label{display:flex;gap:8px;padding:4px 0;color:var(--mut);font-size:13px}
+.filt input,.ddp input{accent-color:var(--yd)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips:not(:empty){margin-top:10px}
+#fdd[data-t="c"] .dd[data-k="cs"],#fdd[data-t="f"] .dd[data-k="cs"],#fdd[data-t="c"] .dd[data-k="ms"],#fdd[data-t="f"] .dd[data-k="ms"]{display:none}
+#fdd[data-t="a"] .dd[data-k="ss"],#fdd[data-t="a"] .dd[data-k="cs"],#fdd[data-t="a"] .dd[data-k="ms"],#fdd:not([data-t="a"]) .dd[data-k="mt"]{display:none}
+
+/* ===== extrait de 03-sources/css/02-v2-artisans.css ===== */
+#fdd .dd[data-k="ps"]{display:none!important}
+
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.ddp label .v2-nb{margin-inline-start:auto;padding-inline-start:8px;font-size:11px;font-weight:500;color:color-mix(in srgb,var(--mut) 65%,transparent);font-variant-numeric:tabular-nums}
+.dd.v2-off{opacity:.5}
+.dd.v2-off .ddb{cursor:not-allowed}

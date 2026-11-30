@@ -1,0 +1,19 @@
+/* =====================================================================
+   CVs and Jobs V2 : LANGUES, affichage de droite à gauche (arabe)
+   html[data-lang="AR"] / html[dir="rtl"] posés par v2-langues.js
+   ===================================================================== */
+/* la barre d'aperçu (Profil / Écran / Visiteur / Thème) reste de gauche à droite */
+html[dir="rtl"] .tool{direction:ltr}
+/* police arabe */
+html[data-lang="AR"] body,html[data-lang="AR"] button,html[data-lang="AR"] input,html[data-lang="AR"] select,html[data-lang="AR"] textarea{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro","Arial",system-ui,sans-serif}
+/* numéros, e-mails, indicatifs, carte : toujours de gauche à droite */
+html[dir="rtl"] .pcw,html[dir="rtl"] input[type="email"],html[dir="rtl"] input[type="tel"],html[dir="rtl"] .otpb,html[dir="rtl"] .maplibregl-map,html[dir="rtl"] .mapc{direction:ltr}
+html[dir="rtl"] input[type="email"]::placeholder,html[dir="rtl"] input[type="tel"]::placeholder{text-align:right}
+/* étoiles : toujours de gauche à droite (la partie remplie est calée à gauche) */
+html[dir="rtl"] .st,html[dir="rtl"] .st i{direction:ltr}
+/* menus (compte, langue) ancrés au bord intérieur en arabe, sinon coupés */
+html[dir="rtl"] .menu,html[dir="rtl"] .lmenu{right:auto;left:0}
+/* 29/11 : numéro de téléphone en arabe : même écriture qu'en français (span .v2-tla dir=ltr posé par
+   v2-langues.js), placé à droite : le conteneur marqué dir="ltr" passe à droite à gauche pour l'alignement */
+html[dir="rtl"] [dir="ltr"]:has(> .v2-tla){direction:rtl}
+.v2-tla{unicode-bidi:isolate;white-space:nowrap}

@@ -1,0 +1,14 @@
+/* ===== extrait de 03-sources/css/01-v1-site.css ===== */
+.rgp .rrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@container (max-width:640px){ .rgp .rrow{grid-template-columns:1fr} }
+.locb{margin-top:14px}
+.locb .opt{font-style:normal;font-weight:500;color:var(--mut);font-size:12px;margin-inline-start:6px}
+.locbtns{display:flex;gap:8px;flex-wrap:wrap}
+.rgp .locbtns .ghost{width:auto;margin-top:0;display:inline-flex;align-items:center;gap:6px;padding:9px 12px}
+
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+.rgp .v2py select{width:100%}
+.rgp #rgDlW select:disabled{opacity:.7;cursor:not-allowed}
+.rgp .locbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rgp .locbtns .ghost{width:100%;justify-content:center}
+@container (max-width:480px){ .rgp .locbtns{grid-template-columns:1fr} }

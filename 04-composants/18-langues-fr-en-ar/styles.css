@@ -1,0 +1,19 @@
+/* ===== extrait de 03-sources/css/02-v2-artisans.css ===== */
+@container (max-width:640px){ html[dir="rtl"] .bad{-webkit-mask-image:linear-gradient(to left,#000 88%,transparent);mask-image:linear-gradient(to left,#000 88%,transparent)} }
+html[dir="rtl"] #axa-t,html[dir="rtl"] #axsk{direction:ltr;text-align:left}
+html[data-lang="AR"] label[for="axa-t"]{direction:ltr;text-align:left}
+html[data-lang="AR"] .axreq2{display:inline}
+html[data-lang="AR"] .axreq{display:none}
+
+/* ===== extrait de 03-sources/css/05-v2-artisans-suite.css ===== */
+html[dir="rtl"] .v2-mprow2 .v2-mpc{direction:rtl}
+
+/* ===== extrait de 03-sources/css/06-v2-langues.css ===== */
+html[dir="rtl"] .tool{direction:ltr}
+html[data-lang="AR"] body,html[data-lang="AR"] button,html[data-lang="AR"] input,html[data-lang="AR"] select,html[data-lang="AR"] textarea{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro","Arial",system-ui,sans-serif}
+html[dir="rtl"] .pcw,html[dir="rtl"] input[type="email"],html[dir="rtl"] input[type="tel"],html[dir="rtl"] .otpb,html[dir="rtl"] .maplibregl-map,html[dir="rtl"] .mapc{direction:ltr}
+html[dir="rtl"] input[type="email"]::placeholder,html[dir="rtl"] input[type="tel"]::placeholder{text-align:right}
+html[dir="rtl"] .st,html[dir="rtl"] .st i{direction:ltr}
+html[dir="rtl"] .menu,html[dir="rtl"] .lmenu{right:auto;left:0}
+html[dir="rtl"] [dir="ltr"]:has(> .v2-tla){direction:rtl}
+.v2-tla{unicode-bidi:isolate;white-space:nowrap}
